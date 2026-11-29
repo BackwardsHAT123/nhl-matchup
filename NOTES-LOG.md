@@ -16,3 +16,10 @@ Append new dated entries at the END; do not add them to CLAUDE.md. Grep this fil
 - (b) Best last season was t=0.75 (0.6802 -> 0.6789, within noise). This season every t was worse (t=1 0.6622, t=0.8 0.6646), and the model is slightly *under*-confident this season (60-65% picks won 62.5%, 65%+ won 73%). A uniform shrink also makes the 65%+ bucket underconfident.
 - Decision: keep the plain sigmoid. Revisit only if the live 55-65% bucket stays overconfident over a full season.
 - Local `update_data.py` inside the Claude sandbox: the ~130 MB MoneyPuck `all_teams.csv` gets cut off at 128.6 MB every retry (proxy limit); run it unsandboxed.
+
+## 2026-11-29 Recent results added, parlay calibration refit
+- Refreshed data through 2026-11-28 (427 games this season). The win model already refits on every workflow run, so nothing to change there. Backtest this season: 60.7% picks right, log loss 0.6624 (home-ice baseline 0.6934). Plain sigmoid kept, per the 2026-11-26 decision.
+- Parlay calibration (`sgp_calibration.json`) refit on 1,739 games (was 1,477, last fit 2026-10-23, i.e. 167 games from this season). Factors moved by 0.01-0.02. On this season's games the calibrated Brier stays flat (0.09118 -> 0.09120).
+- Order matters: run `backtest.py` BEFORE `sgp_validate.py`. Validate reads `backtest_predictions.csv`, and a stale file quietly drops recent games (the first try here fit only 1,479 games).
+- Live record check (frozen `prediction_log.csv`, 291 graded games): 60%+ picks won 73 of 115 against 76.3 expected (within 1 SD). Over the last two weeks, 60%+ picks won 24 of 44 against 29.6 expected (about 1.8 SD low). Worth watching, not yet a reason to change anything.
+- Game-total overs: since 2026-11-26, the 28 logged games averaged P(over 5.5) of 0.60, but only 46% went over in regulation (5.82 regulation goals against 6.25 simulated). This confirms the known simulator scoring bias: the raw P(over) is not a true probability. Candidate fix: scale the simulator's scoring so the slate average matches the league's regulation average.
