@@ -1,125 +1,125 @@
 {
  "games": 1739,
- "combos": 4419433,
+ "combos": 4420293,
  "by_lift": [
   {
    "lbin": "<0.9",
-   "n": 326553,
+   "n": 326866,
    "pred_joint": 0.0832,
-   "real_joint": 0.0807,
-   "pred_indep": 0.1046,
+   "real_joint": 0.0805,
+   "pred_indep": 0.1047,
    "pred_lift": 0.7951,
-   "real_lift": 0.7708
+   "real_lift": 0.7697
   },
   {
    "lbin": "0.9-1.1",
-   "n": 2057500,
+   "n": 2057935,
    "pred_joint": 0.1446,
-   "real_joint": 0.1478,
+   "real_joint": 0.1477,
    "pred_indep": 0.1457,
    "pred_lift": 0.9916,
-   "real_lift": 1.0146
+   "real_lift": 1.014
   },
   {
    "lbin": "1.1-1.3",
-   "n": 595577,
+   "n": 595721,
    "pred_joint": 0.1007,
-   "real_joint": 0.1054,
+   "real_joint": 0.1053,
    "pred_indep": 0.0835,
    "pred_lift": 1.211,
-   "real_lift": 1.2626
+   "real_lift": 1.2621
   },
   {
    "lbin": "1.3-1.5",
-   "n": 240400,
+   "n": 240573,
    "pred_joint": 0.0865,
-   "real_joint": 0.0991,
+   "real_joint": 0.099,
    "pred_indep": 0.0637,
-   "pred_lift": 1.3609,
-   "real_lift": 1.5563
+   "pred_lift": 1.3608,
+   "real_lift": 1.5548
   },
   {
    "lbin": "1.5-1.7",
-   "n": 18692,
+   "n": 18687,
    "pred_joint": 0.0828,
-   "real_joint": 0.0935,
+   "real_joint": 0.0936,
    "pred_indep": 0.053,
-   "pred_lift": 1.5663,
-   "real_lift": 1.763
+   "pred_lift": 1.5664,
+   "real_lift": 1.7655
   },
   {
    "lbin": "1.7+",
-   "n": 778,
+   "n": 781,
    "pred_joint": 0.0696,
-   "real_joint": 0.0835,
+   "real_joint": 0.0832,
    "pred_indep": 0.04,
-   "pred_lift": 1.7413,
-   "real_lift": 2.0896
+   "pred_lift": 1.7414,
+   "real_lift": 2.0817
   }
  ],
  "by_type": [
   {
    "sig": "atg+ml+total",
-   "n": 53135,
+   "n": 53159,
    "pred_joint": 0.0903,
-   "real_joint": 0.093,
+   "real_joint": 0.0929,
    "pred_indep": 0.0739,
    "pred_lift": 1.2641,
-   "real_lift": 1.2577
+   "real_lift": 1.257
   },
   {
    "sig": "atg+ml+saves",
-   "n": 98854,
-   "pred_joint": 0.0872,
+   "n": 98908,
+   "pred_joint": 0.0873,
    "real_joint": 0.0882,
    "pred_indep": 0.0763,
    "pred_lift": 1.1732,
-   "real_lift": 1.1561
+   "real_lift": 1.1558
   },
   {
    "sig": "atg+sog+total",
-   "n": 411105,
-   "pred_joint": 0.0897,
+   "n": 411402,
+   "pred_joint": 0.0898,
    "real_joint": 0.0954,
    "pred_indep": 0.0801,
-   "pred_lift": 1.1626,
-   "real_lift": 1.1912
+   "pred_lift": 1.1625,
+   "real_lift": 1.1898
   },
   {
    "sig": "atg+saves+total",
-   "n": 205201,
+   "n": 205272,
    "pred_joint": 0.0841,
    "real_joint": 0.0874,
    "pred_indep": 0.0752,
-   "pred_lift": 1.1515,
-   "real_lift": 1.1627
+   "pred_lift": 1.1514,
+   "real_lift": 1.162
   },
   {
    "sig": "atg+ml+sog",
-   "n": 199763,
+   "n": 199938,
    "pred_joint": 0.0911,
-   "real_joint": 0.0937,
-   "pred_indep": 0.0823,
-   "pred_lift": 1.1352,
-   "real_lift": 1.1381
+   "real_joint": 0.0936,
+   "pred_indep": 0.0824,
+   "pred_lift": 1.1351,
+   "real_lift": 1.1363
   },
   {
    "sig": "atg+total",
-   "n": 57325,
+   "n": 57335,
    "pred_joint": 0.1261,
    "real_joint": 0.1352,
    "pred_indep": 0.123,
-   "pred_lift": 1.0464,
-   "real_lift": 1.0992
+   "pred_lift": 1.0463,
+   "real_lift": 1.0988
   },
   {
    "sig": "atg+ml",
-   "n": 28800,
+   "n": 28803,
    "pred_joint": 0.1258,
-   "real_joint": 0.1342,
+   "real_joint": 0.1341,
    "pred_indep": 0.123,
    "pred_lift": 1.0345,
-   "real_lift": 1.0909
+   "real_lift": 1.0903
   },
   {
    "sig": "ml+saves+total",
@@ -132,21 +132,21 @@
   },
   {
    "sig": "ml+sog+total",
-   "n": 231102,
+   "n": 231110,
    "pred_joint": 0.1317,
    "real_joint": 0.1326,
    "pred_indep": 0.1316,
    "pred_lift": 1.0018,
-   "real_lift": 1.0076
+   "real_lift": 1.0073
   },
   {
    "sig": "sog+total",
-   "n": 129460,
-   "pred_joint": 0.2454,
-   "real_joint": 0.2494,
-   "pred_indep": 0.2454,
+   "n": 129456,
+   "pred_joint": 0.2455,
+   "real_joint": 0.2493,
+   "pred_indep": 0.2455,
    "pred_lift": 1.0006,
-   "real_lift": 1.0159
+   "real_lift": 1.0154
   },
   {
    "sig": "ml+saves",
@@ -168,12 +168,12 @@
   },
   {
    "sig": "ml+sog",
-   "n": 64662,
-   "pred_joint": 0.2456,
-   "real_joint": 0.2495,
-   "pred_indep": 0.2456,
+   "n": 64660,
+   "pred_joint": 0.2457,
+   "real_joint": 0.2494,
+   "pred_indep": 0.2457,
    "pred_lift": 0.9999,
-   "real_lift": 1.0157
+   "real_lift": 1.0152
   },
   {
    "sig": "saves+total",
@@ -186,57 +186,57 @@
   },
   {
    "sig": "atg+saves",
-   "n": 123801,
+   "n": 123817,
    "pred_joint": 0.118,
-   "real_joint": 0.1261,
+   "real_joint": 0.126,
    "pred_indep": 0.1185,
    "pred_lift": 0.9959,
-   "real_lift": 1.0642
+   "real_lift": 1.0635
   },
   {
    "sig": "atg+sog",
-   "n": 237084,
-   "pred_joint": 0.123,
-   "real_joint": 0.1344,
-   "pred_indep": 0.1241,
+   "n": 237124,
+   "pred_joint": 0.1231,
+   "real_joint": 0.1343,
+   "pred_indep": 0.1242,
    "pred_lift": 0.9903,
-   "real_lift": 1.0822
+   "real_lift": 1.0811
   },
   {
    "sig": "ml+saves+sog",
-   "n": 224805,
+   "n": 224818,
    "pred_joint": 0.1299,
    "real_joint": 0.1314,
-   "pred_indep": 0.1315,
+   "pred_indep": 0.1316,
    "pred_lift": 0.988,
-   "real_lift": 0.9993
+   "real_lift": 0.9987
   },
   {
    "sig": "saves+sog+total",
-   "n": 455719,
+   "n": 455738,
    "pred_joint": 0.1287,
    "real_joint": 0.1298,
    "pred_indep": 0.1305,
    "pred_lift": 0.985,
-   "real_lift": 0.9948
+   "real_lift": 0.9943
   },
   {
    "sig": "atg+saves+sog",
-   "n": 386213,
+   "n": 386556,
    "pred_joint": 0.084,
-   "real_joint": 0.0872,
+   "real_joint": 0.0871,
    "pred_indep": 0.0856,
    "pred_lift": 0.9835,
-   "real_lift": 1.0189
+   "real_lift": 1.0172
   },
   {
    "sig": "saves+sog",
-   "n": 129443,
+   "n": 129439,
    "pred_joint": 0.238,
-   "real_joint": 0.2418,
+   "real_joint": 0.2417,
    "pred_indep": 0.2419,
    "pred_lift": 0.9796,
-   "real_lift": 0.9998
+   "real_lift": 0.9991
   }
  ]
 }
