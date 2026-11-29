@@ -19,7 +19,7 @@ Keep this file under ~15 KB. Dated entries, review results and feature write-ups
 
 ## Language / tooling rules
 - `data/raw/` and `data/processed/` are gitignored and rebuilt by `update_data.py`; past-season shot files download once (CI caches them per season).
-- Never hand-edit `docs/data/*` or `log/*`: the workflow regenerates and commits them, and its rebase takes the fresh run's copy (`-X theirs`).
+- Never hand-edit `docs/data/*`, `log/*` or `sgp_calibration.json`: the workflow regenerates and commits them, and its rebase takes the fresh run's copy (`-X theirs`).
 - Cron is UTC-only and kept off the top of the hour (GitHub delays on-the-hour runs).
 
 ## Architecture map
@@ -31,8 +31,10 @@ Keep this file under ~15 KB. Dated entries, review results and feature write-ups
 - `team_stats.py` -> `docs/data/team_stats.json` (matchup drill-down).
 - `review.py` + `review_facts.py`: log parlay picks pre-game to `log/sgp/<date>.json`, grade finished games (facts cached in `log/facts/`) -> `docs/data/results_review.json`.
 - `quadrant_lookback.py`: quadrant matchup lookback table.
+- `totals_check.py`: weekly skill check of the simulator's Over 5.5/6.5 (backtest + live `log/sgp`) -> `docs/data/totals_check.json`. Over/Under best bets stay hidden (`SHOW_TOTALS=false` in `docs/index.html`) until it reports signal.
 - `docs/index.html`: the whole dashboard (single page); data in `docs/data/` (`summary.json`, `predictions.json`, `prediction_log.csv`, ...).
 - `.github/workflows/daily.yml`: runs 10:17 and 21:43 UTC plus manual; commits `docs/data` and `log`.
+- `.github/workflows/weekly.yml`: Mondays 14:37 UTC plus manual: backtest -> `fetch_lineups` -> `sgp_validate` -> `sgp_calibrate` -> `totals_check`; commits `sgp_calibration.json`, the two JSONs, and a report in `log/weekly/<date>.md`; opens an issue if totals show signal.
 
 ## Conventions
 - `docs/data/prediction_log.csv` is the frozen out-of-sample record: a prediction is never changed once game day starts; past dates are never adjusted (injuries included).

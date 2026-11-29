@@ -114,7 +114,7 @@ svg text{fill:var(--mute);font-size:10px}
 
 <h2 class="sec" id="games">Upcoming games</h2>
 <div id="slate"></div>
-<p class="note"><b>Best bet</b> = the strongest call for each game (hover a pill for the reasoning). <b>Win</b>: model picks at 60%+ (Lean) or 65%+ (Strong, a heavy favourite). <b>Over/Under</b>: the parlay simulator's chance of 6+ goals, compared with a typical game on the same slate (4+ points = Lean, 6+ = Strong). Matching matchup history moves it up a step, and history pointing the other way moves it down one; a starred history result alone gives a Lean. The line shown is 6.5 for an over (5.5 for an under) only when the simulator gives it 55%+, otherwise the safer line. <b>Parlay</b>: the simulator's most likely correlated same-game parlay (legs that tend to hit together) that includes the best-bet legs, with its hit rate and fair odds. Only bet it if your book pays more than fair. Solid green = Strong, light green outline = Lean. Totals and parlays have no odds or backtest behind them yet; the win percentages do.</p>
+<p class="note"><b>Best bet</b> = the strongest call for each game (hover a pill for the reasoning). <b>Win</b>: model picks at 60%+ (Lean) or 65%+ (Strong, a heavy favourite). <b>Over/Under</b> picks are switched off for now: the simulator's game totals have not beaten a plain "every game the same" guess in testing. They are still tracked and checked every week. <b>Parlay</b>: the simulator's most likely correlated same-game parlay (legs that tend to hit together) that includes the best-bet win pick, with its hit rate and fair odds. Only bet it if your book pays more than fair. Solid green = Strong, light green outline = Lean. Parlays have no odds behind them yet; the win percentages are backtested.</p>
 <p class="note"><span class="flag" style="margin:0">Both &gt;51% xGF%</span> = both teams' rolling 5v5 xGF% is above 51%. The xGF% shown on each game is the model's input: the team's games this season only (last year's games are not used), up to its last 40, shrunk toward 50%, so early in the season it leans on the 50% prior and is less stable. The scatter above uses the raw, unshrunk season-to-date and last-5 xGF% instead, so the two will differ, especially for a team that has recently run hot or cold. * Starting goalie is assumed (most-used recent starter) until confirmed. Win probability is shown for each team; bar = home share. GSAx = goals saved above expected per start over the last 25 starts, shrunk toward average. Quadrant markers (Season / Last 5) place each team on the scatter and show what that pairing did historically in the table below the scatter: <b>*</b> = more than two standard errors from the average, green ▲ / orange ▼ = highest / lowest in that column of the table (hover for sample size). Last-4 boxes show goals scored (green = won, red = lost; hover for opponent and score).</p>
 
 <h2 class="sec" id="parlays">Same-game parlay finder</h2>
@@ -177,6 +177,8 @@ Promise.all([fetch("data/predictions.json").then(r=>r.json()),fetch("data/summar
       if(chips)html+=`<div class="qm"><b>${QVL[v]}: ${QN[qa]} @ ${QN[qh]}</b> <small>(${c.n})</small>${chips}</div>`});
     return html};
   // best bet per game: heavy favourite, a totals lean, and the parlay that goes with it
+  // Over/Under best bets are off: the weekly totals check (docs/data/totals_check.json) finds no skill yet. Set true to bring them back.
+  const SHOW_TOTALS=false;
   const SGG=Object.fromEntries(((SG&&SG.games)||[]).map(x=>[x.gameId,x]));
   const pOver=(x,line)=>{if(!x)return null;const k=line===5.5?"p_over55":"p_over65";if(x[k]!=null)return x[k];
     for(const p of x.plays)for(let j=0;j<p.legs.length;j++){if(p.legs[j]==="Over "+line)return p.leg_probs[j];if(p.legs[j]==="Under "+line)return 1-p.leg_probs[j]}return null};
@@ -195,7 +197,7 @@ Promise.all([fetch("data/predictions.json").then(r=>r.json()),fetch("data/summar
     const agree=H.filter(h=>h.d===(dir||0)&&dir),against=H.filter(h=>dir&&h.d===-dir);
     let hdir=0;if(!dir){const s=H.filter(h=>h.sig),u=s.filter(h=>h.d>0).length,d=s.filter(h=>h.d<0).length;hdir=u&&!d?1:d&&!u?-1:0}
     const td=dir||hdir;
-    if(td&&p55!=null&&p65!=null){
+    if(SHOW_TOTALS&&td&&p55!=null&&p65!=null){
       const line=td>0?(p65>=.55?6.5:5.5):(p55<=.45?5.5:6.5),p=td>0?pOver(x,line):1-pOver(x,line);
       let tier=dir?(Math.abs(edge)>=.06||agree.length?2:1):1;if(against.length)tier--;
       const hs=(dir?agree:H.filter(h=>h.d===hdir)).map(h=>h.txt).join("; ");
