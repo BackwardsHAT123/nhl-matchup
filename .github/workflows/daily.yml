@@ -23,9 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -37,7 +37,7 @@ jobs:
         run: echo "cur=$(python seasons.py | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
 
       # Past-season shot files never change; cache them (keyed by season) so only the current one re-downloads.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: data/raw/shots_*
           key: shots-${{ steps.season.outputs.cur }}

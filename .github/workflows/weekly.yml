@@ -28,9 +28,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -41,13 +41,13 @@ jobs:
         id: season
         run: echo "cur=$(python seasons.py | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: data/raw/shots_*
           key: shots-${{ steps.season.outputs.cur }}
 
       # Boxscore lineups never change once a game is final: keep them so each week only fetches new games.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: data/processed/lineups.json
           key: lineups-${{ steps.season.outputs.cur }}-${{ github.run_id }}
