@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T17:37+00:00",
+ "generated_at": "2026-12-07T23:51+00:00",
  "source": "ESPN",
  "gp": {
-  "ANA": 30,
+  "ANA": 31,
   "BOS": 28,
-  "BUF": 29,
+  "BUF": 30,
   "CGY": 31,
   "CAR": 29,
   "CHI": 31,
@@ -25,7 +25,7 @@
   "PHI": 32,
   "PIT": 30,
   "SJS": 33,
-  "SEA": 27,
+  "SEA": 28,
   "STL": 30,
   "TBL": 28,
   "TOR": 31,
@@ -33,19 +33,19 @@
   "VAN": 32,
   "VGK": 31,
   "WSH": 27,
-  "WPG": 31
+  "WPG": 32
  },
  "teams": {
   "ANA": [
    {
     "name": "Tim Washe",
-    "id": 8485512,
+    "id": null,
     "pos": "C",
     "status": "Day-To-Day",
     "type": "Leg",
     "return_date": "2026-12-08",
     "updated": "2026-12-07T03:56Z",
-    "share": 0.0433,
+    "share": null,
     "note": "Washe was limited to one shift in the third period during Sunday's game against the Jets due to a cut on his leg, Zach Cavanagh of The Sporting Tribune reports."
    }
   ],
@@ -71,7 +71,7 @@
     "type": "Illness",
     "return_date": "2026-12-10",
     "updated": "2026-12-07T04:06Z",
-    "share": 0.0505,
+    "share": 0.0494,
     "note": "day-to-day"
    },
    {
@@ -82,7 +82,7 @@
     "type": "Lower Body",
     "return_date": "2027-01-04",
     "updated": "2026-12-05T22:30Z",
-    "share": 0.0789,
+    "share": 0.0792,
     "note": "ir"
    },
    {
@@ -93,7 +93,7 @@
     "type": "Undisclosed",
     "return_date": "2027-01-02",
     "updated": "2026-11-28T04:27Z",
-    "share": 0.0734,
+    "share": 0.0736,
     "note": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports."
    },
    {
@@ -113,12 +113,12 @@
     "name": "Brennan Othmann",
     "id": null,
     "pos": "LW",
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "type": "Upper Body",
-    "return_date": "2026-12-08",
-    "updated": "2026-12-06T13:46Z",
+    "return_date": "2026-12-26",
+    "updated": "2026-12-07T19:33Z",
     "share": null,
-    "note": "day-to-day"
+    "note": "ir"
    },
    {
     "name": "Jonathan Huberdeau",
@@ -169,6 +169,39 @@
   ],
   "CHI": [
    {
+    "name": "Ryan Greene",
+    "id": null,
+    "pos": "C",
+    "status": "Day-To-Day",
+    "type": "Illness",
+    "return_date": "2026-12-08",
+    "updated": "2026-12-07T18:27Z",
+    "share": null,
+    "note": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey Myers of NHL.com reports."
+   },
+   {
+    "name": "Bowen Byram",
+    "id": null,
+    "pos": "D",
+    "status": "Injured Reserve",
+    "type": "Upper Body",
+    "return_date": "2026-12-27",
+    "updated": "2026-12-07T18:26Z",
+    "share": null,
+    "note": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday."
+   },
+   {
+    "name": "Patrick Kane",
+    "id": 8474141,
+    "pos": "R",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2026-12-12",
+    "updated": "2026-12-07T17:37Z",
+    "share": 0.1159,
+    "note": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday."
+   },
+   {
     "name": "Kevin Korchinski",
     "id": null,
     "pos": "D",
@@ -180,28 +213,6 @@
     "note": "Korchinski (upper body) was placed on injured reserve Monday."
    },
    {
-    "name": "Ryan Greene",
-    "id": null,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Illness",
-    "return_date": "2026-12-08",
-    "updated": "2026-12-07T14:11Z",
-    "share": null,
-    "note": "day-to-day"
-   },
-   {
-    "name": "Patrick Kane",
-    "id": 8474141,
-    "pos": "R",
-    "status": "Injured Reserve",
-    "type": "Lower Body",
-    "return_date": "2026-12-12",
-    "updated": "2026-11-27T18:55Z",
-    "share": 0.1169,
-    "note": "Kane (foot) was placed on injured reserve Friday, per the NHL media site."
-   },
-   {
     "name": "Connor Bedard",
     "id": 8484144,
     "pos": "C",
@@ -209,19 +220,8 @@
     "type": "Shoulder",
     "return_date": "2027-03-23",
     "updated": "2026-11-24T02:56Z",
-    "share": 0.1605,
+    "share": 0.1594,
     "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
-   },
-   {
-    "name": "Bowen Byram",
-    "id": null,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2026-12-20",
-    "updated": "2026-11-21T19:21Z",
-    "share": null,
-    "note": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday."
    }
   ],
   "COL": [
@@ -229,12 +229,12 @@
     "name": "Fedor Svechkov",
     "id": null,
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Lower Body",
-    "return_date": "2026-12-07",
-    "updated": "2026-12-06T13:46Z",
+    "return_date": "2026-12-08",
+    "updated": "2026-12-07T17:39Z",
     "share": null,
-    "note": "day-to-day"
+    "note": "Svechkov (lower body) won't play against the Islanders on Monday, according to Corey Masisak of The Denver Post."
    },
    {
     "name": "Zachary L'Heureux",
@@ -266,10 +266,32 @@
     "pos": "C",
     "status": "Injured Reserve",
     "type": "Lower Body",
-    "return_date": "2026-12-17",
-    "updated": "2026-12-02T17:01Z",
+    "return_date": "2027-02-08",
+    "updated": "2026-12-07T18:34Z",
     "share": null,
-    "note": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1."
+    "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday."
+   },
+   {
+    "name": "Matt Duchene",
+    "id": null,
+    "pos": "C",
+    "status": "Injured Reserve",
+    "type": "Abdomen",
+    "return_date": "2027-01-12",
+    "updated": "2026-12-07T18:34Z",
+    "share": null,
+    "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports."
+   },
+   {
+    "name": "Lian Bichsel",
+    "id": null,
+    "pos": "D",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2026-12-27",
+    "updated": "2026-12-07T18:32Z",
+    "share": null,
+    "note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports."
    },
    {
     "name": "Kyle Capobianco",
@@ -281,17 +303,6 @@
     "updated": "2026-11-14T15:14Z",
     "share": null,
     "note": "Capobianco (leg) was moved to long-term injured reserve Saturday."
-   },
-   {
-    "name": "Lian Bichsel",
-    "id": null,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Lower Body",
-    "return_date": "2026-12-09",
-    "updated": "2026-11-14T15:10Z",
-    "share": null,
-    "note": "Bichsel (lower body) was placed on injured reserve Saturday."
    }
   ],
   "DET": [
@@ -338,7 +349,7 @@
     "type": "Impaired Vision",
     "return_date": "2026-12-12",
     "updated": "2026-12-05T16:23Z",
-    "share": 0.056,
+    "share": 0.0552,
     "note": "ir"
    },
    {
@@ -371,10 +382,10 @@
     "pos": "RW",
     "status": "Out",
     "type": "Lower Body",
-    "return_date": "2026-12-19",
-    "updated": "2026-11-28T21:05Z",
+    "return_date": "2026-12-15",
+    "updated": "2026-12-07T17:30Z",
     "share": null,
-    "note": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday."
+    "note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports."
    }
   ],
   "LAK": [
@@ -578,17 +589,6 @@
   ],
   "NYR": [
    {
-    "name": "Adam Fox",
-    "id": 8479323,
-    "pos": "D",
-    "status": "Day-To-Day",
-    "type": "Upper Body",
-    "return_date": "2026-12-07",
-    "updated": "2026-12-07T16:59Z",
-    "share": 0.1294,
-    "note": "Fox (upper body) will be a game-time decision for Monday's meeting with New Jersey, Vince Z. Mercogliano of The Athletic reports."
-   },
-   {
     "name": "Pavel Dorofeyev",
     "id": 8481604,
     "pos": "R",
@@ -649,12 +649,12 @@
     "name": "Warren Foegele",
     "id": null,
     "pos": "LW",
-    "status": "Out",
+    "status": "Injured Reserve",
     "type": "Jaw",
     "return_date": "2027-01-18",
-    "updated": "2026-12-06T22:16Z",
+    "updated": "2026-12-07T22:09Z",
     "share": null,
-    "note": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday."
+    "note": "ir"
    },
    {
     "name": "William Eklund",
@@ -760,7 +760,7 @@
     "type": "Knee",
     "return_date": "2027-05-01",
     "updated": "2026-12-02T19:01Z",
-    "share": 0.0861,
+    "share": 0.0842,
     "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months."
    },
    {
@@ -776,6 +776,28 @@
    }
   ],
   "STL": [
+   {
+    "name": "Tyler Tucker",
+    "id": null,
+    "pos": "D",
+    "status": "Injured Reserve",
+    "type": "Knee",
+    "return_date": "2026-12-27",
+    "updated": "2026-12-07T18:08Z",
+    "share": null,
+    "note": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday."
+   },
+   {
+    "name": "Dillon Dube",
+    "id": null,
+    "pos": "C",
+    "status": "Injured Reserve",
+    "type": "Neck",
+    "return_date": "2027-01-02",
+    "updated": "2026-12-07T18:05Z",
+    "share": null,
+    "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
+   },
    {
     "name": "Pavel Buchnevich",
     "id": 8477402,
@@ -1027,26 +1049,48 @@
   ],
   "VAN": [
    {
-    "name": "Zeev Buium",
-    "id": 8484798,
-    "pos": "D",
+    "name": "Elias Pettersson",
+    "id": 8480012,
+    "pos": "C",
     "status": "Injured Reserve",
-    "type": "Lower Body",
-    "return_date": "2026-12-14",
-    "updated": "2026-12-07T16:13Z",
-    "share": 0.0671,
-    "note": "ir"
+    "type": "Upper Body",
+    "return_date": "2026-12-26",
+    "updated": "2026-12-07T18:50Z",
+    "share": 0.124,
+    "note": "Pettersson (upper body) has no timeline in place for his return to the lineup, Canucks play-by-play announcer Brendan Batchelor reports Monday."
    },
    {
     "name": "Jake DeBrusk",
     "id": 8478498,
     "pos": "L",
-    "status": "Day-To-Day",
-    "type": "Lower Body",
-    "return_date": "2026-12-07",
-    "updated": "2026-12-06T13:46Z",
+    "status": "Out",
+    "type": "Upper Body",
+    "return_date": "2026-12-10",
+    "updated": "2026-12-07T18:44Z",
     "share": 0.0824,
-    "note": "day-to-day"
+    "note": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor."
+   },
+   {
+    "name": "Brendan Gallagher",
+    "id": null,
+    "pos": "RW",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2026-12-16",
+    "updated": "2026-12-07T18:39Z",
+    "share": null,
+    "note": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday."
+   },
+   {
+    "name": "Zeev Buium",
+    "id": 8484798,
+    "pos": "D",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2027-01-02",
+    "updated": "2026-12-07T18:39Z",
+    "share": 0.0671,
+    "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports."
    },
    {
     "name": "Filip Chytil",
@@ -1058,17 +1102,6 @@
     "updated": "2026-12-03T18:32Z",
     "share": null,
     "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
-   },
-   {
-    "name": "Elias Pettersson",
-    "id": 8480012,
-    "pos": "C",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2026-12-10",
-    "updated": "2026-12-03T18:29Z",
-    "share": 0.124,
-    "note": "Pettersson (upper body) will miss the Canucks' next two games and is without a clear recovery timeline, Jeff Paterson of CanucksArmy.com reports Thursday."
    },
    {
     "name": "Guillaume Brisebois",
@@ -1119,23 +1152,12 @@
   ],
   "WSH": [
    {
-    "name": "Rasmus Sandin",
-    "id": null,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Knee",
-    "return_date": "2026-12-07",
-    "updated": "2026-12-01T16:33Z",
-    "share": null,
-    "note": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com."
-   },
-   {
     "name": "Jakob Chychrun",
     "id": 8479345,
     "pos": "D",
     "status": "Injured Reserve",
     "type": "Upper Body",
-    "return_date": "2026-12-07",
+    "return_date": "2026-12-10",
     "updated": "2026-11-30T15:11Z",
     "share": 0.0836,
     "note": "Chychrun (upper body) was placed on injured reserve Monday."
