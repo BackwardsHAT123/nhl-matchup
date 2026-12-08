@@ -42,8 +42,19 @@ jobs:
           path: data/raw/shots_*
           key: shots-${{ steps.season.outputs.cur }}
 
+      # Who dressed in each game (for player form in the parlays); shared with the weekly run's cache.
+      - uses: actions/cache@v6
+        with:
+          path: data/processed/lineups.json
+          key: lineups-${{ steps.season.outputs.cur }}-${{ github.run_id }}
+          restore-keys: lineups-${{ steps.season.outputs.cur }}-
+
       - name: Refresh data and rebuild features
         run: python update_data.py
+
+      - name: Fetch new lineups
+        continue-on-error: true   # missing lineups only weakens the player form blend
+        run: python fetch_lineups.py
 
       - name: Backtest
         run: python backtest.py

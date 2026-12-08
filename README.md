@@ -31,7 +31,9 @@ backtest, runs `export_dashboard.py`, and commits `docs/data/*`. GitHub Pages se
 
 `sgp_model.py` simulates each game's joint outcomes (team shots/goals via a copula using the *measured* correlations,
 shots split among the dressed lineup, goals from each player's shots x shooting%) and ranks 2-3 leg combos by
-**correlation lift** = P(all legs) / product of leg probabilities. `sgp_slate.py` writes `docs/data/sgp.json` daily.
+**correlation lift** = P(all legs) / product of leg probabilities.
+Player goal and shot legs are then mixed 25% toward the player's own current-season hit rate (shrunk over 10 games;
+needs `fetch_lineups.py`); joint probabilities scale with their legs, so the lift is unchanged. `sgp_slate.py` writes `docs/data/sgp.json` daily.
 Legs: team ML, game total 5.5/6.5, top-5 shooters' anytime goal and shots over 1.5/2.5, goalie saves.
 Validate/recalibrate (slow, ~7 min, needs `python3 fetch_lineups.py` first): `sgp_validate.py` -> `sgp_calibrate.py`
 (writes `sgp_calibration.json`, `docs/data/sgp_validation.json`). EV needs the book's SGP price: type it into the dashboard.

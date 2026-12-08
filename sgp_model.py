@@ -30,6 +30,8 @@ TEAM_PRIOR = 10.0          # pseudo-games at league average for team rates
 OT_GOAL_PROB = 0.58
 REG_SCALE = 0.974          # team goal rates already contain OT goals (~0.15/game); strip them before re-adding
 EN_PROB = (0.65, 0.39, 0.13)   # P(leading team adds an empty-net goal | regulation margin 1, 2, 3+); fits ~0.35 EN goals/game        # share of tied-after-60 games decided in OT (rest: shootout)
+FORM_WEIGHT = 0.25         # player legs: weight on his own current-season hit rate (backtest 2026-12-08, NOTES-LOG)
+FORM_PRIOR = 10.0          # pseudo-games pulling that rate toward the simulator's probability
 # order: sog_home, goals_home, sog_away, goals_away
 CORR = np.array([[1, .172, -.184, .042],
                  [.172, 1, .042, .027],
@@ -58,6 +60,25 @@ class Store:
         self.pg_by_game = {k: v for k, v in self.pg.groupby("gameId")}
         self.league_sog = self.t.sog.tail(4000).mean()
         self.league_goals = self.t.goals.tail(4000).mean()
+        self.dressed = self._dressed_games()
+
+    def _dressed_games(self):
+        """One row per skater per game dressed (player_games alone misses games with no shot).
+        Empty if lineups.json is absent (fetch_lineups.py), which switches the form blend off."""
+        rows = [(int(g), p) for g, v in load_lineups().items() for ids in v.values() for p in ids]
+        d = pd.DataFrame(rows, columns=["gameId", "player_id"])
+        d = d.merge(self.pg[["gameId", "player_id", "sog", "goals"]], how="left").fillna({"sog": 0, "goals": 0})
+        d = d.merge(self.tg[["gameId", "date"]].drop_duplicates("gameId"))
+        return {int(k): v for k, v in d.groupby("player_id")}
+
+    def form(self, asof):
+        """player_id -> his dressed games earlier in `asof`'s season."""
+        start = pd.Timestamp(asof.year - (asof.month < 8), 8, 1)
+
+        def games(pid):
+            d = self.dressed.get(pid)
+            return None if d is None else d[(d.date >= start) & (d.date < asof)]
+        return games
 
     def prev_lineup(self, team, asof, lineups):
         """Dressed skater ids from the team's previous game boxscore (what live predictions use)."""
@@ -127,6 +148,12 @@ class GameInputs:
     lam_a: float
     players_h: pd.DataFrame = field(default_factory=pd.DataFrame)
     players_a: pd.DataFrame = field(default_factory=pd.DataFrame)
+    form: object = None
+
+
+def blend_form(p, hits):
+    """Pull probability p toward the player's season hit rate (`hits`: one bool per game dressed)."""
+    return p + FORM_WEIGHT * (hits.sum() - len(hits) * p) / (len(hits) + FORM_PRIOR)
 
 
 def build_inputs(store, home, away, asof, p_home, lineup_h=None, lineup_a=None):
@@ -137,7 +164,7 @@ def build_inputs(store, home, away, asof, p_home, lineup_h=None, lineup_a=None):
     lam_h = 0.5 * (h["gf"] + a["ga"])
     lam_a = 0.5 * (a["gf"] + h["ga"])
     return GameInputs(home, away, p_home, mu_h, mu_a, lam_h, lam_a,
-                      store.players(home, asof, lineup_h), store.players(away, asof, lineup_a))
+                      store.players(home, asof, lineup_h), store.players(away, asof, lineup_a), store.form(asof))
 
 
 def _nb_ppf(u, mu, r=None):
@@ -214,9 +241,19 @@ def _allocate(rng, sog, goals, pl):
 
 
 def make_legs(inp, sim, top_players=5, extra=None):
-    """Candidate legs -> dict label -> (bool array, meta). Meta: market, team, player, line."""
+    """Candidate legs -> dict label -> (bool array, meta). Meta: market, team, player, line, p.
+
+    `p` is the leg's probability: the simulated frequency, except player legs, which get the form blend.
+    """
     legs = {}
-    add = lambda lab, arr, **m: legs.__setitem__(lab, (arr.astype(bool), m))
+    def add(lab, arr, **m):
+        arr = arr.astype(bool)
+        p = float(arr.mean())
+        if m["kind"] in ("atg", "sog") and inp.form:
+            d = inp.form(m["player"])
+            if d is not None:
+                p = float(blend_form(p, d.goals >= 1 if m["kind"] == "atg" else d.sog > m["line"]))
+        legs[lab] = (arr, dict(m, p=p))
     H, A = inp.home, inp.away
     add(f"{H} ML", sim["home_win"], market="ml", team=H, kind="ml", side="h")
     add(f"{A} ML", ~sim["home_win"], market="ml", team=A, kind="ml", side="a")
@@ -257,10 +294,12 @@ def make_legs(inp, sim, top_players=5, extra=None):
 
 def rank_combos(legs, sizes=(2, 3), min_joint=0.04, min_leg=0.15, max_leg=0.88):
     """All compatible 2-3 leg combos with joint prob, independent product, and lift."""
-    names = [k for k, (a, m) in legs.items() if min_leg <= a.mean() <= max_leg]
+    names = [k for k, (a, m) in legs.items() if min_leg <= m["p"] <= max_leg]
     M = np.array([legs[k][0] for k in names], dtype=np.float32)
     meta = [legs[k][1] for k in names]
-    p = M.mean(1)
+    raw = M.mean(1)
+    p = np.array([m["p"] for m in meta])
+    r = p / np.maximum(raw, 1e-9)     # joint probs scale with their legs, so the simulated lift is unchanged
     n = len(names)
 
     def compatible(idx):
@@ -274,8 +313,9 @@ def rank_combos(legs, sizes=(2, 3), min_joint=0.04, min_leg=0.15, max_leg=0.88):
 
     rows = []
     N = M.shape[1]
+    J_pair = lambda i, j, both: min(both.mean() * r[i] * r[j], p[i], p[j])
     if 2 in sizes:
-        J = (M @ M.T) / N
+        J = np.minimum((M @ M.T) / N * np.outer(r, r), np.minimum.outer(p, p))
         for i, j in combinations(range(n), 2):
             if J[i, j] >= min_joint and compatible((i, j)):
                 rows.append(((i, j), J[i, j]))
@@ -284,9 +324,9 @@ def rank_combos(legs, sizes=(2, 3), min_joint=0.04, min_leg=0.15, max_leg=0.88):
             if not compatible((i, j)):
                 continue
             both = M[i] * M[j]
-            if both.mean() < min_joint:
+            if J_pair(i, j, both) < min_joint:
                 continue
-            tri = (M @ both) / N
+            tri = np.minimum((M @ both) / N * r * r[i] * r[j], np.minimum(p, min(p[i], p[j])))
             for k in range(j + 1, n):
                 if tri[k] >= min_joint and compatible((i, j, k)):
                     rows.append(((i, j, k), tri[k]))

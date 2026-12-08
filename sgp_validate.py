@@ -95,7 +95,7 @@ if __name__ == "__main__":
                 continue
             R = realized_game(legs, g, res, ts, st.pg_by_game[g.gameId])
             kinds = {n: m["kind"] for n, (_, m) in legs.items()}
-            leg_rows += [(g.gameId, kinds[n], m.get("line"), float(a.mean()), R[n]) for n, (a, m) in legs.items()]
+            leg_rows += [(g.gameId, kinds[n], m.get("line"), m["p"], R[n]) for n, (a, m) in legs.items()]
             df["hit"] = [all(R[n] for n in idx) for idx in df.idx]
             df["sig"] = ["+".join(sorted(kinds[n] for n in idx)) for idx in df.idx]
             df["gameId"] = g.gameId
