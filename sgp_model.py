@@ -37,6 +37,10 @@ CORR = np.array([[1, .172, -.184, .042],
                  [.172, 1, .042, .027],
                  [-.184, .042, 1, .172],
                  [.042, .027, .172, 1.]])
+# back-to-back (2nd night): scale a B2B team's goals/SOG, and its opponent's when the B2B team is away
+# (rest-days study + out-of-sample fit 2026-12-10, NOTES-LOG; home B2B teams don't allow more)
+B2B_GOALS, AWAY_B2B_OPP_GOALS = 0.93, 1.09
+B2B_SOG, AWAY_B2B_OPP_SOG = 0.955, 1.045
 SOG_R = 75.5               # NB size parameter; var = mu + mu^2/R (refit in sgp_validate.py)
 
 
@@ -87,6 +91,12 @@ class Store:
         if d.empty:
             return None
         return lineups.get(str(int(d.iloc[-1].gameId)), {}).get(team)
+
+    def b2b(self, team, asof):
+        """1 if `team` played the day before `asof` (second night of a back-to-back)."""
+        d = self.by_team[team]
+        d = d[d.date < asof]
+        return int(len(d) > 0 and (pd.Timestamp(asof) - d.date.iloc[-1]).days == 1)
 
     def team_rates(self, team, asof):
         """Shots/goals for and against per game over the last SHARE_WINDOW games, shrunk to league."""
@@ -163,6 +173,11 @@ def build_inputs(store, home, away, asof, p_home, lineup_h=None, lineup_a=None):
     mu_a = float(np.clip(a["sog_for"] + h["sog_against"] - L, 20, 38))
     lam_h = 0.5 * (h["gf"] + a["ga"])
     lam_a = 0.5 * (a["gf"] + h["ga"])
+    hb, ab = store.b2b(home, asof), store.b2b(away, asof)
+    mu_h *= (B2B_SOG if hb else 1) * (AWAY_B2B_OPP_SOG if ab else 1)
+    mu_a *= B2B_SOG if ab else 1
+    lam_h *= (B2B_GOALS if hb else 1) * (AWAY_B2B_OPP_GOALS if ab else 1)
+    lam_a *= B2B_GOALS if ab else 1
     return GameInputs(home, away, p_home, mu_h, mu_a, lam_h, lam_a,
                       store.players(home, asof, lineup_h), store.players(away, asof, lineup_a), store.form(asof))
 

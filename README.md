@@ -32,6 +32,8 @@ backtest, runs `export_dashboard.py`, and commits `docs/data/*`. GitHub Pages se
 `sgp_model.py` simulates each game's joint outcomes (team shots/goals via a copula using the *measured* correlations,
 shots split among the dressed lineup, goals from each player's shots x shooting%) and ranks 2-3 leg combos by
 **correlation lift** = P(all legs) / product of leg probabilities.
+Back-to-backs: a team on the second night gets x0.93 goals and x0.955 shots; when that team is away, its opponent
+gets x1.09 goals and x1.045 shots (a home B2B team allows no more). Fitted out of sample, 2026-12-10.
 Player goal and shot legs are then mixed 25% toward the player's own current-season hit rate (shrunk over 10 games;
 needs `fetch_lineups.py`); joint probabilities scale with their legs, so the lift is unchanged. `sgp_slate.py` writes `docs/data/sgp.json` daily.
 Legs: team ML, game total 5.5/6.5, top-5 shooters' anytime goal and shots over 1.5/2.5, goalie saves.
