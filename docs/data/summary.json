@@ -1,18 +1,10 @@
 {
- "generated_at": "2026-12-16T04:47+00:00",
+ "generated_at": "2026-12-16T09:39+00:00",
  "live": {
-  "n": 409,
-  "acc": 0.5696821515892421,
-  "logloss": 0.6682337720627265,
+  "n": 410,
+  "acc": 0.5707317073170731,
+  "logloss": 0.6680452791265863,
   "recent": [
-   {
-    "date": "2026-12-12",
-    "home": "COL",
-    "away": "WSH",
-    "p_home": 0.555,
-    "home_win": 0,
-    "correct": 0
-   },
    {
     "date": "2026-12-12",
     "home": "DAL",
@@ -167,11 +159,11 @@
    },
    {
     "date": "2026-12-15",
-    "home": "MIN",
-    "away": "TOR",
-    "p_home": 0.662,
-    "home_win": 1,
-    "correct": 1
+    "home": "UTA",
+    "away": "NYI",
+    "p_home": 0.595,
+    "home_win": 0,
+    "correct": 0
    },
    {
     "date": "2026-12-15",
@@ -186,6 +178,14 @@
     "home": "BUF",
     "away": "CGY",
     "p_home": 0.582,
+    "home_win": 1,
+    "correct": 1
+   },
+   {
+    "date": "2026-12-15",
+    "home": "DET",
+    "away": "LAK",
+    "p_home": 0.527,
     "home_win": 1,
     "correct": 1
    },
@@ -215,14 +215,6 @@
    },
    {
     "date": "2026-12-15",
-    "home": "DET",
-    "away": "LAK",
-    "p_home": 0.527,
-    "home_win": 1,
-    "correct": 1
-   },
-   {
-    "date": "2026-12-15",
     "home": "STL",
     "away": "WPG",
     "p_home": 0.59,
@@ -239,11 +231,19 @@
    },
    {
     "date": "2026-12-15",
-    "home": "UTA",
-    "away": "NYI",
-    "p_home": 0.595,
+    "home": "MIN",
+    "away": "TOR",
+    "p_home": 0.662,
+    "home_win": 1,
+    "correct": 1
+   },
+   {
+    "date": "2026-12-15",
+    "home": "DAL",
+    "away": "WSH",
+    "p_home": 0.446,
     "home_win": 0,
-    "correct": 0
+    "correct": 1
    }
   ]
  },
@@ -947,7 +947,7 @@
   {
    "team": "ANA",
    "goalie": "Ville Husso",
-   "p_start": 0.511,
+   "p_start": 0.528,
    "full": {
     "xgf": 0.4593,
     "gsax": -0.655,
@@ -1058,7 +1058,7 @@
   {
    "team": "BOS",
    "goalie": "Jeremy Swayman",
-   "p_start": 0.801,
+   "p_start": 0.666,
    "full": {
     "xgf": 0.5031,
     "gsax": 0.058,
@@ -1169,7 +1169,7 @@
   {
    "team": "BUF",
    "goalie": "Ukko-Pekka Luukkonen",
-   "p_start": 0.952,
+   "p_start": 0.662,
    "full": {
     "xgf": 0.4994,
     "gsax": 0.078,
@@ -1280,7 +1280,7 @@
   {
    "team": "CGY",
    "goalie": "Dustin Wolf",
-   "p_start": 0.592,
+   "p_start": 0.566,
    "full": {
     "xgf": 0.4594,
     "gsax": -0.075,
@@ -1391,7 +1391,7 @@
   {
    "team": "CAR",
    "goalie": "Brandon Bussi",
-   "p_start": 0.622,
+   "p_start": 0.585,
    "full": {
     "xgf": 0.6031,
     "gsax": 0.513,
@@ -1613,7 +1613,7 @@
   {
    "team": "COL",
    "goalie": "Mackenzie Blackwood",
-   "p_start": 0.91,
+   "p_start": 0.511,
    "full": {
     "xgf": 0.5517,
     "gsax": 0.198,
@@ -1724,7 +1724,7 @@
   {
    "team": "CBJ",
    "goalie": "Cam Talbot",
-   "p_start": 0.55,
+   "p_start": 0.573,
    "full": {
     "xgf": 0.473,
     "gsax": 0.514,
@@ -1835,7 +1835,7 @@
   {
    "team": "DAL",
    "goalie": "Jake Oettinger",
-   "p_start": 0.81,
+   "p_start": 0.505,
    "full": {
     "xgf": 0.5058,
     "gsax": 0.607,
@@ -1945,13 +1945,13 @@
   },
   {
    "team": "DET",
-   "goalie": "Daniil Tarasov",
-   "p_start": 0.539,
+   "goalie": "John Gibson",
+   "p_start": 0.537,
    "full": {
     "xgf": 0.4937,
-    "gsax": 0.091,
+    "gsax": -0.395,
     "gp": 32,
-    "starts": 14,
+    "starts": 17,
     "trail": [
      {
       "d": "2026-12-03",
@@ -1960,7 +1960,7 @@
       "gf": 0,
       "ga": 4,
       "xgf": 0.4928,
-      "gsax": 0.841
+      "gsax": -0.247
      },
      {
       "d": "2026-12-05",
@@ -1969,7 +1969,7 @@
       "gf": 3,
       "ga": 6,
       "xgf": 0.4943,
-      "gsax": 0.841
+      "gsax": -0.395
      },
      {
       "d": "2026-12-09",
@@ -1978,7 +1978,7 @@
       "gf": 1,
       "ga": 7,
       "xgf": 0.4937,
-      "gsax": 0.498
+      "gsax": -0.395
      },
      {
       "d": "2026-12-11",
@@ -1987,7 +1987,7 @@
       "gf": 4,
       "ga": 5,
       "xgf": 0.4947,
-      "gsax": 0.256
+      "gsax": -0.395
      },
      {
       "d": "2026-12-12",
@@ -1996,13 +1996,13 @@
       "gf": 4,
       "ga": 4,
       "xgf": 0.4937,
-      "gsax": 0.091
+      "gsax": -0.395
      }
     ]
    },
    "l5": {
     "xgf": 0.4498,
-    "gsax": -1.786,
+    "gsax": -0.293,
     "gp": 5,
     "starts": 5,
     "trail": [
@@ -2013,7 +2013,7 @@
       "gf": 0,
       "ga": 4,
       "xgf": 0.4737,
-      "gsax": 0.806
+      "gsax": 0.325
      },
      {
       "d": "2026-12-05",
@@ -2022,7 +2022,7 @@
       "gf": 3,
       "ga": 6,
       "xgf": 0.4859,
-      "gsax": 0.806
+      "gsax": -0.293
      },
      {
       "d": "2026-12-09",
@@ -2031,7 +2031,7 @@
       "gf": 1,
       "ga": 7,
       "xgf": 0.5096,
-      "gsax": -0.517
+      "gsax": -0.293
      },
      {
       "d": "2026-12-11",
@@ -2040,7 +2040,7 @@
       "gf": 4,
       "ga": 5,
       "xgf": 0.4897,
-      "gsax": -0.826
+      "gsax": -0.293
      },
      {
       "d": "2026-12-12",
@@ -2049,20 +2049,20 @@
       "gf": 4,
       "ga": 4,
       "xgf": 0.4498,
-      "gsax": -1.786
+      "gsax": -0.293
      }
     ]
    }
   },
   {
    "team": "EDM",
-   "goalie": "Tristan Jarry",
-   "p_start": 0.905,
+   "goalie": "Devon Levi",
+   "p_start": 0.532,
    "full": {
     "xgf": 0.4763,
-    "gsax": 0.207,
+    "gsax": 0.025,
     "gp": 36,
-    "starts": 13,
+    "starts": 21,
     "trail": [
      {
       "d": "2026-12-06",
@@ -2071,7 +2071,7 @@
       "gf": 4,
       "ga": 2,
       "xgf": 0.4754,
-      "gsax": 0.072
+      "gsax": -0.053
      },
      {
       "d": "2026-12-08",
@@ -2080,7 +2080,7 @@
       "gf": 5,
       "ga": 1,
       "xgf": 0.4791,
-      "gsax": 0.072
+      "gsax": -0.011
      },
      {
       "d": "2026-12-10",
@@ -2089,7 +2089,7 @@
       "gf": 3,
       "ga": 1,
       "xgf": 0.475,
-      "gsax": 0.207
+      "gsax": -0.011
      },
      {
       "d": "2026-12-12",
@@ -2098,7 +2098,7 @@
       "gf": 1,
       "ga": 0,
       "xgf": 0.4734,
-      "gsax": 0.207
+      "gsax": 0.089
      },
      {
       "d": "2026-12-14",
@@ -2107,13 +2107,13 @@
       "gf": 1,
       "ga": 4,
       "xgf": 0.4763,
-      "gsax": 0.207
+      "gsax": 0.025
      }
     ]
    },
    "l5": {
     "xgf": 0.4978,
-    "gsax": 0.856,
+    "gsax": 0.633,
     "gp": 5,
     "starts": 5,
     "trail": [
@@ -2124,7 +2124,7 @@
       "gf": 4,
       "ga": 2,
       "xgf": 0.5246,
-      "gsax": 0.56
+      "gsax": 0.333
      },
      {
       "d": "2026-12-08",
@@ -2133,7 +2133,7 @@
       "gf": 5,
       "ga": 1,
       "xgf": 0.5474,
-      "gsax": 0.56
+      "gsax": 0.751
      },
      {
       "d": "2026-12-10",
@@ -2142,7 +2142,7 @@
       "gf": 3,
       "ga": 1,
       "xgf": 0.4987,
-      "gsax": 0.856
+      "gsax": 0.751
      },
      {
       "d": "2026-12-12",
@@ -2151,7 +2151,7 @@
       "gf": 1,
       "ga": 0,
       "xgf": 0.4738,
-      "gsax": 0.856
+      "gsax": 1.234
      },
      {
       "d": "2026-12-14",
@@ -2160,7 +2160,7 @@
       "gf": 1,
       "ga": 4,
       "xgf": 0.4978,
-      "gsax": 0.856
+      "gsax": 0.633
      }
     ]
    }
@@ -2168,7 +2168,7 @@
   {
    "team": "FLA",
    "goalie": "Jacob Markstrom",
-   "p_start": 0.937,
+   "p_start": 0.736,
    "full": {
     "xgf": 0.4962,
     "gsax": 0.513,
@@ -2279,7 +2279,7 @@
   {
    "team": "LAK",
    "goalie": "Darcy Kuemper",
-   "p_start": 0.745,
+   "p_start": 0.663,
    "full": {
     "xgf": 0.5028,
     "gsax": -0.343,
@@ -2390,7 +2390,7 @@
   {
    "team": "MIN",
    "goalie": "Jesper Wallstedt",
-   "p_start": 0.824,
+   "p_start": 0.561,
    "full": {
     "xgf": 0.5354,
     "gsax": 0.46,
@@ -2501,7 +2501,7 @@
   {
    "team": "MTL",
    "goalie": "Jacob Fowler",
-   "p_start": 0.924,
+   "p_start": 0.594,
    "full": {
     "xgf": 0.5187,
     "gsax": 0.524,
@@ -2612,7 +2612,7 @@
   {
    "team": "NSH",
    "goalie": "Juuse Saros",
-   "p_start": 0.769,
+   "p_start": 0.509,
    "full": {
     "xgf": 0.4871,
     "gsax": 0.39,
@@ -2723,7 +2723,7 @@
   {
    "team": "NJD",
    "goalie": "Connor Hellebuyck",
-   "p_start": 0.699,
+   "p_start": 0.528,
    "full": {
     "xgf": 0.5503,
     "gsax": 0.499,
@@ -2834,7 +2834,7 @@
   {
    "team": "NYI",
    "goalie": "Ilya Sorokin",
-   "p_start": 0.768,
+   "p_start": 0.641,
    "full": {
     "xgf": 0.4853,
     "gsax": 0.669,
@@ -2945,7 +2945,7 @@
   {
    "team": "NYR",
    "goalie": "Joonas Korpisalo",
-   "p_start": 0.731,
+   "p_start": 0.622,
    "full": {
     "xgf": 0.5089,
     "gsax": -0.103,
@@ -3056,7 +3056,7 @@
   {
    "team": "OTT",
    "goalie": "Linus Ullmark",
-   "p_start": 0.931,
+   "p_start": 0.886,
    "full": {
     "xgf": 0.5486,
     "gsax": 0.61,
@@ -3166,13 +3166,13 @@
   },
   {
    "team": "PHI",
-   "goalie": "Dan Vladar",
-   "p_start": 0.863,
+   "goalie": "Joseph Woll",
+   "p_start": 0.691,
    "full": {
     "xgf": 0.4631,
-    "gsax": -0.367,
+    "gsax": -0.013,
     "gp": 35,
-    "starts": 15,
+    "starts": 20,
     "trail": [
      {
       "d": "2026-12-03",
@@ -3181,7 +3181,7 @@
       "gf": 2,
       "ga": 3,
       "xgf": 0.4522,
-      "gsax": -0.367
+      "gsax": -0.143
      },
      {
       "d": "2026-12-05",
@@ -3190,7 +3190,7 @@
       "gf": 1,
       "ga": 2,
       "xgf": 0.4508,
-      "gsax": -0.367
+      "gsax": -0.132
      },
      {
       "d": "2026-12-08",
@@ -3199,7 +3199,7 @@
       "gf": 3,
       "ga": 4,
       "xgf": 0.463,
-      "gsax": -0.367
+      "gsax": -0.223
      },
      {
       "d": "2026-12-11",
@@ -3208,7 +3208,7 @@
       "gf": 4,
       "ga": 0,
       "xgf": 0.4664,
-      "gsax": -0.367
+      "gsax": -0.042
      },
      {
       "d": "2026-12-14",
@@ -3217,13 +3217,13 @@
       "gf": 3,
       "ga": 3,
       "xgf": 0.4631,
-      "gsax": -0.367
+      "gsax": -0.013
      }
     ]
    },
    "l5": {
     "xgf": 0.5372,
-    "gsax": -0.732,
+    "gsax": 0.194,
     "gp": 5,
     "starts": 5,
     "trail": [
@@ -3234,7 +3234,7 @@
       "gf": 2,
       "ga": 3,
       "xgf": 0.5176,
-      "gsax": -0.732
+      "gsax": -1.28
      },
      {
       "d": "2026-12-05",
@@ -3243,7 +3243,7 @@
       "gf": 1,
       "ga": 2,
       "xgf": 0.5272,
-      "gsax": -0.732
+      "gsax": -1.061
      },
      {
       "d": "2026-12-08",
@@ -3252,7 +3252,7 @@
       "gf": 3,
       "ga": 4,
       "xgf": 0.5617,
-      "gsax": -0.732
+      "gsax": -0.94
      },
      {
       "d": "2026-12-11",
@@ -3261,7 +3261,7 @@
       "gf": 4,
       "ga": 0,
       "xgf": 0.5605,
-      "gsax": -0.732
+      "gsax": 0.178
      },
      {
       "d": "2026-12-14",
@@ -3270,7 +3270,7 @@
       "gf": 3,
       "ga": 3,
       "xgf": 0.5372,
-      "gsax": -0.732
+      "gsax": 0.194
      }
     ]
    }
@@ -3278,7 +3278,7 @@
   {
    "team": "PIT",
    "goalie": "Arturs Silovs",
-   "p_start": 0.647,
+   "p_start": 0.589,
    "full": {
     "xgf": 0.5244,
     "gsax": -0.232,
@@ -3388,13 +3388,13 @@
   },
   {
    "team": "SJS",
-   "goalie": "Alex Nedeljkovic",
-   "p_start": 0.903,
+   "goalie": "Yaroslav Askarov",
+   "p_start": 0.626,
    "full": {
     "xgf": 0.4667,
-    "gsax": -0.458,
+    "gsax": -0.144,
     "gp": 37,
-    "starts": 13,
+    "starts": 24,
     "trail": [
      {
       "d": "2026-12-06",
@@ -3403,7 +3403,7 @@
       "gf": 2,
       "ga": 3,
       "xgf": 0.4628,
-      "gsax": -0.502
+      "gsax": 0.044
      },
      {
       "d": "2026-12-08",
@@ -3412,7 +3412,7 @@
       "gf": 5,
       "ga": 4,
       "xgf": 0.4671,
-      "gsax": -0.502
+      "gsax": -0.045
      },
      {
       "d": "2026-12-09",
@@ -3421,7 +3421,7 @@
       "gf": 3,
       "ga": 6,
       "xgf": 0.4648,
-      "gsax": -0.502
+      "gsax": -0.18
      },
      {
       "d": "2026-12-11",
@@ -3430,7 +3430,7 @@
       "gf": 5,
       "ga": 2,
       "xgf": 0.4668,
-      "gsax": -0.458
+      "gsax": -0.18
      },
      {
       "d": "2026-12-14",
@@ -3439,13 +3439,13 @@
       "gf": 5,
       "ga": 2,
       "xgf": 0.4667,
-      "gsax": -0.458
+      "gsax": -0.144
      }
     ]
    },
    "l5": {
     "xgf": 0.4978,
-    "gsax": -2.068,
+    "gsax": -0.698,
     "gp": 5,
     "starts": 5,
     "trail": [
@@ -3456,7 +3456,7 @@
       "gf": 2,
       "ga": 3,
       "xgf": 0.5128,
-      "gsax": -1.79
+      "gsax": 0.352
      },
      {
       "d": "2026-12-08",
@@ -3465,7 +3465,7 @@
       "gf": 5,
       "ga": 4,
       "xgf": 0.5319,
-      "gsax": -1.79
+      "gsax": 0.187
      },
      {
       "d": "2026-12-09",
@@ -3474,7 +3474,7 @@
       "gf": 3,
       "ga": 6,
       "xgf": 0.5126,
-      "gsax": -1.79
+      "gsax": -0.8
      },
      {
       "d": "2026-12-11",
@@ -3483,7 +3483,7 @@
       "gf": 5,
       "ga": 2,
       "xgf": 0.5419,
-      "gsax": -2.068
+      "gsax": -0.8
      },
      {
       "d": "2026-12-14",
@@ -3492,7 +3492,7 @@
       "gf": 5,
       "ga": 2,
       "xgf": 0.4978,
-      "gsax": -2.068
+      "gsax": -0.698
      }
     ]
    }
@@ -3500,7 +3500,7 @@
   {
    "team": "SEA",
    "goalie": "Joey Daccord",
-   "p_start": 0.645,
+   "p_start": 0.636,
    "full": {
     "xgf": 0.4402,
     "gsax": -0.602,
@@ -3611,7 +3611,7 @@
   {
    "team": "STL",
    "goalie": "Joel Hofer",
-   "p_start": 0.882,
+   "p_start": 0.737,
    "full": {
     "xgf": 0.4926,
     "gsax": 0.531,
@@ -3722,7 +3722,7 @@
   {
    "team": "TBL",
    "goalie": "Andrei Vasilevskiy",
-   "p_start": 0.824,
+   "p_start": 0.663,
    "full": {
     "xgf": 0.5504,
     "gsax": 0.211,
@@ -3833,7 +3833,7 @@
   {
    "team": "TOR",
    "goalie": "Anthony Stolarz",
-   "p_start": 0.716,
+   "p_start": 0.635,
    "full": {
     "xgf": 0.4737,
     "gsax": 0.276,
@@ -3944,7 +3944,7 @@
   {
    "team": "UTA",
    "goalie": "Sebastian Cossa",
-   "p_start": 0.929,
+   "p_start": 0.53,
    "full": {
     "xgf": 0.5525,
     "gsax": -0.68,
@@ -4055,7 +4055,7 @@
   {
    "team": "VAN",
    "goalie": "Leevi Merilinen",
-   "p_start": 0.888,
+   "p_start": 0.547,
    "full": {
     "xgf": 0.4086,
     "gsax": -0.233,
@@ -4166,7 +4166,7 @@
   {
    "team": "VGK",
    "goalie": "Carter Hart",
-   "p_start": 0.672,
+   "p_start": 0.662,
    "full": {
     "xgf": 0.521,
     "gsax": -0.288,
@@ -4277,7 +4277,7 @@
   {
    "team": "WSH",
    "goalie": "Logan Thompson",
-   "p_start": 0.938,
+   "p_start": 0.751,
    "full": {
     "xgf": 0.5602,
     "gsax": -0.019,
@@ -4388,7 +4388,7 @@
   {
    "team": "WPG",
    "goalie": "Nico Daws",
-   "p_start": 0.582,
+   "p_start": 0.517,
    "full": {
     "xgf": 0.4719,
     "gsax": 0.07,
