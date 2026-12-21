@@ -1,2374 +1,38 @@
 {
- "generated_at": "2026-12-21T00:47+00:00",
+ "generated_at": "2026-12-21T19:51+00:00",
  "min_joint": 0.06,
  "n_sim": 20000,
  "odds_games": 0,
  "priced_plays": 0,
  "games": [
   {
-   "gameId": 2026020577,
-   "date": "2026-12-20",
-   "home": "CHI",
-   "away": "OTT",
-   "start_utc": "2026-12-20T13:00:00Z",
-   "p_home": 0.3164,
-   "priced": false,
-   "exp_total": 6.08,
-   "p_over55": 0.575,
-   "p_over65": 0.399,
-   "plays": [
-    {
-     "legs": [
-      "CHI ML",
-      "Over 5.5",
-      "Roman Kantserov anytime goal"
-     ],
-     "leg_probs": [
-      0.315,
-      0.575,
-      0.229
-     ],
-     "p_joint": 0.0718,
-     "p_raw": 0.0678,
-     "p_indep": 0.0416,
-     "lift": 1.727,
-     "fair_odds": 1292,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "CHI ML",
-      "Over 5.5",
-      "Frank Nazar anytime goal"
-     ],
-     "leg_probs": [
-      0.315,
-      0.575,
-      0.261
-     ],
-     "p_joint": 0.0802,
-     "p_raw": 0.0757,
-     "p_indep": 0.0474,
-     "lift": 1.691,
-     "fair_odds": 1147,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "CHI ML",
-      "Frank Nazar anytime goal",
-      "CHI goalie over 23.5 saves"
-     ],
-     "leg_probs": [
-      0.315,
-      0.261,
-      0.479
-     ],
-     "p_joint": 0.065,
-     "p_raw": 0.0614,
-     "p_indep": 0.0395,
-     "lift": 1.646,
-     "fair_odds": 1438,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "CHI ML",
-      "Frank Nazar anytime goal",
-      "OTT goalie under 19.5 saves"
-     ],
-     "leg_probs": [
-      0.315,
-      0.261,
-      0.484
-     ],
-     "p_joint": 0.0654,
-     "p_raw": 0.0617,
-     "p_indep": 0.0399,
-     "lift": 1.639,
-     "fair_odds": 1429,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "CHI ML",
-      "Frank Nazar anytime goal",
-      "CHI goalie over 21.5 saves"
-     ],
-     "leg_probs": [
-      0.315,
-      0.261,
-      0.613
-     ],
-     "p_joint": 0.0828,
-     "p_raw": 0.0782,
-     "p_indep": 0.0505,
-     "lift": 1.638,
-     "fair_odds": 1108,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "CHI ML",
-      "Roman Kantserov anytime goal",
-      "CHI goalie over 21.5 saves"
-     ],
-     "leg_probs": [
-      0.315,
-      0.229,
-      0.613
-     ],
-     "p_joint": 0.0714,
-     "p_raw": 0.0674,
-     "p_indep": 0.0443,
-     "lift": 1.611,
-     "fair_odds": 1300,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "OTT ML",
-      "Over 6.5",
-      "Shane Pinto anytime goal"
-     ],
-     "leg_probs": [
-      0.685,
-      0.399,
-      0.255
-     ],
-     "p_joint": 0.1113,
-     "p_raw": 0.1077,
-     "p_indep": 0.0696,
-     "lift": 1.6,
-     "fair_odds": 798,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "OTT ML",
-      "Over 6.5",
-      "Michael Amadio anytime goal"
-     ],
-     "leg_probs": [
-      0.685,
-      0.399,
-      0.218
-     ],
-     "p_joint": 0.0941,
-     "p_raw": 0.0889,
-     "p_indep": 0.0596,
-     "lift": 1.581,
-     "fair_odds": 962,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Frank Nazar anytime goal"
-     ],
-     "leg_probs": [
-      0.575,
-      0.261
-     ],
-     "p_joint": 0.1896,
-     "p_raw": 0.1896,
-     "p_indep": 0.1503,
-     "lift": 1.261,
-     "fair_odds": 428,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "OTT ML",
-      "Over 5.5",
-      "Tim Sttzle anytime goal"
-     ],
-     "leg_probs": [
-      0.685,
-      0.575,
-      0.32
-     ],
-     "p_joint": 0.1768,
-     "p_raw": 0.1768,
-     "p_indep": 0.1262,
-     "lift": 1.401,
-     "fair_odds": 466,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Tim Sttzle anytime goal"
-     ],
-     "leg_probs": [
-      0.399,
-      0.32
-     ],
-     "p_joint": 0.169,
-     "p_raw": 0.169,
-     "p_indep": 0.1279,
-     "lift": 1.321,
-     "fair_odds": 492,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Roman Kantserov anytime goal"
-     ],
-     "leg_probs": [
-      0.575,
-      0.229
-     ],
-     "p_joint": 0.1664,
-     "p_raw": 0.1665,
-     "p_indep": 0.1319,
-     "lift": 1.262,
-     "fair_odds": 501,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "OTT ML",
-      "Over 5.5",
-      "Drake Batherson anytime goal"
-     ],
-     "leg_probs": [
-      0.685,
-      0.575,
-      0.283
-     ],
-     "p_joint": 0.1526,
-     "p_raw": 0.1526,
-     "p_indep": 0.1116,
-     "lift": 1.368,
-     "fair_odds": 555,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Drake Batherson anytime goal"
-     ],
-     "leg_probs": [
-      0.399,
-      0.283
-     ],
-     "p_joint": 0.1438,
-     "p_raw": 0.1438,
-     "p_indep": 0.1131,
-     "lift": 1.271,
-     "fair_odds": 596,
-     "sig": "atg+total"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020576,
-   "date": "2026-12-20",
-   "home": "BOS",
-   "away": "PHI",
-   "start_utc": "2026-12-20T18:00:00Z",
-   "p_home": 0.5872,
-   "priced": false,
-   "exp_total": 6.17,
-   "p_over55": 0.586,
-   "p_over65": 0.411,
-   "plays": [
-    {
-     "legs": [
-      "PHI ML",
-      "Over 6.5",
-      "Travis Konecny anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.411,
-      0.224
-     ],
-     "p_joint": 0.067,
-     "p_raw": 0.0633,
-     "p_indep": 0.0382,
-     "lift": 1.753,
-     "fair_odds": 1392,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 5.5",
-      "Tyson Foerster anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.586,
-      0.201
-     ],
-     "p_joint": 0.0833,
-     "p_raw": 0.0787,
-     "p_indep": 0.0489,
-     "lift": 1.704,
-     "fair_odds": 1100,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 6.5",
-      "Matvei Michkov anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.411,
-      0.233
-     ],
-     "p_joint": 0.0675,
-     "p_raw": 0.0637,
-     "p_indep": 0.0398,
-     "lift": 1.697,
-     "fair_odds": 1382,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 5.5",
-      "Denver Barkey anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.586,
-      0.168
-     ],
-     "p_joint": 0.0684,
-     "p_raw": 0.0645,
-     "p_indep": 0.0408,
-     "lift": 1.674,
-     "fair_odds": 1363,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 5.5",
-      "Christian Dvorak anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.586,
-      0.173
-     ],
-     "p_joint": 0.0691,
-     "p_raw": 0.0652,
-     "p_indep": 0.0419,
-     "lift": 1.648,
-     "fair_odds": 1347,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BOS ML",
-      "Over 6.5",
-      "David Pastrnak anytime goal"
-     ],
-     "leg_probs": [
-      0.585,
-      0.411,
-      0.234
-     ],
-     "p_joint": 0.0924,
-     "p_raw": 0.0873,
-     "p_indep": 0.0562,
-     "lift": 1.644,
-     "fair_odds": 982,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 5.5",
-      "Travis Konecny anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.586,
-      0.224
-     ],
-     "p_joint": 0.0894,
-     "p_raw": 0.0845,
-     "p_indep": 0.0544,
-     "lift": 1.644,
-     "fair_odds": 1018,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 5.5",
-      "Matvei Michkov anytime goal"
-     ],
-     "leg_probs": [
-      0.415,
-      0.586,
-      0.233
-     ],
-     "p_joint": 0.0912,
-     "p_raw": 0.0861,
-     "p_indep": 0.0566,
-     "lift": 1.61,
-     "fair_odds": 997,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Morgan Geekie anytime goal"
-     ],
-     "leg_probs": [
-      0.411,
-      0.304
-     ],
-     "p_joint": 0.1639,
-     "p_raw": 0.1639,
-     "p_indep": 0.1249,
-     "lift": 1.312,
-     "fair_odds": 510,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "BOS ML",
-      "Over 5.5",
-      "Morgan Geekie anytime goal"
-     ],
-     "leg_probs": [
-      0.585,
-      0.586,
-      0.304
-     ],
-     "p_joint": 0.1485,
-     "p_raw": 0.1485,
-     "p_indep": 0.1041,
-     "lift": 1.426,
-     "fair_odds": 573,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Tyson Foerster anytime goal"
-     ],
-     "leg_probs": [
-      0.586,
-      0.201
-     ],
-     "p_joint": 0.1479,
-     "p_raw": 0.1479,
-     "p_indep": 0.1179,
-     "lift": 1.254,
-     "fair_odds": 576,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "JJ Peterka anytime goal"
-     ],
-     "leg_probs": [
-      0.411,
-      0.259
-     ],
-     "p_joint": 0.1433,
-     "p_raw": 0.1385,
-     "p_indep": 0.1066,
-     "lift": 1.343,
-     "fair_odds": 598,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "BOS ML",
-      "Morgan Geekie anytime goal",
-      "BOS goalie over 22.5 saves"
-     ],
-     "leg_probs": [
-      0.585,
-      0.304,
-      0.617
-     ],
-     "p_joint": 0.1405,
-     "p_raw": 0.1405,
-     "p_indep": 0.1097,
-     "lift": 1.281,
-     "fair_odds": 612,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "David Pastrnak anytime goal"
-     ],
-     "leg_probs": [
-      0.411,
-      0.234
-     ],
-     "p_joint": 0.132,
-     "p_raw": 0.1277,
-     "p_indep": 0.0961,
-     "lift": 1.374,
-     "fair_odds": 658,
-     "sig": "atg+total"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020578,
-   "date": "2026-12-20",
-   "home": "DET",
-   "away": "TBL",
-   "start_utc": "2026-12-20T22:00:00Z",
-   "p_home": 0.4467,
-   "priced": false,
-   "exp_total": 5.78,
-   "p_over55": 0.52,
-   "p_over65": 0.348,
-   "plays": [
-    {
-     "legs": [
-      "DET ML",
-      "Over 6.5",
-      "Alex DeBrincat anytime goal"
-     ],
-     "leg_probs": [
-      0.446,
-      0.348,
-      0.274
-     ],
-     "p_joint": 0.0748,
-     "p_raw": 0.0706,
-     "p_indep": 0.0426,
-     "lift": 1.758,
-     "fair_odds": 1237,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 6.5",
-      "Nikita Kucherov anytime goal"
-     ],
-     "leg_probs": [
-      0.554,
-      0.348,
-      0.256
-     ],
-     "p_joint": 0.0866,
-     "p_raw": 0.0817,
-     "p_indep": 0.0494,
-     "lift": 1.751,
-     "fair_odds": 1055,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 5.5",
-      "Ilya Mikheyev anytime goal"
-     ],
-     "leg_probs": [
-      0.554,
-      0.52,
-      0.167
-     ],
-     "p_joint": 0.0816,
-     "p_raw": 0.077,
-     "p_indep": 0.0481,
-     "lift": 1.698,
-     "fair_odds": 1126,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 5.5",
-      "Viktor Arvidsson anytime goal"
-     ],
-     "leg_probs": [
-      0.446,
-      0.52,
-      0.206
-     ],
-     "p_joint": 0.0803,
-     "p_raw": 0.0758,
-     "p_indep": 0.0478,
-     "lift": 1.681,
-     "fair_odds": 1145,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 5.5",
-      "Emmitt Finnie anytime goal"
-     ],
-     "leg_probs": [
-      0.446,
-      0.52,
-      0.189
-     ],
-     "p_joint": 0.073,
-     "p_raw": 0.069,
-     "p_indep": 0.0439,
-     "lift": 1.664,
-     "fair_odds": 1269,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 5.5",
-      "John Carlson anytime goal"
-     ],
-     "leg_probs": [
-      0.554,
-      0.52,
-      0.173
-     ],
-     "p_joint": 0.0822,
-     "p_raw": 0.0776,
-     "p_indep": 0.05,
-     "lift": 1.644,
-     "fair_odds": 1117,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 5.5",
-      "Lucas Raymond anytime goal"
-     ],
-     "leg_probs": [
-      0.446,
-      0.52,
-      0.232
-     ],
-     "p_joint": 0.0881,
-     "p_raw": 0.0831,
-     "p_indep": 0.0538,
-     "lift": 1.637,
-     "fair_odds": 1036,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 5.5",
-      "Brayden Point anytime goal"
-     ],
-     "leg_probs": [
-      0.554,
-      0.52,
-      0.18
-     ],
-     "p_joint": 0.0846,
-     "p_raw": 0.0799,
-     "p_indep": 0.0518,
-     "lift": 1.634,
-     "fair_odds": 1082,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Alex DeBrincat anytime goal"
-     ],
-     "leg_probs": [
-      0.52,
-      0.274
-     ],
-     "p_joint": 0.1835,
-     "p_raw": 0.1835,
-     "p_indep": 0.1426,
-     "lift": 1.286,
-     "fair_odds": 445,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Alex DeBrincat over 1.5 SOG",
-      "Jake Guentzel anytime goal"
-     ],
-     "leg_probs": [
-      0.52,
-      0.793,
-      0.341
-     ],
-     "p_joint": 0.181,
-     "p_raw": 0.1825,
-     "p_indep": 0.1409,
-     "lift": 1.284,
-     "fair_odds": 453,
-     "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Nikita Kucherov anytime goal"
-     ],
-     "leg_probs": [
-      0.554,
-      0.256
-     ],
-     "p_joint": 0.1799,
-     "p_raw": 0.1799,
-     "p_indep": 0.1419,
-     "lift": 1.268,
-     "fair_odds": 456,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Nikita Kucherov anytime goal"
-     ],
-     "leg_probs": [
-      0.52,
-      0.256
-     ],
-     "p_joint": 0.168,
-     "p_raw": 0.168,
-     "p_indep": 0.1333,
-     "lift": 1.261,
-     "fair_odds": 495,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jake Guentzel anytime goal"
-     ],
-     "leg_probs": [
-      0.348,
-      0.341
-     ],
-     "p_joint": 0.1598,
-     "p_raw": 0.1598,
-     "p_indep": 0.1189,
-     "lift": 1.344,
-     "fair_odds": 526,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Alex DeBrincat anytime goal"
-     ],
-     "leg_probs": [
-      0.446,
-      0.274
-     ],
-     "p_joint": 0.1587,
-     "p_raw": 0.1587,
-     "p_indep": 0.1222,
-     "lift": 1.299,
-     "fair_odds": 530,
-     "sig": "atg+ml"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020580,
-   "date": "2026-12-20",
-   "home": "WPG",
-   "away": "DAL",
-   "start_utc": "2026-12-20T22:00:00Z",
-   "p_home": 0.4735,
-   "priced": false,
-   "exp_total": 5.96,
-   "p_over55": 0.552,
-   "p_over65": 0.381,
-   "plays": [
-    {
-     "legs": [
-      "WPG ML",
-      "Over 6.5",
-      "Morgan Barron anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.381,
-      0.226
-     ],
-     "p_joint": 0.0731,
-     "p_raw": 0.0691,
-     "p_indep": 0.0407,
-     "lift": 1.796,
-     "fair_odds": 1267,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 6.5",
-      "Mark Scheifele anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.381,
-      0.204
-     ],
-     "p_joint": 0.0649,
-     "p_raw": 0.0613,
-     "p_indep": 0.0368,
-     "lift": 1.763,
-     "fair_odds": 1440,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 6.5",
-      "Roope Hintz anytime goal"
-     ],
-     "leg_probs": [
-      0.526,
-      0.381,
-      0.201
-     ],
-     "p_joint": 0.0702,
-     "p_raw": 0.0663,
-     "p_indep": 0.0402,
-     "lift": 1.745,
-     "fair_odds": 1324,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Cole Perfetti anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.552,
-      0.186
-     ],
-     "p_joint": 0.081,
-     "p_raw": 0.0765,
-     "p_indep": 0.0486,
-     "lift": 1.669,
-     "fair_odds": 1134,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Mark Scheifele anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.552,
-      0.204
-     ],
-     "p_joint": 0.0885,
-     "p_raw": 0.0836,
-     "p_indep": 0.0533,
-     "lift": 1.66,
-     "fair_odds": 1029,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Gabriel Vilardi anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.552,
-      0.159
-     ],
-     "p_joint": 0.0687,
-     "p_raw": 0.0649,
-     "p_indep": 0.0416,
-     "lift": 1.655,
-     "fair_odds": 1355,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Morgan Barron anytime goal"
-     ],
-     "leg_probs": [
-      0.474,
-      0.552,
-      0.226
-     ],
-     "p_joint": 0.0956,
-     "p_raw": 0.0925,
-     "p_indep": 0.059,
-     "lift": 1.622,
-     "fair_odds": 946,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 5.5",
-      "Roope Hintz anytime goal"
-     ],
-     "leg_probs": [
-      0.526,
-      0.552,
-      0.201
-     ],
-     "p_joint": 0.0939,
-     "p_raw": 0.0908,
-     "p_indep": 0.0583,
-     "lift": 1.611,
-     "fair_odds": 965,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Kyle Connor anytime goal"
-     ],
-     "leg_probs": [
-      0.381,
-      0.4
-     ],
-     "p_joint": 0.1996,
-     "p_raw": 0.1996,
-     "p_indep": 0.1522,
-     "lift": 1.312,
-     "fair_odds": 401,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jason Robertson anytime goal"
-     ],
-     "leg_probs": [
-      0.381,
-      0.379
-     ],
-     "p_joint": 0.1886,
-     "p_raw": 0.1886,
-     "p_indep": 0.1444,
-     "lift": 1.307,
-     "fair_odds": 430,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Wyatt Johnston anytime goal"
-     ],
-     "leg_probs": [
-      0.381,
-      0.379
-     ],
-     "p_joint": 0.1884,
-     "p_raw": 0.1884,
-     "p_indep": 0.1443,
-     "lift": 1.306,
-     "fair_odds": 431,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Jason Robertson anytime goal",
-      "DAL goalie over 19.5 saves"
-     ],
-     "leg_probs": [
-      0.526,
-      0.379,
-      0.645
-     ],
-     "p_joint": 0.1689,
-     "p_raw": 0.1689,
-     "p_indep": 0.1286,
-     "lift": 1.313,
-     "fair_odds": 492,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Wyatt Johnston anytime goal",
-      "DAL goalie over 19.5 saves"
-     ],
-     "leg_probs": [
-      0.526,
-      0.379,
-      0.645
-     ],
-     "p_joint": 0.1672,
-     "p_raw": 0.1673,
-     "p_indep": 0.1285,
-     "lift": 1.301,
-     "fair_odds": 498,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Kyle Connor anytime goal",
-      "Jason Robertson over 2.5 SOG"
-     ],
-     "leg_probs": [
-      0.474,
-      0.4,
-      0.704
-     ],
-     "p_joint": 0.1666,
-     "p_raw": 0.168,
-     "p_indep": 0.1332,
-     "lift": 1.251,
-     "fair_odds": 500,
-     "sig": "atg+ml+sog"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020579,
-   "date": "2026-12-20",
-   "home": "BUF",
-   "away": "LAK",
-   "start_utc": "2026-12-20T23:00:00Z",
-   "p_home": 0.5613,
-   "priced": false,
-   "exp_total": 6.36,
-   "p_over55": 0.616,
-   "p_over65": 0.447,
-   "plays": [
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Artemi Panarin anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.447,
-      0.24
-     ],
-     "p_joint": 0.0799,
-     "p_raw": 0.0755,
-     "p_indep": 0.047,
-     "lift": 1.701,
-     "fair_odds": 1151,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 6.5",
-      "Josh Doan anytime goal"
-     ],
-     "leg_probs": [
-      0.562,
-      0.447,
-      0.197
-     ],
-     "p_joint": 0.0834,
-     "p_raw": 0.0788,
-     "p_indep": 0.0494,
-     "lift": 1.69,
-     "fair_odds": 1098,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Quinton Byfield anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.447,
-      0.202
-     ],
-     "p_joint": 0.0663,
-     "p_raw": 0.0626,
-     "p_indep": 0.0395,
-     "lift": 1.676,
-     "fair_odds": 1409,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Adrian Kempe anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.447,
-      0.258
-     ],
-     "p_joint": 0.0839,
-     "p_raw": 0.0792,
-     "p_indep": 0.0504,
-     "lift": 1.665,
-     "fair_odds": 1092,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 6.5",
-      "Zach Benson anytime goal"
-     ],
-     "leg_probs": [
-      0.562,
-      0.447,
-      0.222
-     ],
-     "p_joint": 0.0924,
-     "p_raw": 0.0872,
-     "p_indep": 0.0557,
-     "lift": 1.66,
-     "fair_odds": 983,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Alex Laferriere anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.447,
-      0.301
-     ],
-     "p_joint": 0.0946,
-     "p_raw": 0.0915,
-     "p_indep": 0.059,
-     "lift": 1.604,
-     "fair_odds": 957,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 5.5",
-      "Quinton Byfield anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.616,
-      0.202
-     ],
-     "p_joint": 0.0871,
-     "p_raw": 0.0823,
-     "p_indep": 0.0546,
-     "lift": 1.596,
-     "fair_odds": 1048,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 6.5",
-      "Jiri Kulich anytime goal"
-     ],
-     "leg_probs": [
-      0.562,
-      0.447,
-      0.216
-     ],
-     "p_joint": 0.0862,
-     "p_raw": 0.0814,
-     "p_indep": 0.0543,
-     "lift": 1.589,
-     "fair_odds": 1060,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jack Quinn anytime goal"
-     ],
-     "leg_probs": [
-      0.447,
-      0.352
-     ],
-     "p_joint": 0.2017,
-     "p_raw": 0.2017,
-     "p_indep": 0.1573,
-     "lift": 1.282,
-     "fair_odds": 396,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Tage Thompson anytime goal"
-     ],
-     "leg_probs": [
-      0.447,
-      0.347
-     ],
-     "p_joint": 0.1986,
-     "p_raw": 0.1986,
-     "p_indep": 0.1547,
-     "lift": 1.283,
-     "fair_odds": 404,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 5.5",
-      "Jack Quinn anytime goal"
-     ],
-     "leg_probs": [
-      0.562,
-      0.616,
-      0.352
-     ],
-     "p_joint": 0.1751,
-     "p_raw": 0.1751,
-     "p_indep": 0.1219,
-     "lift": 1.436,
-     "fair_odds": 471,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Alex Laferriere anytime goal"
-     ],
-     "leg_probs": [
-      0.447,
-      0.301
-     ],
-     "p_joint": 0.1745,
-     "p_raw": 0.1745,
-     "p_indep": 0.1345,
-     "lift": 1.297,
-     "fair_odds": 473,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 5.5",
-      "Tage Thompson anytime goal"
-     ],
-     "leg_probs": [
-      0.562,
-      0.616,
-      0.347
-     ],
-     "p_joint": 0.1713,
-     "p_raw": 0.1713,
-     "p_indep": 0.12,
-     "lift": 1.428,
-     "fair_odds": 484,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Alex Laferriere anytime goal"
-     ],
-     "leg_probs": [
-      0.438,
-      0.301
-     ],
-     "p_joint": 0.1689,
-     "p_raw": 0.1689,
-     "p_indep": 0.132,
-     "lift": 1.279,
-     "fair_odds": 492,
-     "sig": "atg+ml"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020581,
-   "date": "2026-12-20",
-   "home": "NJD",
-   "away": "NSH",
-   "start_utc": "2026-12-21T00:00:00Z",
-   "p_home": 0.6158,
-   "priced": false,
-   "exp_total": 6.23,
-   "p_over55": 0.593,
-   "p_over65": 0.425,
-   "plays": [
-    {
-     "legs": [
-      "NSH ML",
-      "Over 6.5",
-      "Filip Forsberg anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.425,
-      0.298
-     ],
-     "p_joint": 0.0844,
-     "p_raw": 0.0797,
-     "p_indep": 0.0485,
-     "lift": 1.738,
-     "fair_odds": 1085,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 5.5",
-      "Ross Colton anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.593,
-      0.168
-     ],
-     "p_joint": 0.0664,
-     "p_raw": 0.0627,
-     "p_indep": 0.0382,
-     "lift": 1.737,
-     "fair_odds": 1407,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 5.5",
-      "Ryan O'Reilly anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.593,
-      0.177
-     ],
-     "p_joint": 0.0696,
-     "p_raw": 0.0657,
-     "p_indep": 0.0402,
-     "lift": 1.732,
-     "fair_odds": 1336,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 6.5",
-      "Steven Stamkos anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.425,
-      0.28
-     ],
-     "p_joint": 0.0778,
-     "p_raw": 0.0735,
-     "p_indep": 0.0456,
-     "lift": 1.707,
-     "fair_odds": 1185,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 5.5",
-      "Jonathan Marchessault anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.593,
-      0.171
-     ],
-     "p_joint": 0.0658,
-     "p_raw": 0.0622,
-     "p_indep": 0.0389,
-     "lift": 1.693,
-     "fair_odds": 1419,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Jonathan Marchessault anytime goal",
-      "NSH goalie over 23.5 saves"
-     ],
-     "leg_probs": [
-      0.383,
-      0.171,
-      0.6
-     ],
-     "p_joint": 0.0637,
-     "p_raw": 0.0602,
-     "p_indep": 0.0394,
-     "lift": 1.618,
-     "fair_odds": 1469,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "NJD ML",
-      "Over 6.5",
-      "Connor Brown anytime goal"
-     ],
-     "leg_probs": [
-      0.617,
-      0.425,
-      0.274
-     ],
-     "p_joint": 0.115,
-     "p_raw": 0.1113,
-     "p_indep": 0.0719,
-     "lift": 1.6,
-     "fair_odds": 769,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 5.5",
-      "Filip Forsberg anytime goal"
-     ],
-     "leg_probs": [
-      0.383,
-      0.593,
-      0.298
-     ],
-     "p_joint": 0.1079,
-     "p_raw": 0.1043,
-     "p_indep": 0.0677,
-     "lift": 1.594,
-     "fair_odds": 827,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Filip Forsberg anytime goal"
-     ],
-     "leg_probs": [
-      0.425,
-      0.298
-     ],
-     "p_joint": 0.1711,
-     "p_raw": 0.1712,
-     "p_indep": 0.1267,
-     "lift": 1.351,
-     "fair_odds": 484,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Jack Hughes over 1.5 SOG",
-      "Filip Forsberg anytime goal"
-     ],
-     "leg_probs": [
-      0.593,
-      0.76,
-      0.298
-     ],
-     "p_joint": 0.1677,
-     "p_raw": 0.1692,
-     "p_indep": 0.1341,
-     "lift": 1.251,
-     "fair_odds": 496,
-     "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jack Hughes anytime goal"
-     ],
-     "leg_probs": [
-      0.425,
-      0.296
-     ],
-     "p_joint": 0.1639,
-     "p_raw": 0.164,
-     "p_indep": 0.1257,
-     "lift": 1.304,
-     "fair_odds": 510,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Steven Stamkos anytime goal"
-     ],
-     "leg_probs": [
-      0.425,
-      0.28
-     ],
-     "p_joint": 0.1605,
-     "p_raw": 0.1605,
-     "p_indep": 0.119,
-     "lift": 1.349,
-     "fair_odds": 523,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Nico Hischier anytime goal"
-     ],
-     "leg_probs": [
-      0.425,
-      0.29
-     ],
-     "p_joint": 0.1602,
-     "p_raw": 0.1602,
-     "p_indep": 0.1234,
-     "lift": 1.297,
-     "fair_odds": 524,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Jack Hughes over 1.5 SOG",
-      "Steven Stamkos anytime goal"
-     ],
-     "leg_probs": [
-      0.593,
-      0.76,
-      0.28
-     ],
-     "p_joint": 0.1588,
-     "p_raw": 0.1602,
-     "p_indep": 0.1259,
-     "lift": 1.261,
-     "fair_odds": 530,
-     "sig": "atg+sog+total"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020582,
-   "date": "2026-12-20",
-   "home": "NYI",
-   "away": "NYR",
-   "start_utc": "2026-12-21T00:00:00Z",
-   "p_home": 0.5071,
-   "priced": false,
-   "exp_total": 5.89,
-   "p_over55": 0.541,
-   "p_over65": 0.371,
-   "plays": [
-    {
-     "legs": [
-      "NYI ML",
-      "Over 6.5",
-      "Matthew Schaefer anytime goal"
-     ],
-     "leg_probs": [
-      0.508,
-      0.371,
-      0.222
-     ],
-     "p_joint": 0.0764,
-     "p_raw": 0.0721,
-     "p_indep": 0.0419,
-     "lift": 1.825,
-     "fair_odds": 1209,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "J.T. Miller anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.371,
-      0.212
-     ],
-     "p_joint": 0.0693,
-     "p_raw": 0.0654,
-     "p_indep": 0.0387,
-     "lift": 1.792,
-     "fair_odds": 1343,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYI ML",
-      "Over 6.5",
-      "Simon Holmstrom anytime goal"
-     ],
-     "leg_probs": [
-      0.508,
-      0.371,
-      0.223
-     ],
-     "p_joint": 0.0735,
-     "p_raw": 0.0694,
-     "p_indep": 0.0421,
-     "lift": 1.748,
-     "fair_odds": 1260,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "Tye Kartye anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.371,
-      0.237
-     ],
-     "p_joint": 0.0752,
-     "p_raw": 0.071,
-     "p_indep": 0.0432,
-     "lift": 1.742,
-     "fair_odds": 1229,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "Alexis Lafrenire anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.371,
-      0.273
-     ],
-     "p_joint": 0.0846,
-     "p_raw": 0.0799,
-     "p_indep": 0.0498,
-     "lift": 1.699,
-     "fair_odds": 1082,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "Mika Zibanejad anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.371,
-      0.251
-     ],
-     "p_joint": 0.0777,
-     "p_raw": 0.0734,
-     "p_indep": 0.0458,
-     "lift": 1.696,
-     "fair_odds": 1186,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "Will Cuylle anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.371,
-      0.257
-     ],
-     "p_joint": 0.0794,
-     "p_raw": 0.0749,
-     "p_indep": 0.0469,
-     "lift": 1.69,
-     "fair_odds": 1160,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYI ML",
-      "Over 5.5",
-      "Emil Heineman anytime goal"
-     ],
-     "leg_probs": [
-      0.508,
-      0.541,
-      0.18
-     ],
-     "p_joint": 0.0826,
-     "p_raw": 0.078,
-     "p_indep": 0.0495,
-     "lift": 1.67,
-     "fair_odds": 1110,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Alexis Lafrenire anytime goal"
-     ],
-     "leg_probs": [
-      0.541,
-      0.273
-     ],
-     "p_joint": 0.185,
-     "p_raw": 0.185,
-     "p_indep": 0.1475,
-     "lift": 1.254,
-     "fair_odds": 441,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Will Cuylle anytime goal"
-     ],
-     "leg_probs": [
-      0.541,
-      0.257
-     ],
-     "p_joint": 0.1759,
-     "p_raw": 0.1759,
-     "p_indep": 0.1391,
-     "lift": 1.265,
-     "fair_odds": 469,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Alexis Lafrenire anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.273
-     ],
-     "p_joint": 0.1711,
-     "p_raw": 0.1712,
-     "p_indep": 0.1342,
-     "lift": 1.275,
-     "fair_odds": 484,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Mika Zibanejad anytime goal"
-     ],
-     "leg_probs": [
-      0.541,
-      0.251
-     ],
-     "p_joint": 0.1709,
-     "p_raw": 0.1709,
-     "p_indep": 0.1358,
-     "lift": 1.258,
-     "fair_odds": 485,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Tye Kartye anytime goal"
-     ],
-     "leg_probs": [
-      0.541,
-      0.237
-     ],
-     "p_joint": 0.1625,
-     "p_raw": 0.1625,
-     "p_indep": 0.128,
-     "lift": 1.27,
-     "fair_odds": 515,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Will Cuylle anytime goal"
-     ],
-     "leg_probs": [
-      0.492,
-      0.257
-     ],
-     "p_joint": 0.1616,
-     "p_raw": 0.1617,
-     "p_indep": 0.1265,
-     "lift": 1.278,
-     "fair_odds": 519,
-     "sig": "atg+ml"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020583,
-   "date": "2026-12-20",
-   "home": "EDM",
-   "away": "ANA",
-   "start_utc": "2026-12-21T00:00:00Z",
-   "p_home": 0.5632,
-   "priced": false,
-   "exp_total": 6.0,
-   "p_over55": 0.559,
-   "p_over65": 0.387,
-   "plays": [
-    {
-     "legs": [
-      "ANA ML",
-      "Over 6.5",
-      "Beckett Sennecke anytime goal"
-     ],
-     "leg_probs": [
-      0.437,
-      0.387,
-      0.24
-     ],
-     "p_joint": 0.0708,
-     "p_raw": 0.0668,
-     "p_indep": 0.0406,
-     "lift": 1.741,
-     "fair_odds": 1313,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Over 6.5",
-      "Evan Bouchard anytime goal"
-     ],
-     "leg_probs": [
-      0.563,
-      0.387,
-      0.221
-     ],
-     "p_joint": 0.0838,
-     "p_raw": 0.0792,
-     "p_indep": 0.0483,
-     "lift": 1.737,
-     "fair_odds": 1093,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "ANA ML",
-      "Over 5.5",
-      "Leo Carlsson anytime goal"
-     ],
-     "leg_probs": [
-      0.437,
-      0.559,
-      0.177
-     ],
-     "p_joint": 0.0748,
-     "p_raw": 0.0706,
-     "p_indep": 0.0432,
-     "lift": 1.729,
-     "fair_odds": 1238,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Over 6.5",
-      "Vasily Podkolzin anytime goal"
-     ],
-     "leg_probs": [
-      0.563,
-      0.387,
-      0.254
-     ],
-     "p_joint": 0.0931,
-     "p_raw": 0.0879,
-     "p_indep": 0.0553,
-     "lift": 1.685,
-     "fair_odds": 974,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "ANA ML",
-      "Over 5.5",
-      "Mikael Granlund anytime goal"
-     ],
-     "leg_probs": [
-      0.437,
-      0.559,
-      0.198
-     ],
-     "p_joint": 0.0807,
-     "p_raw": 0.0762,
-     "p_indep": 0.0485,
-     "lift": 1.665,
-     "fair_odds": 1139,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Over 6.5",
-      "Connor McDavid anytime goal"
-     ],
-     "leg_probs": [
-      0.563,
-      0.387,
-      0.368
-     ],
-     "p_joint": 0.1297,
-     "p_raw": 0.1254,
-     "p_indep": 0.0801,
-     "lift": 1.619,
-     "fair_odds": 671,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "ANA ML",
-      "Over 5.5",
-      "Beckett Sennecke anytime goal"
-     ],
-     "leg_probs": [
-      0.437,
-      0.559,
-      0.24
-     ],
-     "p_joint": 0.0944,
-     "p_raw": 0.0913,
-     "p_indep": 0.0588,
-     "lift": 1.606,
-     "fair_odds": 960,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Over 5.5",
-      "Kasperi Kapanen anytime goal"
-     ],
-     "leg_probs": [
-      0.563,
-      0.559,
-      0.155
-     ],
-     "p_joint": 0.0784,
-     "p_raw": 0.074,
-     "p_indep": 0.049,
-     "lift": 1.601,
-     "fair_odds": 1175,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Cutter Gauthier anytime goal"
-     ],
-     "leg_probs": [
-      0.387,
-      0.432
-     ],
-     "p_joint": 0.2195,
-     "p_raw": 0.2195,
-     "p_indep": 0.1673,
-     "lift": 1.311,
-     "fair_odds": 356,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Leon Draisaitl anytime goal"
-     ],
-     "leg_probs": [
-      0.387,
-      0.443
-     ],
-     "p_joint": 0.2158,
-     "p_raw": 0.2205,
-     "p_indep": 0.1715,
-     "lift": 1.258,
-     "fair_odds": 363,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Over 5.5",
-      "Leon Draisaitl anytime goal"
-     ],
-     "leg_probs": [
-      0.563,
-      0.559,
-      0.443
-     ],
-     "p_joint": 0.1975,
-     "p_raw": 0.1976,
-     "p_indep": 0.1396,
-     "lift": 1.415,
-     "fair_odds": 406,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Connor McDavid anytime goal"
-     ],
-     "leg_probs": [
-      0.387,
-      0.368
-     ],
-     "p_joint": 0.1903,
-     "p_raw": 0.1903,
-     "p_indep": 0.1422,
-     "lift": 1.338,
-     "fair_odds": 425,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Leon Draisaitl anytime goal",
-      "EDM goalie over 22.5 saves"
-     ],
-     "leg_probs": [
-      0.563,
-      0.443,
-      0.582
-     ],
-     "p_joint": 0.1825,
-     "p_raw": 0.1825,
-     "p_indep": 0.1452,
-     "lift": 1.257,
-     "fair_odds": 448,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "EDM ML",
-      "Leon Draisaitl anytime goal",
-      "ANA goalie under 19.5 saves"
-     ],
-     "leg_probs": [
-      0.563,
-      0.443,
-      0.543
-     ],
-     "p_joint": 0.1791,
-     "p_raw": 0.1792,
-     "p_indep": 0.1355,
-     "lift": 1.322,
-     "fair_odds": 458,
-     "sig": "atg+ml+saves"
-    }
-   ]
-  },
-  {
-   "gameId": 2026020584,
-   "date": "2026-12-20",
-   "home": "COL",
-   "away": "SEA",
-   "start_utc": "2026-12-21T01:00:00Z",
-   "p_home": 0.7508,
-   "priced": false,
-   "exp_total": 6.42,
-   "p_over55": 0.624,
-   "p_over65": 0.458,
-   "plays": [
-    {
-     "legs": [
-      "SEA ML",
-      "Matty Beniers anytime goal",
-      "SEA goalie over 26.5 saves"
-     ],
-     "leg_probs": [
-      0.248,
-      0.254,
-      0.584
-     ],
-     "p_joint": 0.0644,
-     "p_raw": 0.0608,
-     "p_indep": 0.0369,
-     "lift": 1.747,
-     "fair_odds": 1453,
-     "sig": "atg+ml+saves"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Over 5.5",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.624,
-      0.254
-     ],
-     "p_joint": 0.0669,
-     "p_raw": 0.0632,
-     "p_indep": 0.0394,
-     "lift": 1.699,
-     "fair_odds": 1395,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Artturi Lehkonen over 1.5 SOG",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.697,
-      0.254
-     ],
-     "p_joint": 0.0704,
-     "p_raw": 0.0654,
-     "p_indep": 0.044,
-     "lift": 1.6,
-     "fair_odds": 1321,
-     "sig": "atg+ml+sog"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Kaapo Kakko anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.178
-     ],
-     "p_joint": 0.0693,
-     "p_raw": 0.0654,
-     "p_indep": 0.0441,
-     "lift": 1.572,
-     "fair_odds": 1343,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Jordan Eberle anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.207
-     ],
-     "p_joint": 0.0803,
-     "p_raw": 0.0758,
-     "p_indep": 0.0512,
-     "lift": 1.567,
-     "fair_odds": 1146,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Brock Nelson over 2.5 SOG",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.458,
-      0.365,
-      0.254
-     ],
-     "p_joint": 0.0657,
-     "p_raw": 0.061,
-     "p_indep": 0.0425,
-     "lift": 1.546,
-     "fair_odds": 1423,
-     "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Nazem Kadri over 1.5 SOG",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.665,
-      0.254
-     ],
-     "p_joint": 0.0647,
-     "p_raw": 0.0601,
-     "p_indep": 0.0419,
-     "lift": 1.542,
-     "fair_odds": 1447,
-     "sig": "atg+ml+sog"
-    },
-    {
-     "legs": [
-      "SEA ML",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.248,
-      0.254
-     ],
-     "p_joint": 0.0968,
-     "p_raw": 0.0936,
-     "p_indep": 0.0631,
-     "lift": 1.534,
-     "fair_odds": 933,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "COL ML",
-      "Over 5.5",
-      "Artturi Lehkonen anytime goal"
-     ],
-     "leg_probs": [
-      0.752,
-      0.624,
-      0.365
-     ],
-     "p_joint": 0.2236,
-     "p_raw": 0.2285,
-     "p_indep": 0.1711,
-     "lift": 1.306,
-     "fair_odds": 347,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "COL ML",
-      "Over 6.5",
-      "Artturi Lehkonen anytime goal"
-     ],
-     "leg_probs": [
-      0.752,
-      0.458,
-      0.365
-     ],
-     "p_joint": 0.1781,
-     "p_raw": 0.1781,
-     "p_indep": 0.1255,
-     "lift": 1.419,
-     "fair_odds": 462,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "COL ML",
-      "Over 5.5",
-      "Brock Nelson anytime goal"
-     ],
-     "leg_probs": [
-      0.752,
-      0.624,
-      0.255
-     ],
-     "p_joint": 0.1596,
-     "p_raw": 0.1596,
-     "p_indep": 0.1195,
-     "lift": 1.336,
-     "fair_odds": 527,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.458,
-      0.254
-     ],
-     "p_joint": 0.1544,
-     "p_raw": 0.1544,
-     "p_indep": 0.1165,
-     "lift": 1.326,
-     "fair_odds": 548,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "COL ML",
-      "Over 5.5",
-      "Martin Necas anytime goal"
-     ],
-     "leg_probs": [
-      0.752,
-      0.624,
-      0.245
-     ],
-     "p_joint": 0.1514,
-     "p_raw": 0.1514,
-     "p_indep": 0.115,
-     "lift": 1.317,
-     "fair_odds": 561,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Brock Nelson anytime goal"
-     ],
-     "leg_probs": [
-      0.458,
-      0.255
-     ],
-     "p_joint": 0.1484,
-     "p_raw": 0.1484,
-     "p_indep": 0.1165,
-     "lift": 1.274,
-     "fair_odds": 574,
-     "sig": "atg+total"
-    }
-   ]
-  },
-  {
    "gameId": 2026020585,
    "date": "2026-12-21",
    "home": "TOR",
    "away": "WSH",
    "start_utc": "2026-12-21T19:00:00Z",
-   "p_home": 0.4051,
+   "p_home": 0.4029,
    "priced": false,
-   "exp_total": 6.23,
+   "exp_total": 6.2,
    "p_over55": 0.594,
-   "p_over65": 0.425,
+   "p_over65": 0.419,
    "plays": [
     {
      "legs": [
       "TOR ML",
       "Over 6.5",
-      "John Tavares anytime goal"
+      "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.406,
-      0.425,
-      0.219
+      0.401,
+      0.419,
+      0.297
      ],
-     "p_joint": 0.0648,
-     "p_raw": 0.0612,
-     "p_indep": 0.0379,
-     "lift": 1.71,
-     "fair_odds": 1443,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WSH ML",
-      "Over 6.5",
-      "Dylan Strome anytime goal"
-     ],
-     "leg_probs": [
-      0.594,
-      0.425,
-      0.191
-     ],
-     "p_joint": 0.0823,
-     "p_raw": 0.0777,
-     "p_indep": 0.0484,
-     "lift": 1.701,
-     "fair_odds": 1116,
+     "p_joint": 0.0866,
+     "p_raw": 0.0817,
+     "p_indep": 0.0498,
+     "lift": 1.737,
+     "fair_odds": 1055,
      "sig": "atg+ml+total"
     },
     {
@@ -2378,15 +42,33 @@
       "Easton Cowan anytime goal"
      ],
      "leg_probs": [
-      0.406,
+      0.401,
       0.594,
       0.169
      ],
-     "p_joint": 0.0688,
-     "p_raw": 0.065,
-     "p_indep": 0.0408,
-     "lift": 1.687,
-     "fair_odds": 1353,
+     "p_joint": 0.0696,
+     "p_raw": 0.0657,
+     "p_indep": 0.0403,
+     "lift": 1.726,
+     "fair_odds": 1338,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TOR ML",
+      "Over 6.5",
+      "John Tavares anytime goal"
+     ],
+     "leg_probs": [
+      0.401,
+      0.419,
+      0.22
+     ],
+     "p_joint": 0.0636,
+     "p_raw": 0.0601,
+     "p_indep": 0.037,
+     "lift": 1.719,
+     "fair_odds": 1472,
      "sig": "atg+ml+total"
     },
     {
@@ -2396,69 +78,15 @@
       "Aliaksei Protas anytime goal"
      ],
      "leg_probs": [
-      0.594,
-      0.425,
-      0.156
+      0.599,
+      0.419,
+      0.157
      ],
-     "p_joint": 0.0658,
-     "p_raw": 0.0621,
-     "p_indep": 0.0393,
-     "lift": 1.675,
-     "fair_odds": 1420,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TOR ML",
-      "Over 5.5",
-      "William Nylander anytime goal"
-     ],
-     "leg_probs": [
-      0.406,
-      0.594,
-      0.205
-     ],
-     "p_joint": 0.0815,
-     "p_raw": 0.0769,
-     "p_indep": 0.0494,
-     "lift": 1.649,
-     "fair_odds": 1127,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TOR ML",
-      "Over 5.5",
-      "John Tavares anytime goal"
-     ],
-     "leg_probs": [
-      0.406,
-      0.594,
-      0.219
-     ],
-     "p_joint": 0.0863,
-     "p_raw": 0.0814,
-     "p_indep": 0.053,
-     "lift": 1.629,
-     "fair_odds": 1059,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TOR ML",
-      "Over 6.5",
-      "Auston Matthews anytime goal"
-     ],
-     "leg_probs": [
-      0.406,
-      0.425,
-      0.296
-     ],
-     "p_joint": 0.083,
-     "p_raw": 0.0784,
-     "p_indep": 0.0512,
-     "lift": 1.621,
-     "fair_odds": 1105,
+     "p_joint": 0.0665,
+     "p_raw": 0.0628,
+     "p_indep": 0.0394,
+     "lift": 1.687,
+     "fair_odds": 1403,
      "sig": "atg+ml+total"
     },
     {
@@ -2468,15 +96,69 @@
       "Jack Roslovic anytime goal"
      ],
      "leg_probs": [
-      0.406,
+      0.401,
       0.594,
       0.203
      ],
-     "p_joint": 0.0792,
-     "p_raw": 0.0748,
+     "p_joint": 0.0803,
+     "p_raw": 0.0758,
+     "p_indep": 0.0483,
+     "lift": 1.665,
+     "fair_odds": 1145,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "WSH ML",
+      "Over 6.5",
+      "Dylan Strome anytime goal"
+     ],
+     "leg_probs": [
+      0.599,
+      0.419,
+      0.186
+     ],
+     "p_joint": 0.0772,
+     "p_raw": 0.0729,
+     "p_indep": 0.0466,
+     "lift": 1.656,
+     "fair_odds": 1195,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TOR ML",
+      "Over 5.5",
+      "William Nylander anytime goal"
+     ],
+     "leg_probs": [
+      0.401,
+      0.594,
+      0.206
+     ],
+     "p_joint": 0.0812,
+     "p_raw": 0.0766,
      "p_indep": 0.0491,
-     "lift": 1.614,
-     "fair_odds": 1162,
+     "lift": 1.654,
+     "fair_odds": 1132,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TOR ML",
+      "Over 5.5",
+      "Auston Matthews anytime goal"
+     ],
+     "leg_probs": [
+      0.401,
+      0.594,
+      0.297
+     ],
+     "p_joint": 0.1141,
+     "p_raw": 0.1103,
+     "p_indep": 0.0706,
+     "lift": 1.615,
+     "fair_odds": 776,
      "sig": "atg+ml+total"
     },
     {
@@ -2485,14 +167,14 @@
       "Ryan Leonard anytime goal"
      ],
      "leg_probs": [
-      0.425,
-      0.328
+      0.419,
+      0.334
      ],
-     "p_joint": 0.182,
-     "p_raw": 0.182,
-     "p_indep": 0.1394,
-     "lift": 1.305,
-     "fair_odds": 450,
+     "p_joint": 0.1799,
+     "p_raw": 0.1799,
+     "p_indep": 0.1398,
+     "lift": 1.287,
+     "fair_odds": 456,
      "sig": "atg+total"
     },
     {
@@ -2502,15 +184,15 @@
       "Ryan Leonard anytime goal"
      ],
      "leg_probs": [
+      0.599,
       0.594,
-      0.594,
-      0.328
+      0.334
      ],
-     "p_joint": 0.1687,
-     "p_raw": 0.1687,
-     "p_indep": 0.1157,
-     "lift": 1.458,
-     "fair_odds": 493,
+     "p_joint": 0.1682,
+     "p_raw": 0.1682,
+     "p_indep": 0.1187,
+     "lift": 1.417,
+     "fair_odds": 495,
      "sig": "atg+ml+total"
     },
     {
@@ -2519,30 +201,14 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.425,
-      0.296
+      0.419,
+      0.297
      ],
-     "p_joint": 0.1634,
-     "p_raw": 0.1634,
-     "p_indep": 0.1261,
-     "lift": 1.296,
-     "fair_odds": 512,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Alex Tuch anytime goal"
-     ],
-     "leg_probs": [
-      0.425,
-      0.286
-     ],
-     "p_joint": 0.1576,
-     "p_raw": 0.1576,
-     "p_indep": 0.1219,
-     "lift": 1.294,
-     "fair_odds": 534,
+     "p_joint": 0.1662,
+     "p_raw": 0.1662,
+     "p_indep": 0.1243,
+     "lift": 1.337,
+     "fair_odds": 502,
      "sig": "atg+total"
     },
     {
@@ -2551,15 +217,31 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.406,
-      0.296
+      0.401,
+      0.297
      ],
-     "p_joint": 0.1561,
-     "p_raw": 0.1561,
-     "p_indep": 0.1204,
-     "lift": 1.297,
-     "fair_odds": 541,
+     "p_joint": 0.1593,
+     "p_raw": 0.1593,
+     "p_indep": 0.119,
+     "lift": 1.339,
+     "fair_odds": 528,
      "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Alex Tuch anytime goal"
+     ],
+     "leg_probs": [
+      0.419,
+      0.286
+     ],
+     "p_joint": 0.1586,
+     "p_raw": 0.1586,
+     "p_indep": 0.1198,
+     "lift": 1.324,
+     "fair_odds": 531,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -2568,15 +250,15 @@
       "WSH goalie over 19.5 saves"
      ],
      "leg_probs": [
-      0.594,
-      0.328,
-      0.591
+      0.599,
+      0.334,
+      0.589
      ],
-     "p_joint": 0.1468,
-     "p_raw": 0.1468,
-     "p_indep": 0.1151,
-     "lift": 1.275,
-     "fair_odds": 581,
+     "p_joint": 0.149,
+     "p_raw": 0.149,
+     "p_indep": 0.1177,
+     "lift": 1.266,
+     "fair_odds": 571,
      "sig": "atg+ml+saves"
     }
    ]
@@ -2587,48 +269,12 @@
    "home": "FLA",
    "away": "STL",
    "start_utc": "2026-12-22T00:00:00Z",
-   "p_home": 0.559,
+   "p_home": 0.5507,
    "priced": false,
-   "exp_total": 6.26,
-   "p_over55": 0.601,
-   "p_over65": 0.431,
+   "exp_total": 6.25,
+   "p_over55": 0.6,
+   "p_over65": 0.423,
    "plays": [
-    {
-     "legs": [
-      "STL ML",
-      "Over 6.5",
-      "Dylan Holloway anytime goal"
-     ],
-     "leg_probs": [
-      0.439,
-      0.431,
-      0.235
-     ],
-     "p_joint": 0.0792,
-     "p_raw": 0.0748,
-     "p_indep": 0.0445,
-     "lift": 1.78,
-     "fair_odds": 1163,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "STL ML",
-      "Over 6.5",
-      "Mason McTavish anytime goal"
-     ],
-     "leg_probs": [
-      0.439,
-      0.431,
-      0.2
-     ],
-     "p_joint": 0.0642,
-     "p_raw": 0.0607,
-     "p_indep": 0.0377,
-     "lift": 1.703,
-     "fair_odds": 1457,
-     "sig": "atg+ml+total"
-    },
     {
      "legs": [
       "STL ML",
@@ -2636,87 +282,51 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.431,
-      0.276
+      0.451,
+      0.423,
+      0.275
      ],
-     "p_joint": 0.0867,
-     "p_raw": 0.0818,
-     "p_indep": 0.0521,
-     "lift": 1.664,
-     "fair_odds": 1054,
+     "p_joint": 0.0915,
+     "p_raw": 0.0864,
+     "p_indep": 0.0525,
+     "lift": 1.743,
+     "fair_odds": 993,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "STL ML",
-      "Over 5.5",
-      "Robert Thomas anytime goal"
-     ],
-     "leg_probs": [
-      0.439,
-      0.601,
-      0.164
-     ],
-     "p_joint": 0.0718,
-     "p_raw": 0.0678,
-     "p_indep": 0.0432,
-     "lift": 1.661,
-     "fair_odds": 1293,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "FLA ML",
       "Over 6.5",
-      "Matthew Tkachuk anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.431,
-      0.224
-     ],
-     "p_joint": 0.088,
-     "p_raw": 0.0831,
-     "p_indep": 0.0541,
-     "lift": 1.626,
-     "fair_odds": 1037,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "STL ML",
-      "Over 5.5",
-      "Dylan Holloway anytime goal"
-     ],
-     "leg_probs": [
-      0.439,
-      0.601,
-      0.235
-     ],
-     "p_joint": 0.1004,
-     "p_raw": 0.0971,
-     "p_indep": 0.0621,
-     "lift": 1.617,
-     "fair_odds": 896,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "STL ML",
-      "Over 5.5",
       "Mason McTavish anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.601,
-      0.2
+      0.451,
+      0.423,
+      0.194
      ],
-     "p_joint": 0.085,
-     "p_raw": 0.0803,
-     "p_indep": 0.0527,
-     "lift": 1.614,
-     "fair_odds": 1076,
+     "p_joint": 0.0641,
+     "p_raw": 0.0605,
+     "p_indep": 0.037,
+     "lift": 1.734,
+     "fair_odds": 1461,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "STL ML",
+      "Over 6.5",
+      "Dylan Holloway anytime goal"
+     ],
+     "leg_probs": [
+      0.451,
+      0.423,
+      0.234
+     ],
+     "p_joint": 0.0766,
+     "p_raw": 0.0723,
+     "p_indep": 0.0446,
+     "lift": 1.72,
+     "fair_odds": 1205,
      "sig": "atg+ml+total"
     },
     {
@@ -2726,16 +336,104 @@
       "Jake Neighbours anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.601,
-      0.176
+      0.451,
+      0.6,
+      0.182
      ],
-     "p_joint": 0.0748,
-     "p_raw": 0.0706,
-     "p_indep": 0.0464,
-     "lift": 1.61,
-     "fair_odds": 1237,
+     "p_joint": 0.0825,
+     "p_raw": 0.0779,
+     "p_indep": 0.0493,
+     "lift": 1.673,
+     "fair_odds": 1112,
      "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "FLA ML",
+      "Over 6.5",
+      "Carter Verhaeghe anytime goal"
+     ],
+     "leg_probs": [
+      0.549,
+      0.423,
+      0.26
+     ],
+     "p_joint": 0.0996,
+     "p_raw": 0.0963,
+     "p_indep": 0.0604,
+     "lift": 1.649,
+     "fair_odds": 904,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "STL ML",
+      "Over 5.5",
+      "Robert Thomas anytime goal"
+     ],
+     "leg_probs": [
+      0.451,
+      0.6,
+      0.166
+     ],
+     "p_joint": 0.0736,
+     "p_raw": 0.0695,
+     "p_indep": 0.045,
+     "lift": 1.634,
+     "fair_odds": 1259,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "FLA ML",
+      "Over 6.5",
+      "Sam Reinhart anytime goal"
+     ],
+     "leg_probs": [
+      0.549,
+      0.423,
+      0.251
+     ],
+     "p_joint": 0.0951,
+     "p_raw": 0.0919,
+     "p_indep": 0.0583,
+     "lift": 1.631,
+     "fair_odds": 952,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "STL ML",
+      "Over 5.5",
+      "Mason McTavish anytime goal"
+     ],
+     "leg_probs": [
+      0.451,
+      0.6,
+      0.194
+     ],
+     "p_joint": 0.0844,
+     "p_raw": 0.0797,
+     "p_indep": 0.0524,
+     "lift": 1.609,
+     "fair_odds": 1085,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "FLA ML",
+      "Carter Verhaeghe anytime goal"
+     ],
+     "leg_probs": [
+      0.549,
+      0.26
+     ],
+     "p_joint": 0.1786,
+     "p_raw": 0.1786,
+     "p_indep": 0.1427,
+     "lift": 1.251,
+     "fair_odds": 460,
+     "sig": "atg+ml"
     },
     {
      "legs": [
@@ -2743,14 +441,14 @@
       "Brady Tkachuk anytime goal"
      ],
      "leg_probs": [
-      0.431,
+      0.423,
       0.301
      ],
-     "p_joint": 0.1672,
-     "p_raw": 0.1672,
-     "p_indep": 0.1295,
-     "lift": 1.291,
-     "fair_odds": 498,
+     "p_joint": 0.1633,
+     "p_raw": 0.1633,
+     "p_indep": 0.1272,
+     "lift": 1.284,
+     "fair_odds": 512,
      "sig": "atg+total"
     },
     {
@@ -2759,14 +457,14 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.276
+      0.451,
+      0.275
      ],
-     "p_joint": 0.1585,
-     "p_raw": 0.1585,
-     "p_indep": 0.1209,
-     "lift": 1.311,
-     "fair_odds": 531,
+     "p_joint": 0.1606,
+     "p_raw": 0.1606,
+     "p_indep": 0.124,
+     "lift": 1.295,
+     "fair_odds": 523,
      "sig": "atg+ml"
     },
     {
@@ -2775,33 +473,15 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.276
+      0.423,
+      0.275
      ],
-     "p_joint": 0.1548,
-     "p_raw": 0.1548,
-     "p_indep": 0.1187,
-     "lift": 1.304,
-     "fair_odds": 546,
+     "p_joint": 0.154,
+     "p_raw": 0.154,
+     "p_indep": 0.1164,
+     "lift": 1.323,
+     "fair_odds": 549,
      "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "FLA ML",
-      "Over 5.5",
-      "Brady Tkachuk anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.601,
-      0.301
-     ],
-     "p_joint": 0.1457,
-     "p_raw": 0.1457,
-     "p_indep": 0.1014,
-     "lift": 1.436,
-     "fair_odds": 586,
-     "sig": "atg+ml+total"
     },
     {
      "legs": [
@@ -2809,14 +489,14 @@
       "Carter Verhaeghe anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.256
+      0.423,
+      0.26
      ],
-     "p_joint": 0.1449,
-     "p_raw": 0.1449,
-     "p_indep": 0.1103,
-     "lift": 1.314,
-     "fair_odds": 590,
+     "p_joint": 0.1463,
+     "p_raw": 0.1463,
+     "p_indep": 0.11,
+     "lift": 1.33,
+     "fair_odds": 584,
      "sig": "atg+total"
     },
     {
@@ -2825,14 +505,14 @@
       "Sam Reinhart anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.248
+      0.423,
+      0.251
      ],
-     "p_joint": 0.1441,
-     "p_raw": 0.1393,
-     "p_indep": 0.1068,
-     "lift": 1.349,
-     "fair_odds": 594,
+     "p_joint": 0.1436,
+     "p_raw": 0.1388,
+     "p_indep": 0.1062,
+     "lift": 1.352,
+     "fair_odds": 597,
      "sig": "atg+total"
     }
    ]
@@ -2843,12 +523,30 @@
    "home": "PHI",
    "away": "CBJ",
    "start_utc": "2026-12-22T00:00:00Z",
-   "p_home": 0.5045,
+   "p_home": 0.4735,
    "priced": false,
-   "exp_total": 6.08,
-   "p_over55": 0.577,
-   "p_over65": 0.403,
+   "exp_total": 5.88,
+   "p_over55": 0.537,
+   "p_over65": 0.364,
    "plays": [
+    {
+     "legs": [
+      "PHI ML",
+      "Over 6.5",
+      "Travis Konecny anytime goal"
+     ],
+     "leg_probs": [
+      0.473,
+      0.364,
+      0.218
+     ],
+     "p_joint": 0.0679,
+     "p_raw": 0.0641,
+     "p_indep": 0.0375,
+     "lift": 1.809,
+     "fair_odds": 1373,
+     "sig": "atg+ml+total"
+    },
     {
      "legs": [
       "CBJ ML",
@@ -2856,15 +554,33 @@
       "Charlie Coyle anytime goal"
      ],
      "leg_probs": [
-      0.496,
-      0.403,
-      0.215
+      0.527,
+      0.364,
+      0.218
      ],
-     "p_joint": 0.0745,
-     "p_raw": 0.0703,
-     "p_indep": 0.0429,
-     "lift": 1.737,
-     "fair_odds": 1242,
+     "p_joint": 0.0735,
+     "p_raw": 0.0694,
+     "p_indep": 0.0416,
+     "lift": 1.765,
+     "fair_odds": 1260,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "CBJ ML",
+      "Over 6.5",
+      "Matthew Knies anytime goal"
+     ],
+     "leg_probs": [
+      0.527,
+      0.364,
+      0.231
+     ],
+     "p_joint": 0.0777,
+     "p_raw": 0.0734,
+     "p_indep": 0.0442,
+     "lift": 1.757,
+     "fair_odds": 1187,
      "sig": "atg+ml+total"
     },
     {
@@ -2874,69 +590,15 @@
       "Matvei Michkov anytime goal"
      ],
      "leg_probs": [
-      0.504,
-      0.403,
-      0.234
+      0.473,
+      0.364,
+      0.226
      ],
-     "p_joint": 0.0824,
-     "p_raw": 0.0778,
-     "p_indep": 0.0475,
-     "lift": 1.736,
-     "fair_odds": 1113,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "CBJ ML",
-      "Over 6.5",
-      "Adam Fantilli anytime goal"
-     ],
-     "leg_probs": [
-      0.496,
-      0.403,
-      0.232
-     ],
-     "p_joint": 0.0804,
-     "p_raw": 0.0759,
-     "p_indep": 0.0464,
-     "lift": 1.733,
-     "fair_odds": 1144,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 6.5",
-      "Tyson Foerster anytime goal"
-     ],
-     "leg_probs": [
-      0.504,
-      0.403,
-      0.21
-     ],
-     "p_joint": 0.0737,
-     "p_raw": 0.0695,
-     "p_indep": 0.0426,
-     "lift": 1.728,
-     "fair_odds": 1258,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Over 6.5",
-      "Travis Konecny anytime goal"
-     ],
-     "leg_probs": [
-      0.504,
-      0.403,
-      0.237
-     ],
-     "p_joint": 0.0829,
-     "p_raw": 0.0783,
-     "p_indep": 0.0481,
-     "lift": 1.726,
-     "fair_odds": 1106,
+     "p_joint": 0.0673,
+     "p_raw": 0.0636,
+     "p_indep": 0.0389,
+     "lift": 1.731,
+     "fair_odds": 1386,
      "sig": "atg+ml+total"
     },
     {
@@ -2946,15 +608,15 @@
       "Kent Johnson anytime goal"
      ],
      "leg_probs": [
-      0.496,
-      0.403,
-      0.217
+      0.527,
+      0.364,
+      0.219
      ],
-     "p_joint": 0.0747,
-     "p_raw": 0.0705,
-     "p_indep": 0.0433,
-     "lift": 1.725,
-     "fair_odds": 1239,
+     "p_joint": 0.0725,
+     "p_raw": 0.0684,
+     "p_indep": 0.0419,
+     "lift": 1.728,
+     "fair_odds": 1280,
      "sig": "atg+ml+total"
     },
     {
@@ -2964,34 +626,84 @@
       "Zach Werenski anytime goal"
      ],
      "leg_probs": [
-      0.496,
-      0.403,
-      0.2
+      0.527,
+      0.364,
+      0.195
      ],
-     "p_joint": 0.0681,
-     "p_raw": 0.0643,
-     "p_indep": 0.0398,
-     "lift": 1.71,
-     "fair_odds": 1368,
+     "p_joint": 0.0642,
+     "p_raw": 0.0606,
+     "p_indep": 0.0374,
+     "lift": 1.718,
+     "fair_odds": 1459,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "CBJ ML",
       "Over 6.5",
+      "Adam Fantilli anytime goal"
+     ],
+     "leg_probs": [
+      0.527,
+      0.364,
+      0.227
+     ],
+     "p_joint": 0.0739,
+     "p_raw": 0.0698,
+     "p_indep": 0.0435,
+     "lift": 1.699,
+     "fair_odds": 1253,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "PHI ML",
+      "Over 5.5",
+      "Christian Dvorak anytime goal"
+     ],
+     "leg_probs": [
+      0.473,
+      0.537,
+      0.182
+     ],
+     "p_joint": 0.0784,
+     "p_raw": 0.0741,
+     "p_indep": 0.0463,
+     "lift": 1.695,
+     "fair_odds": 1175,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
       "Matthew Knies anytime goal"
      ],
      "leg_probs": [
-      0.496,
-      0.403,
-      0.234
+      0.537,
+      0.231
      ],
-     "p_joint": 0.0797,
-     "p_raw": 0.0753,
-     "p_indep": 0.0467,
-     "lift": 1.707,
-     "fair_odds": 1155,
-     "sig": "atg+ml+total"
+     "p_joint": 0.1571,
+     "p_raw": 0.1571,
+     "p_indep": 0.1241,
+     "lift": 1.266,
+     "fair_odds": 537,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Adam Fantilli anytime goal"
+     ],
+     "leg_probs": [
+      0.537,
+      0.227
+     ],
+     "p_joint": 0.1542,
+     "p_raw": 0.1542,
+     "p_indep": 0.122,
+     "lift": 1.263,
+     "fair_odds": 549,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -2999,46 +711,30 @@
       "Matvei Michkov anytime goal"
      ],
      "leg_probs": [
-      0.577,
-      0.234
+      0.537,
+      0.226
      ],
-     "p_joint": 0.1705,
-     "p_raw": 0.1705,
-     "p_indep": 0.1349,
-     "lift": 1.264,
-     "fair_odds": 487,
+     "p_joint": 0.1529,
+     "p_raw": 0.153,
+     "p_indep": 0.1213,
+     "lift": 1.261,
+     "fair_odds": 554,
      "sig": "atg+total"
     },
     {
      "legs": [
-      "PHI ML",
-      "Travis Konecny anytime goal"
+      "CBJ ML",
+      "Matthew Knies anytime goal"
      ],
      "leg_probs": [
-      0.504,
-      0.237
+      0.527,
+      0.231
      ],
-     "p_joint": 0.1509,
-     "p_raw": 0.1509,
-     "p_indep": 0.1194,
-     "lift": 1.264,
-     "fair_odds": 563,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "PHI ML",
-      "Matvei Michkov anytime goal"
-     ],
-     "leg_probs": [
-      0.504,
-      0.234
-     ],
-     "p_joint": 0.1506,
-     "p_raw": 0.1507,
-     "p_indep": 0.118,
-     "lift": 1.277,
-     "fair_odds": 564,
+     "p_joint": 0.1524,
+     "p_raw": 0.1524,
+     "p_indep": 0.1216,
+     "lift": 1.253,
+     "fair_odds": 556,
      "sig": "atg+ml"
     },
     {
@@ -3047,46 +743,30 @@
       "Adam Fantilli anytime goal"
      ],
      "leg_probs": [
-      0.496,
-      0.232
+      0.527,
+      0.227
      ],
-     "p_joint": 0.1474,
-     "p_raw": 0.1474,
-     "p_indep": 0.1152,
-     "lift": 1.279,
-     "fair_odds": 579,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "CBJ ML",
-      "Matthew Knies anytime goal"
-     ],
-     "leg_probs": [
-      0.496,
-      0.234
-     ],
-     "p_joint": 0.1471,
-     "p_raw": 0.1471,
-     "p_indep": 0.116,
-     "lift": 1.268,
-     "fair_odds": 580,
+     "p_joint": 0.1501,
+     "p_raw": 0.1501,
+     "p_indep": 0.1196,
+     "lift": 1.255,
+     "fair_odds": 566,
      "sig": "atg+ml"
     },
     {
      "legs": [
       "Over 5.5",
-      "Zach Werenski anytime goal"
+      "Travis Konecny anytime goal"
      ],
      "leg_probs": [
-      0.577,
-      0.2
+      0.537,
+      0.218
      ],
-     "p_joint": 0.145,
-     "p_raw": 0.1451,
-     "p_indep": 0.1151,
-     "lift": 1.26,
-     "fair_odds": 589,
+     "p_joint": 0.1495,
+     "p_raw": 0.1495,
+     "p_indep": 0.117,
+     "lift": 1.277,
+     "fair_odds": 569,
      "sig": "atg+total"
     }
    ]
@@ -3097,28 +777,12 @@
    "home": "VAN",
    "away": "UTA",
    "start_utc": "2026-12-22T02:00:00Z",
-   "p_home": 0.2269,
+   "p_home": 0.2262,
    "priced": false,
-   "exp_total": 6.16,
-   "p_over55": 0.582,
-   "p_over65": 0.414,
+   "exp_total": 6.18,
+   "p_over55": 0.59,
+   "p_over65": 0.419,
    "plays": [
-    {
-     "legs": [
-      "VAN ML",
-      "Marco Rossi anytime goal"
-     ],
-     "leg_probs": [
-      0.224,
-      0.167
-     ],
-     "p_joint": 0.0637,
-     "p_raw": 0.0601,
-     "p_indep": 0.0373,
-     "lift": 1.705,
-     "fair_odds": 1471,
-     "sig": "atg+ml"
-    },
     {
      "legs": [
       "VAN ML",
@@ -3126,14 +790,86 @@
      ],
      "leg_probs": [
       0.224,
-      0.186
+      0.184
      ],
-     "p_joint": 0.0687,
-     "p_raw": 0.0649,
-     "p_indep": 0.0416,
-     "lift": 1.651,
-     "fair_odds": 1355,
+     "p_joint": 0.0667,
+     "p_raw": 0.063,
+     "p_indep": 0.0411,
+     "lift": 1.621,
+     "fair_odds": 1399,
      "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Liam Ohgren anytime goal",
+      "VAN goalie under 23.5 saves"
+     ],
+     "leg_probs": [
+      0.419,
+      0.195,
+      0.536
+     ],
+     "p_joint": 0.0697,
+     "p_raw": 0.0658,
+     "p_indep": 0.0439,
+     "lift": 1.589,
+     "fair_odds": 1335,
+     "sig": "atg+saves+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Liam Ohgren anytime goal",
+      "Lawson Crouse over 1.5 SOG"
+     ],
+     "leg_probs": [
+      0.419,
+      0.195,
+      0.548
+     ],
+     "p_joint": 0.0702,
+     "p_raw": 0.0652,
+     "p_indep": 0.0449,
+     "lift": 1.563,
+     "fair_odds": 1325,
+     "sig": "atg+sog+total"
+    },
+    {
+     "legs": [
+      "UTA ML",
+      "Over 6.5",
+      "Lawson Crouse anytime goal"
+     ],
+     "leg_probs": [
+      0.776,
+      0.419,
+      0.253
+     ],
+     "p_joint": 0.1277,
+     "p_raw": 0.1235,
+     "p_indep": 0.0823,
+     "lift": 1.552,
+     "fair_odds": 683,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Brock Boeser anytime goal",
+      "Vincent Trocheck over 1.5 SOG"
+     ],
+     "leg_probs": [
+      0.419,
+      0.184,
+      0.61
+     ],
+     "p_joint": 0.0728,
+     "p_raw": 0.0676,
+     "p_indep": 0.0469,
+     "lift": 1.55,
+     "fair_odds": 1274,
+     "sig": "atg+sog+total"
     },
     {
      "legs": [
@@ -3144,48 +880,12 @@
       0.224,
       0.195
      ],
-     "p_joint": 0.0705,
-     "p_raw": 0.0665,
-     "p_indep": 0.0436,
-     "lift": 1.616,
-     "fair_odds": 1319,
+     "p_joint": 0.0675,
+     "p_raw": 0.0637,
+     "p_indep": 0.0438,
+     "lift": 1.543,
+     "fair_odds": 1382,
      "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Liam Ohgren anytime goal",
-      "UTA goalie under 22.5 saves"
-     ],
-     "leg_probs": [
-      0.414,
-      0.195,
-      0.545
-     ],
-     "p_joint": 0.0687,
-     "p_raw": 0.0648,
-     "p_indep": 0.0439,
-     "lift": 1.562,
-     "fair_odds": 1356,
-     "sig": "atg+saves+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Liam Ohgren anytime goal",
-      "Clayton Keller over 1.5 SOG"
-     ],
-     "leg_probs": [
-      0.414,
-      0.195,
-      0.568
-     ],
-     "p_joint": 0.0712,
-     "p_raw": 0.0661,
-     "p_indep": 0.0458,
-     "lift": 1.555,
-     "fair_odds": 1305,
-     "sig": "atg+sog+total"
     },
     {
      "legs": [
@@ -3194,70 +894,34 @@
       "Dylan Guenther over 1.5 SOG"
      ],
      "leg_probs": [
-      0.414,
+      0.419,
       0.195,
-      0.54
+      0.533
      ],
-     "p_joint": 0.0665,
-     "p_raw": 0.0618,
-     "p_indep": 0.0435,
-     "lift": 1.53,
-     "fair_odds": 1403,
+     "p_joint": 0.0673,
+     "p_raw": 0.0625,
+     "p_indep": 0.0437,
+     "lift": 1.54,
+     "fair_odds": 1387,
      "sig": "atg+sog+total"
     },
     {
      "legs": [
-      "UTA ML",
       "Over 6.5",
-      "Anders Lee anytime goal"
+      "Lawson Crouse anytime goal",
+      "VAN goalie under 23.5 saves"
      ],
      "leg_probs": [
-      0.776,
-      0.414,
-      0.23
+      0.419,
+      0.253,
+      0.536
      ],
-     "p_joint": 0.1127,
-     "p_raw": 0.109,
-     "p_indep": 0.0741,
-     "lift": 1.522,
-     "fair_odds": 787,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Liam Ohgren anytime goal",
-      "Vincent Trocheck over 1.5 SOG"
-     ],
-     "leg_probs": [
-      0.414,
-      0.195,
-      0.607
-     ],
-     "p_joint": 0.0744,
-     "p_raw": 0.0691,
-     "p_indep": 0.0489,
-     "lift": 1.52,
-     "fair_odds": 1244,
-     "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "UTA ML",
-      "Over 5.5",
-      "Dylan Guenther anytime goal"
-     ],
-     "leg_probs": [
-      0.776,
-      0.582,
-      0.279
-     ],
-     "p_joint": 0.1713,
-     "p_raw": 0.1714,
-     "p_indep": 0.1259,
-     "lift": 1.361,
-     "fair_odds": 484,
-     "sig": "atg+ml+total"
+     "p_joint": 0.0874,
+     "p_raw": 0.0825,
+     "p_indep": 0.0568,
+     "lift": 1.539,
+     "fair_odds": 1044,
+     "sig": "atg+saves+total"
     },
     {
      "legs": [
@@ -3267,14 +931,32 @@
      ],
      "leg_probs": [
       0.776,
-      0.582,
-      0.28
+      0.59,
+      0.287
      ],
-     "p_joint": 0.1665,
-     "p_raw": 0.1665,
-     "p_indep": 0.1265,
-     "lift": 1.316,
-     "fair_odds": 501,
+     "p_joint": 0.1755,
+     "p_raw": 0.1756,
+     "p_indep": 0.1314,
+     "lift": 1.336,
+     "fair_odds": 470,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "UTA ML",
+      "Over 5.5",
+      "Dylan Guenther anytime goal"
+     ],
+     "leg_probs": [
+      0.776,
+      0.59,
+      0.277
+     ],
+     "p_joint": 0.1714,
+     "p_raw": 0.1714,
+     "p_indep": 0.1268,
+     "lift": 1.352,
+     "fair_odds": 483,
      "sig": "atg+ml+total"
     },
     {
@@ -3285,31 +967,15 @@
      ],
      "leg_probs": [
       0.776,
-      0.582,
-      0.255
+      0.59,
+      0.253
      ],
-     "p_joint": 0.1538,
-     "p_raw": 0.1538,
-     "p_indep": 0.1149,
-     "lift": 1.338,
-     "fair_odds": 550,
+     "p_joint": 0.1585,
+     "p_raw": 0.1585,
+     "p_indep": 0.1157,
+     "lift": 1.37,
+     "fair_odds": 531,
      "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Dylan Guenther anytime goal"
-     ],
-     "leg_probs": [
-      0.414,
-      0.279
-     ],
-     "p_joint": 0.1491,
-     "p_raw": 0.1491,
-     "p_indep": 0.1156,
-     "lift": 1.289,
-     "fair_odds": 571,
-     "sig": "atg+total"
     },
     {
      "legs": [
@@ -3317,14 +983,30 @@
       "Vincent Trocheck anytime goal"
      ],
      "leg_probs": [
-      0.414,
-      0.28
+      0.419,
+      0.287
      ],
-     "p_joint": 0.1458,
-     "p_raw": 0.1459,
+     "p_joint": 0.1538,
+     "p_raw": 0.1538,
+     "p_indep": 0.1204,
+     "lift": 1.277,
+     "fair_odds": 550,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Dylan Guenther anytime goal"
+     ],
+     "leg_probs": [
+      0.419,
+      0.277
+     ],
+     "p_joint": 0.1475,
+     "p_raw": 0.1476,
      "p_indep": 0.1162,
-     "lift": 1.255,
-     "fair_odds": 586,
+     "lift": 1.27,
+     "fair_odds": 578,
      "sig": "atg+total"
     },
     {
@@ -3333,14 +1015,14 @@
       "Liam Ohgren anytime goal"
      ],
      "leg_probs": [
-      0.582,
+      0.59,
       0.195
      ],
-     "p_joint": 0.145,
-     "p_raw": 0.145,
-     "p_indep": 0.1131,
-     "lift": 1.281,
-     "fair_odds": 590,
+     "p_joint": 0.1456,
+     "p_raw": 0.1456,
+     "p_indep": 0.1152,
+     "lift": 1.264,
+     "fair_odds": 587,
      "sig": "atg+total"
     }
    ]
@@ -3351,11 +1033,11 @@
    "home": "VGK",
    "away": "CAR",
    "start_utc": "2026-12-22T03:00:00Z",
-   "p_home": 0.3639,
+   "p_home": 0.3636,
    "priced": false,
-   "exp_total": 6.21,
-   "p_over55": 0.589,
-   "p_over65": 0.422,
+   "exp_total": 6.24,
+   "p_over55": 0.595,
+   "p_over65": 0.428,
    "plays": [
     {
      "legs": [
@@ -3364,15 +1046,15 @@
       "Jack Eichel anytime goal"
      ],
      "leg_probs": [
-      0.363,
-      0.422,
+      0.361,
+      0.428,
       0.246
      ],
-     "p_joint": 0.064,
-     "p_raw": 0.0604,
-     "p_indep": 0.0376,
-     "lift": 1.7,
-     "fair_odds": 1463,
+     "p_joint": 0.0649,
+     "p_raw": 0.0613,
+     "p_indep": 0.038,
+     "lift": 1.709,
+     "fair_odds": 1441,
      "sig": "atg+ml+total"
     },
     {
@@ -3382,15 +1064,33 @@
       "William Karlsson anytime goal"
      ],
      "leg_probs": [
-      0.363,
-      0.589,
-      0.187
+      0.361,
+      0.595,
+      0.186
      ],
-     "p_joint": 0.0674,
-     "p_raw": 0.0637,
-     "p_indep": 0.04,
-     "lift": 1.684,
-     "fair_odds": 1383,
+     "p_joint": 0.067,
+     "p_raw": 0.0632,
+     "p_indep": 0.0401,
+     "lift": 1.67,
+     "fair_odds": 1394,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "VGK ML",
+      "Over 5.5",
+      "Trevor Connelly anytime goal"
+     ],
+     "leg_probs": [
+      0.361,
+      0.595,
+      0.232
+     ],
+     "p_joint": 0.0834,
+     "p_raw": 0.0787,
+     "p_indep": 0.0499,
+     "lift": 1.67,
+     "fair_odds": 1100,
      "sig": "atg+ml+total"
     },
     {
@@ -3400,15 +1100,15 @@
       "Tomas Hertl anytime goal"
      ],
      "leg_probs": [
-      0.363,
-      0.589,
-      0.199
+      0.361,
+      0.595,
+      0.197
      ],
-     "p_joint": 0.0711,
-     "p_raw": 0.0672,
-     "p_indep": 0.0425,
-     "lift": 1.675,
-     "fair_odds": 1306,
+     "p_joint": 0.0699,
+     "p_raw": 0.066,
+     "p_indep": 0.0423,
+     "lift": 1.652,
+     "fair_odds": 1331,
      "sig": "atg+ml+total"
     },
     {
@@ -3418,33 +1118,15 @@
       "Mitch Marner anytime goal"
      ],
      "leg_probs": [
-      0.363,
-      0.589,
-      0.205
+      0.361,
+      0.595,
+      0.206
      ],
-     "p_joint": 0.0733,
-     "p_raw": 0.0692,
-     "p_indep": 0.0439,
-     "lift": 1.67,
-     "fair_odds": 1264,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "VGK ML",
-      "Over 5.5",
-      "Trevor Connelly anytime goal"
-     ],
-     "leg_probs": [
-      0.363,
-      0.589,
-      0.23
-     ],
-     "p_joint": 0.0816,
-     "p_raw": 0.0771,
-     "p_indep": 0.0492,
-     "lift": 1.658,
-     "fair_odds": 1125,
+     "p_joint": 0.0729,
+     "p_raw": 0.0689,
+     "p_indep": 0.0442,
+     "lift": 1.649,
+     "fair_odds": 1271,
      "sig": "atg+ml+total"
     },
     {
@@ -3454,15 +1136,33 @@
       "Mark Jankowski anytime goal"
      ],
      "leg_probs": [
-      0.637,
-      0.422,
-      0.2
+      0.639,
+      0.428,
+      0.199
      ],
-     "p_joint": 0.0888,
-     "p_raw": 0.0839,
-     "p_indep": 0.0538,
-     "lift": 1.651,
-     "fair_odds": 1026,
+     "p_joint": 0.0893,
+     "p_raw": 0.0843,
+     "p_indep": 0.0544,
+     "lift": 1.641,
+     "fair_odds": 1020,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "CAR ML",
+      "Over 6.5",
+      "Andrei Svechnikov anytime goal"
+     ],
+     "leg_probs": [
+      0.639,
+      0.428,
+      0.24
+     ],
+     "p_joint": 0.1066,
+     "p_raw": 0.1031,
+     "p_indep": 0.0655,
+     "lift": 1.628,
+     "fair_odds": 838,
      "sig": "atg+ml+total"
     },
     {
@@ -3472,33 +1172,15 @@
       "Jack Eichel anytime goal"
      ],
      "leg_probs": [
-      0.363,
-      0.589,
+      0.361,
+      0.595,
       0.246
      ],
-     "p_joint": 0.0864,
-     "p_raw": 0.0816,
-     "p_indep": 0.0526,
-     "lift": 1.644,
-     "fair_odds": 1057,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "CAR ML",
-      "Over 6.5",
-      "Jackson Blake anytime goal"
-     ],
-     "leg_probs": [
-      0.637,
-      0.422,
-      0.242
-     ],
-     "p_joint": 0.1066,
-     "p_raw": 0.1031,
-     "p_indep": 0.0651,
-     "lift": 1.638,
-     "fair_odds": 838,
+     "p_joint": 0.0852,
+     "p_raw": 0.0804,
+     "p_indep": 0.0528,
+     "lift": 1.614,
+     "fair_odds": 1074,
      "sig": "atg+ml+total"
     },
     {
@@ -3507,14 +1189,14 @@
       "Trevor Connelly anytime goal"
      ],
      "leg_probs": [
-      0.589,
-      0.23
+      0.595,
+      0.232
      ],
-     "p_joint": 0.17,
-     "p_raw": 0.17,
-     "p_indep": 0.1357,
+     "p_joint": 0.1732,
+     "p_raw": 0.1732,
+     "p_indep": 0.1382,
      "lift": 1.253,
-     "fair_odds": 488,
+     "fair_odds": 477,
      "sig": "atg+total"
     },
     {
@@ -3523,33 +1205,15 @@
       "Sebastian Aho anytime goal"
      ],
      "leg_probs": [
-      0.422,
-      0.288
+      0.428,
+      0.29
      ],
-     "p_joint": 0.161,
-     "p_raw": 0.161,
-     "p_indep": 0.1215,
-     "lift": 1.324,
-     "fair_odds": 521,
+     "p_joint": 0.1614,
+     "p_raw": 0.1615,
+     "p_indep": 0.124,
+     "lift": 1.302,
+     "fair_odds": 519,
      "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Jack Eichel over 1.5 SOG",
-      "Sebastian Aho anytime goal"
-     ],
-     "leg_probs": [
-      0.589,
-      0.749,
-      0.288
-     ],
-     "p_joint": 0.1594,
-     "p_raw": 0.1608,
-     "p_indep": 0.1271,
-     "lift": 1.255,
-     "fair_odds": 527,
-     "sig": "atg+sog+total"
     },
     {
      "legs": [
@@ -3558,32 +1222,34 @@
       "Sebastian Aho anytime goal"
      ],
      "leg_probs": [
-      0.637,
-      0.589,
-      0.288
+      0.639,
+      0.595,
+      0.29
      ],
-     "p_joint": 0.1533,
-     "p_raw": 0.1534,
-     "p_indep": 0.1082,
+     "p_joint": 0.1561,
+     "p_raw": 0.1561,
+     "p_indep": 0.1101,
      "lift": 1.418,
-     "fair_odds": 552,
+     "fair_odds": 541,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "Over 5.5",
-      "Tomas Hertl anytime goal"
+      "Jack Eichel over 1.5 SOG",
+      "Logan Stankoven anytime goal"
      ],
      "leg_probs": [
-      0.589,
-      0.199
+      0.595,
+      0.752,
+      0.248
      ],
-     "p_joint": 0.1471,
-     "p_raw": 0.1471,
-     "p_indep": 0.117,
-     "lift": 1.257,
-     "fair_odds": 580,
-     "sig": "atg+total"
+     "p_joint": 0.1432,
+     "p_raw": 0.1391,
+     "p_indep": 0.1112,
+     "lift": 1.288,
+     "fair_odds": 599,
+     "sig": "atg+sog+total"
     },
     {
      "legs": [
@@ -3591,14 +1257,30 @@
       "William Karlsson anytime goal"
      ],
      "leg_probs": [
-      0.589,
-      0.187
+      0.595,
+      0.186
      ],
-     "p_joint": 0.1429,
-     "p_raw": 0.1382,
-     "p_indep": 0.1103,
-     "lift": 1.295,
-     "fair_odds": 600,
+     "p_joint": 0.1421,
+     "p_raw": 0.1375,
+     "p_indep": 0.111,
+     "lift": 1.281,
+     "fair_odds": 604,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Jack Eichel anytime goal"
+     ],
+     "leg_probs": [
+      0.428,
+      0.246
+     ],
+     "p_joint": 0.1408,
+     "p_raw": 0.1409,
+     "p_indep": 0.1051,
+     "lift": 1.34,
+     "fair_odds": 610,
      "sig": "atg+total"
     }
    ]
@@ -3609,11 +1291,11 @@
    "home": "TBL",
    "away": "STL",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.6219,
+   "p_home": 0.6123,
    "priced": false,
-   "exp_total": 6.19,
-   "p_over55": 0.588,
-   "p_over65": 0.421,
+   "exp_total": 6.15,
+   "p_over55": 0.58,
+   "p_over65": 0.412,
    "plays": [
     {
      "legs": [
@@ -3622,33 +1304,15 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.377,
-      0.421,
-      0.26
+      0.387,
+      0.412,
+      0.262
      ],
-     "p_joint": 0.0715,
-     "p_raw": 0.0675,
-     "p_indep": 0.0413,
-     "lift": 1.731,
-     "fair_odds": 1299,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "STL ML",
-      "Over 5.5",
-      "Mason McTavish anytime goal"
-     ],
-     "leg_probs": [
-      0.377,
-      0.588,
-      0.188
-     ],
-     "p_joint": 0.0714,
-     "p_raw": 0.0674,
+     "p_joint": 0.0721,
+     "p_raw": 0.0681,
      "p_indep": 0.0416,
-     "lift": 1.715,
-     "fair_odds": 1301,
+     "lift": 1.732,
+     "fair_odds": 1287,
      "sig": "atg+ml+total"
     },
     {
@@ -3658,69 +1322,33 @@
       "Jake Neighbours anytime goal"
      ],
      "leg_probs": [
-      0.377,
-      0.588,
-      0.169
+      0.387,
+      0.58,
+      0.17
      ],
-     "p_joint": 0.0636,
-     "p_raw": 0.0601,
-     "p_indep": 0.0375,
-     "lift": 1.696,
-     "fair_odds": 1472,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 6.5",
-      "John Carlson anytime goal"
-     ],
-     "leg_probs": [
-      0.623,
-      0.421,
-      0.197
-     ],
-     "p_joint": 0.0876,
-     "p_raw": 0.0827,
-     "p_indep": 0.0517,
-     "lift": 1.695,
-     "fair_odds": 1042,
+     "p_joint": 0.0654,
+     "p_raw": 0.0618,
+     "p_indep": 0.0381,
+     "lift": 1.718,
+     "fair_odds": 1428,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "STL ML",
       "Over 5.5",
-      "Dylan Holloway anytime goal"
+      "Mason McTavish anytime goal"
      ],
      "leg_probs": [
-      0.377,
-      0.588,
-      0.218
+      0.387,
+      0.58,
+      0.184
      ],
-     "p_joint": 0.0798,
-     "p_raw": 0.0753,
-     "p_indep": 0.0483,
-     "lift": 1.651,
-     "fair_odds": 1153,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 6.5",
-      "Brayden Point anytime goal"
-     ],
-     "leg_probs": [
-      0.623,
-      0.421,
-      0.202
-     ],
-     "p_joint": 0.0874,
-     "p_raw": 0.0825,
-     "p_indep": 0.0532,
-     "lift": 1.644,
-     "fair_odds": 1044,
+     "p_joint": 0.0705,
+     "p_raw": 0.0666,
+     "p_indep": 0.0412,
+     "lift": 1.712,
+     "fair_odds": 1318,
      "sig": "atg+ml+total"
     },
     {
@@ -3730,15 +1358,69 @@
       "Ilya Mikheyev anytime goal"
      ],
      "leg_probs": [
-      0.623,
-      0.421,
-      0.184
+      0.613,
+      0.412,
+      0.189
      ],
-     "p_joint": 0.0794,
-     "p_raw": 0.075,
-     "p_indep": 0.0485,
-     "lift": 1.639,
-     "fair_odds": 1159,
+     "p_joint": 0.08,
+     "p_raw": 0.0756,
+     "p_indep": 0.0477,
+     "lift": 1.676,
+     "fair_odds": 1149,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "STL ML",
+      "Over 5.5",
+      "Dylan Holloway anytime goal"
+     ],
+     "leg_probs": [
+      0.387,
+      0.58,
+      0.219
+     ],
+     "p_joint": 0.0809,
+     "p_raw": 0.0764,
+     "p_indep": 0.0492,
+     "lift": 1.645,
+     "fair_odds": 1136,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TBL ML",
+      "Over 6.5",
+      "Brayden Point anytime goal"
+     ],
+     "leg_probs": [
+      0.613,
+      0.412,
+      0.201
+     ],
+     "p_joint": 0.0831,
+     "p_raw": 0.0784,
+     "p_indep": 0.0506,
+     "lift": 1.641,
+     "fair_odds": 1104,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TBL ML",
+      "Over 6.5",
+      "John Carlson anytime goal"
+     ],
+     "leg_probs": [
+      0.613,
+      0.412,
+      0.199
+     ],
+     "p_joint": 0.0814,
+     "p_raw": 0.0769,
+     "p_indep": 0.0501,
+     "lift": 1.624,
+     "fair_odds": 1128,
      "sig": "atg+ml+total"
     },
     {
@@ -3748,15 +1430,15 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.377,
-      0.588,
-      0.26
+      0.387,
+      0.58,
+      0.262
      ],
-     "p_joint": 0.0939,
-     "p_raw": 0.0887,
-     "p_indep": 0.0577,
-     "lift": 1.629,
-     "fair_odds": 965,
+     "p_joint": 0.0952,
+     "p_raw": 0.092,
+     "p_indep": 0.0587,
+     "lift": 1.622,
+     "fair_odds": 951,
      "sig": "atg+ml+total"
     },
     {
@@ -3765,14 +1447,14 @@
       "Jake Guentzel anytime goal"
      ],
      "leg_probs": [
-      0.421,
-      0.373
+      0.412,
+      0.35
      ],
-     "p_joint": 0.1993,
-     "p_raw": 0.1994,
-     "p_indep": 0.1573,
-     "lift": 1.267,
-     "fair_odds": 402,
+     "p_joint": 0.1872,
+     "p_raw": 0.1872,
+     "p_indep": 0.1439,
+     "lift": 1.301,
+     "fair_odds": 434,
      "sig": "atg+total"
     },
     {
@@ -3782,16 +1464,32 @@
       "Jake Guentzel anytime goal"
      ],
      "leg_probs": [
-      0.623,
-      0.588,
-      0.373
+      0.613,
+      0.58,
+      0.35
      ],
-     "p_joint": 0.1899,
-     "p_raw": 0.1899,
-     "p_indep": 0.1369,
-     "lift": 1.387,
-     "fair_odds": 427,
+     "p_joint": 0.1749,
+     "p_raw": 0.1749,
+     "p_indep": 0.1243,
+     "lift": 1.407,
+     "fair_odds": 472,
      "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Dylan Holloway anytime goal"
+     ],
+     "leg_probs": [
+      0.58,
+      0.219
+     ],
+     "p_joint": 0.1595,
+     "p_raw": 0.1595,
+     "p_indep": 0.1272,
+     "lift": 1.254,
+     "fair_odds": 527,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -3799,14 +1497,30 @@
       "Nikita Kucherov anytime goal"
      ],
      "leg_probs": [
-      0.421,
-      0.284
+      0.412,
+      0.276
      ],
-     "p_joint": 0.1562,
-     "p_raw": 0.1562,
-     "p_indep": 0.1197,
-     "lift": 1.305,
-     "fair_odds": 540,
+     "p_joint": 0.1491,
+     "p_raw": 0.1491,
+     "p_indep": 0.1135,
+     "lift": 1.313,
+     "fair_odds": 571,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "John Carlson anytime goal"
+     ],
+     "leg_probs": [
+      0.58,
+      0.199
+     ],
+     "p_joint": 0.1446,
+     "p_raw": 0.1398,
+     "p_indep": 0.1151,
+     "lift": 1.256,
+     "fair_odds": 592,
      "sig": "atg+total"
     },
     {
@@ -3815,48 +1529,14 @@
       "Jimmy Snuggerud anytime goal"
      ],
      "leg_probs": [
-      0.421,
-      0.26
+      0.412,
+      0.262
      ],
-     "p_joint": 0.1489,
-     "p_raw": 0.1489,
-     "p_indep": 0.1097,
-     "lift": 1.358,
-     "fair_odds": 572,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "TBL ML",
-      "Over 5.5",
-      "Nikita Kucherov anytime goal"
-     ],
-     "leg_probs": [
-      0.623,
-      0.588,
-      0.284
-     ],
-     "p_joint": 0.1459,
-     "p_raw": 0.146,
-     "p_indep": 0.1042,
-     "lift": 1.401,
-     "fair_odds": 585,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "John Carlson anytime goal"
-     ],
-     "leg_probs": [
-      0.588,
-      0.197
-     ],
-     "p_joint": 0.1453,
-     "p_raw": 0.1453,
-     "p_indep": 0.1157,
-     "lift": 1.256,
-     "fair_odds": 588,
+     "p_joint": 0.1442,
+     "p_raw": 0.1443,
+     "p_indep": 0.1077,
+     "lift": 1.34,
+     "fair_odds": 593,
      "sig": "atg+total"
     }
    ]
@@ -3867,48 +1547,12 @@
    "home": "NYI",
    "away": "BOS",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.5006,
+   "p_home": 0.4995,
    "priced": false,
-   "exp_total": 6.2,
-   "p_over55": 0.591,
-   "p_over65": 0.418,
+   "exp_total": 6.15,
+   "p_over55": 0.582,
+   "p_over65": 0.415,
    "plays": [
-    {
-     "legs": [
-      "NYI ML",
-      "Over 6.5",
-      "Mathew Barzal anytime goal"
-     ],
-     "leg_probs": [
-      0.501,
-      0.418,
-      0.195
-     ],
-     "p_joint": 0.0701,
-     "p_raw": 0.0662,
-     "p_indep": 0.0409,
-     "lift": 1.715,
-     "fair_odds": 1326,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYI ML",
-      "Over 6.5",
-      "Simon Holmstrom anytime goal"
-     ],
-     "leg_probs": [
-      0.501,
-      0.418,
-      0.229
-     ],
-     "p_joint": 0.0825,
-     "p_raw": 0.0779,
-     "p_indep": 0.0481,
-     "lift": 1.715,
-     "fair_odds": 1112,
-     "sig": "atg+ml+total"
-    },
     {
      "legs": [
       "BOS ML",
@@ -3917,50 +1561,50 @@
      ],
      "leg_probs": [
       0.499,
-      0.418,
-      0.227
+      0.415,
+      0.208
      ],
-     "p_joint": 0.0812,
-     "p_raw": 0.0767,
-     "p_indep": 0.0474,
-     "lift": 1.714,
-     "fair_odds": 1131,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BOS ML",
-      "Over 6.5",
-      "Pavel Zacha anytime goal"
-     ],
-     "leg_probs": [
-      0.499,
-      0.418,
-      0.211
-     ],
-     "p_joint": 0.0751,
-     "p_raw": 0.0709,
-     "p_indep": 0.044,
-     "lift": 1.709,
-     "fair_odds": 1231,
+     "p_joint": 0.078,
+     "p_raw": 0.0737,
+     "p_indep": 0.043,
+     "lift": 1.812,
+     "fair_odds": 1182,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "NYI ML",
       "Over 6.5",
-      "Matthew Schaefer anytime goal"
+      "Mathew Barzal anytime goal"
      ],
      "leg_probs": [
       0.501,
-      0.418,
-      0.232
+      0.415,
+      0.195
      ],
-     "p_joint": 0.083,
-     "p_raw": 0.0784,
-     "p_indep": 0.0486,
-     "lift": 1.707,
-     "fair_odds": 1105,
+     "p_joint": 0.07,
+     "p_raw": 0.0661,
+     "p_indep": 0.0405,
+     "lift": 1.73,
+     "fair_odds": 1328,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "NYI ML",
+      "Over 6.5",
+      "Emil Heineman anytime goal"
+     ],
+     "leg_probs": [
+      0.501,
+      0.415,
+      0.18
+     ],
+     "p_joint": 0.0642,
+     "p_raw": 0.0606,
+     "p_indep": 0.0374,
+     "lift": 1.716,
+     "fair_odds": 1457,
      "sig": "atg+ml+total"
     },
     {
@@ -3971,14 +1615,50 @@
      ],
      "leg_probs": [
       0.499,
-      0.418,
-      0.189
+      0.415,
+      0.184
      ],
-     "p_joint": 0.0662,
-     "p_raw": 0.0625,
-     "p_indep": 0.0394,
-     "lift": 1.68,
-     "fair_odds": 1411,
+     "p_joint": 0.0653,
+     "p_raw": 0.0616,
+     "p_indep": 0.0381,
+     "lift": 1.712,
+     "fair_odds": 1433,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "NYI ML",
+      "Over 6.5",
+      "Matthew Schaefer anytime goal"
+     ],
+     "leg_probs": [
+      0.501,
+      0.415,
+      0.251
+     ],
+     "p_joint": 0.0891,
+     "p_raw": 0.0842,
+     "p_indep": 0.0522,
+     "lift": 1.708,
+     "fair_odds": 1022,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "BOS ML",
+      "Over 6.5",
+      "JJ Peterka anytime goal"
+     ],
+     "leg_probs": [
+      0.499,
+      0.415,
+      0.251
+     ],
+     "p_joint": 0.0882,
+     "p_raw": 0.0833,
+     "p_indep": 0.052,
+     "lift": 1.698,
+     "fair_odds": 1034,
      "sig": "atg+ml+total"
     },
     {
@@ -3989,32 +1669,32 @@
      ],
      "leg_probs": [
       0.501,
-      0.418,
-      0.209
+      0.415,
+      0.199
      ],
-     "p_joint": 0.0737,
-     "p_raw": 0.0696,
-     "p_indep": 0.0439,
-     "lift": 1.678,
-     "fair_odds": 1257,
+     "p_joint": 0.0696,
+     "p_raw": 0.0657,
+     "p_indep": 0.0414,
+     "lift": 1.68,
+     "fair_odds": 1337,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "BOS ML",
       "Over 6.5",
-      "JJ Peterka anytime goal"
+      "Pavel Zacha anytime goal"
      ],
      "leg_probs": [
       0.499,
-      0.418,
-      0.25
+      0.415,
+      0.207
      ],
-     "p_joint": 0.0871,
-     "p_raw": 0.0823,
-     "p_indep": 0.0521,
-     "lift": 1.673,
-     "fair_odds": 1048,
+     "p_joint": 0.072,
+     "p_raw": 0.068,
+     "p_indep": 0.043,
+     "lift": 1.676,
+     "fair_odds": 1288,
      "sig": "atg+ml+total"
     },
     {
@@ -4024,30 +1704,14 @@
      ],
      "leg_probs": [
       0.499,
-      0.289
+      0.281
      ],
-     "p_joint": 0.181,
-     "p_raw": 0.1811,
-     "p_indep": 0.1443,
-     "lift": 1.255,
-     "fair_odds": 452,
+     "p_joint": 0.1765,
+     "p_raw": 0.1765,
+     "p_indep": 0.1402,
+     "lift": 1.259,
+     "fair_odds": 467,
      "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Morgan Geekie anytime goal"
-     ],
-     "leg_probs": [
-      0.418,
-      0.289
-     ],
-     "p_joint": 0.1596,
-     "p_raw": 0.1597,
-     "p_indep": 0.1211,
-     "lift": 1.319,
-     "fair_odds": 526,
-     "sig": "atg+total"
     },
     {
      "legs": [
@@ -4056,46 +1720,62 @@
      ],
      "leg_probs": [
       0.501,
-      0.232
+      0.251
      ],
-     "p_joint": 0.1498,
-     "p_raw": 0.1498,
-     "p_indep": 0.1162,
-     "lift": 1.289,
-     "fair_odds": 567,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "NYI ML",
-      "Simon Holmstrom anytime goal"
-     ],
-     "leg_probs": [
-      0.501,
-      0.229
-     ],
-     "p_joint": 0.1479,
-     "p_raw": 0.1479,
-     "p_indep": 0.115,
-     "lift": 1.286,
-     "fair_odds": 576,
+     "p_joint": 0.1603,
+     "p_raw": 0.1603,
+     "p_indep": 0.1257,
+     "lift": 1.275,
+     "fair_odds": 524,
      "sig": "atg+ml"
     },
     {
      "legs": [
       "BOS ML",
-      "David Pastrnak anytime goal"
+      "JJ Peterka anytime goal"
      ],
      "leg_probs": [
       0.499,
-      0.227
+      0.251
      ],
-     "p_joint": 0.1433,
-     "p_raw": 0.1433,
-     "p_indep": 0.1133,
-     "lift": 1.265,
-     "fair_odds": 598,
+     "p_joint": 0.1597,
+     "p_raw": 0.1597,
+     "p_indep": 0.1252,
+     "lift": 1.275,
+     "fair_odds": 526,
      "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Morgan Geekie anytime goal"
+     ],
+     "leg_probs": [
+      0.415,
+      0.281
+     ],
+     "p_joint": 0.1544,
+     "p_raw": 0.1544,
+     "p_indep": 0.1165,
+     "lift": 1.325,
+     "fair_odds": 548,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Matthew Schaefer anytime goal"
+     ],
+     "leg_probs": [
+      0.415,
+      0.251
+     ],
+     "p_joint": 0.1432,
+     "p_raw": 0.1385,
+     "p_indep": 0.1042,
+     "lift": 1.374,
+     "fair_odds": 598,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -4103,14 +1783,14 @@
       "JJ Peterka anytime goal"
      ],
      "leg_probs": [
-      0.418,
-      0.25
+      0.415,
+      0.251
      ],
-     "p_joint": 0.1432,
-     "p_raw": 0.1385,
-     "p_indep": 0.1044,
-     "lift": 1.371,
-     "fair_odds": 598,
+     "p_joint": 0.1429,
+     "p_raw": 0.1382,
+     "p_indep": 0.1041,
+     "lift": 1.373,
+     "fair_odds": 600,
      "sig": "atg+total"
     }
    ]
@@ -4121,64 +1801,28 @@
    "home": "NYR",
    "away": "NJD",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.473,
+   "p_home": 0.4567,
    "priced": false,
-   "exp_total": 6.26,
+   "exp_total": 6.25,
    "p_over55": 0.6,
-   "p_over65": 0.431,
+   "p_over65": 0.428,
    "plays": [
     {
      "legs": [
       "NYR ML",
       "Over 6.5",
-      "J.T. Miller anytime goal"
+      "Mika Zibanejad anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.431,
-      0.217
+      0.456,
+      0.428,
+      0.245
      ],
-     "p_joint": 0.0763,
-     "p_raw": 0.072,
-     "p_indep": 0.0441,
-     "lift": 1.728,
-     "fair_odds": 1211,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Over 6.5",
-      "Will Cuylle anytime goal"
-     ],
-     "leg_probs": [
-      0.473,
-      0.431,
-      0.261
-     ],
-     "p_joint": 0.0891,
-     "p_raw": 0.0841,
-     "p_indep": 0.0533,
-     "lift": 1.673,
-     "fair_odds": 1022,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NJD ML",
-      "Over 6.5",
-      "Arseny Gritsyuk anytime goal"
-     ],
-     "leg_probs": [
-      0.527,
-      0.431,
-      0.251
-     ],
-     "p_joint": 0.0944,
-     "p_raw": 0.0892,
-     "p_indep": 0.0569,
-     "lift": 1.659,
-     "fair_odds": 959,
+     "p_joint": 0.0837,
+     "p_raw": 0.0791,
+     "p_indep": 0.0479,
+     "lift": 1.747,
+     "fair_odds": 1094,
      "sig": "atg+ml+total"
     },
     {
@@ -4188,15 +1832,33 @@
       "Tye Kartye anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.431,
-      0.244
+      0.456,
+      0.428,
+      0.225
      ],
-     "p_joint": 0.0824,
-     "p_raw": 0.0778,
-     "p_indep": 0.0498,
-     "lift": 1.655,
-     "fair_odds": 1114,
+     "p_joint": 0.0764,
+     "p_raw": 0.0721,
+     "p_indep": 0.044,
+     "lift": 1.737,
+     "fair_odds": 1209,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "NYR ML",
+      "Over 6.5",
+      "J.T. Miller anytime goal"
+     ],
+     "leg_probs": [
+      0.456,
+      0.428,
+      0.199
+     ],
+     "p_joint": 0.0659,
+     "p_raw": 0.0622,
+     "p_indep": 0.0389,
+     "lift": 1.694,
+     "fair_odds": 1418,
      "sig": "atg+ml+total"
     },
     {
@@ -4206,33 +1868,51 @@
       "Alexis Lafrenire anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.431,
-      0.274
+      0.456,
+      0.428,
+      0.275
      ],
-     "p_joint": 0.0922,
-     "p_raw": 0.087,
-     "p_indep": 0.0559,
-     "lift": 1.65,
-     "fair_odds": 985,
+     "p_joint": 0.0895,
+     "p_raw": 0.0845,
+     "p_indep": 0.0537,
+     "lift": 1.666,
+     "fair_odds": 1017,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "NJD ML",
+      "Over 6.5",
+      "Arseny Gritsyuk anytime goal"
+     ],
+     "leg_probs": [
+      0.544,
+      0.428,
+      0.245
+     ],
+     "p_joint": 0.0948,
+     "p_raw": 0.0895,
+     "p_indep": 0.057,
+     "lift": 1.663,
+     "fair_odds": 955,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "NYR ML",
       "Over 6.5",
-      "Mika Zibanejad anytime goal"
+      "Will Cuylle anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.431,
-      0.257
+      0.456,
+      0.428,
+      0.24
      ],
-     "p_joint": 0.0852,
-     "p_raw": 0.0804,
-     "p_indep": 0.0523,
-     "lift": 1.629,
-     "fair_odds": 1074,
+     "p_joint": 0.0779,
+     "p_raw": 0.0735,
+     "p_indep": 0.047,
+     "lift": 1.658,
+     "fair_odds": 1184,
      "sig": "atg+ml+total"
     },
     {
@@ -4242,98 +1922,114 @@
       "Jack Hughes anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.431,
-      0.282
+      0.544,
+      0.428,
+      0.277
      ],
-     "p_joint": 0.1036,
-     "p_raw": 0.1002,
-     "p_indep": 0.064,
-     "lift": 1.618,
-     "fair_odds": 866,
+     "p_joint": 0.1041,
+     "p_raw": 0.1007,
+     "p_indep": 0.0647,
+     "lift": 1.611,
+     "fair_odds": 860,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "NJD ML",
-      "Over 6.5",
-      "Timo Meier anytime goal"
+      "NYR ML",
+      "Over 5.5",
+      "Tye Kartye anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.431,
-      0.257
+      0.456,
+      0.6,
+      0.225
      ],
-     "p_joint": 0.0939,
-     "p_raw": 0.0886,
-     "p_indep": 0.0582,
-     "lift": 1.613,
-     "fair_odds": 965,
+     "p_joint": 0.0991,
+     "p_raw": 0.0959,
+     "p_indep": 0.0616,
+     "lift": 1.61,
+     "fair_odds": 909,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "NJD ML",
-      "Jack Hughes anytime goal"
+      "Over 5.5",
+      "Tye Kartye anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.282
+      0.6,
+      0.225
      ],
-     "p_joint": 0.1865,
-     "p_raw": 0.1865,
-     "p_indep": 0.1486,
+     "p_joint": 0.1694,
+     "p_raw": 0.1694,
+     "p_indep": 0.135,
      "lift": 1.255,
-     "fair_odds": 436,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "NYR ML",
-      "Alexis Lafrenire anytime goal"
-     ],
-     "leg_probs": [
-      0.473,
-      0.274
-     ],
-     "p_joint": 0.1647,
-     "p_raw": 0.1647,
-     "p_indep": 0.1297,
-     "lift": 1.269,
-     "fair_odds": 507,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jack Hughes anytime goal"
-     ],
-     "leg_probs": [
-      0.431,
-      0.282
-     ],
-     "p_joint": 0.1603,
-     "p_raw": 0.1604,
-     "p_indep": 0.1215,
-     "lift": 1.32,
-     "fair_odds": 524,
+     "fair_odds": 490,
      "sig": "atg+total"
     },
     {
      "legs": [
       "NYR ML",
-      "Will Cuylle anytime goal"
+      "Alexis Lafrenire anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.261
+      0.456,
+      0.275
      ],
-     "p_joint": 0.1593,
-     "p_raw": 0.1593,
-     "p_indep": 0.1237,
-     "lift": 1.288,
-     "fair_odds": 528,
+     "p_joint": 0.1624,
+     "p_raw": 0.1625,
+     "p_indep": 0.1254,
+     "lift": 1.296,
+     "fair_odds": 516,
      "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Jack Hughes anytime goal"
+     ],
+     "leg_probs": [
+      0.428,
+      0.277
+     ],
+     "p_joint": 0.1576,
+     "p_raw": 0.1576,
+     "p_indep": 0.1189,
+     "lift": 1.326,
+     "fair_odds": 534,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Alexis Lafrenire anytime goal"
+     ],
+     "leg_probs": [
+      0.428,
+      0.275
+     ],
+     "p_joint": 0.1524,
+     "p_raw": 0.1524,
+     "p_indep": 0.1177,
+     "lift": 1.294,
+     "fair_odds": 556,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Connor Brown anytime goal"
+     ],
+     "leg_probs": [
+      0.428,
+      0.266
+     ],
+     "p_joint": 0.1489,
+     "p_raw": 0.1489,
+     "p_indep": 0.1141,
+     "lift": 1.305,
+     "fair_odds": 572,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -4341,30 +2037,14 @@
       "Nico Hischier anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.28
+      0.428,
+      0.267
      ],
-     "p_joint": 0.1581,
-     "p_raw": 0.1581,
-     "p_indep": 0.1204,
-     "lift": 1.313,
-     "fair_odds": 532,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Alexis Lafrenire anytime goal"
-     ],
-     "leg_probs": [
-      0.431,
-      0.274
-     ],
-     "p_joint": 0.1544,
-     "p_raw": 0.1544,
-     "p_indep": 0.1181,
-     "lift": 1.308,
-     "fair_odds": 548,
+     "p_joint": 0.1488,
+     "p_raw": 0.1489,
+     "p_indep": 0.1142,
+     "lift": 1.303,
+     "fair_odds": 572,
      "sig": "atg+total"
     }
    ]
@@ -4375,11 +2055,11 @@
    "home": "PIT",
    "away": "BUF",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.5665,
+   "p_home": 0.5736,
    "priced": false,
    "exp_total": 6.25,
-   "p_over55": 0.598,
-   "p_over65": 0.43,
+   "p_over55": 0.6,
+   "p_over65": 0.428,
    "plays": [
     {
      "legs": [
@@ -4388,51 +2068,51 @@
       "Zach Benson anytime goal"
      ],
      "leg_probs": [
-      0.435,
-      0.43,
-      0.198
+      0.426,
+      0.428,
+      0.225
      ],
-     "p_joint": 0.0646,
-     "p_raw": 0.061,
-     "p_indep": 0.0371,
-     "lift": 1.74,
-     "fair_odds": 1449,
+     "p_joint": 0.0714,
+     "p_raw": 0.0674,
+     "p_indep": 0.041,
+     "lift": 1.741,
+     "fair_odds": 1300,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "BUF ML",
-      "Over 5.5",
-      "Zach Benson anytime goal"
+      "Over 6.5",
+      "Rasmus Dahlin anytime goal"
      ],
      "leg_probs": [
-      0.435,
-      0.598,
-      0.198
+      0.426,
+      0.428,
+      0.211
      ],
-     "p_joint": 0.0856,
-     "p_raw": 0.0809,
-     "p_indep": 0.0516,
-     "lift": 1.661,
-     "fair_odds": 1068,
+     "p_joint": 0.0668,
+     "p_raw": 0.0631,
+     "p_indep": 0.0385,
+     "lift": 1.735,
+     "fair_odds": 1397,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "PIT ML",
+      "BUF ML",
       "Over 6.5",
-      "Erik Karlsson anytime goal"
+      "Josh Doan anytime goal"
      ],
      "leg_probs": [
-      0.565,
-      0.43,
-      0.233
+      0.426,
+      0.428,
+      0.211
      ],
-     "p_joint": 0.0936,
-     "p_raw": 0.0884,
-     "p_indep": 0.0566,
-     "lift": 1.654,
-     "fair_odds": 968,
+     "p_joint": 0.0667,
+     "p_raw": 0.063,
+     "p_indep": 0.0386,
+     "lift": 1.73,
+     "fair_odds": 1399,
      "sig": "atg+ml+total"
     },
     {
@@ -4442,33 +2122,15 @@
       "Bryan Rust anytime goal"
      ],
      "leg_probs": [
-      0.565,
-      0.43,
-      0.192
+      0.574,
+      0.428,
+      0.194
      ],
-     "p_joint": 0.0769,
-     "p_raw": 0.0726,
-     "p_indep": 0.0466,
-     "lift": 1.651,
-     "fair_odds": 1201,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Over 5.5",
-      "Jiri Kulich anytime goal"
-     ],
-     "leg_probs": [
-      0.435,
-      0.598,
-      0.192
-     ],
-     "p_joint": 0.0817,
-     "p_raw": 0.0771,
-     "p_indep": 0.0499,
-     "lift": 1.636,
-     "fair_odds": 1124,
+     "p_joint": 0.0812,
+     "p_raw": 0.0767,
+     "p_indep": 0.0477,
+     "lift": 1.704,
+     "fair_odds": 1131,
      "sig": "atg+ml+total"
     },
     {
@@ -4478,33 +2140,51 @@
       "Josh Doan anytime goal"
      ],
      "leg_probs": [
-      0.435,
-      0.598,
-      0.18
+      0.426,
+      0.6,
+      0.211
      ],
-     "p_joint": 0.0764,
-     "p_raw": 0.0722,
-     "p_indep": 0.0469,
-     "lift": 1.63,
-     "fair_odds": 1209,
+     "p_joint": 0.0889,
+     "p_raw": 0.084,
+     "p_indep": 0.0541,
+     "lift": 1.645,
+     "fair_odds": 1024,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "PIT ML",
-      "Over 6.5",
-      "Tommy Novak anytime goal"
+      "BUF ML",
+      "Over 5.5",
+      "Rasmus Dahlin anytime goal"
      ],
      "leg_probs": [
-      0.565,
-      0.43,
-      0.269
+      0.426,
+      0.6,
+      0.211
      ],
-     "p_joint": 0.105,
-     "p_raw": 0.1015,
-     "p_indep": 0.0655,
-     "lift": 1.603,
-     "fair_odds": 853,
+     "p_joint": 0.0887,
+     "p_raw": 0.0837,
+     "p_indep": 0.054,
+     "lift": 1.643,
+     "fair_odds": 1028,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "BUF ML",
+      "Over 5.5",
+      "Zach Benson anytime goal"
+     ],
+     "leg_probs": [
+      0.426,
+      0.6,
+      0.225
+     ],
+     "p_joint": 0.0929,
+     "p_raw": 0.0877,
+     "p_indep": 0.0575,
+     "lift": 1.616,
+     "fair_odds": 977,
      "sig": "atg+ml+total"
     },
     {
@@ -4514,48 +2194,16 @@
       "Tage Thompson anytime goal"
      ],
      "leg_probs": [
-      0.435,
-      0.43,
-      0.322
+      0.426,
+      0.428,
+      0.341
      ],
-     "p_joint": 0.0965,
-     "p_raw": 0.0934,
-     "p_indep": 0.0603,
-     "lift": 1.601,
-     "fair_odds": 936,
+     "p_joint": 0.1003,
+     "p_raw": 0.097,
+     "p_indep": 0.0622,
+     "lift": 1.612,
+     "fair_odds": 897,
      "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Tage Thompson anytime goal"
-     ],
-     "leg_probs": [
-      0.435,
-      0.322
-     ],
-     "p_joint": 0.1831,
-     "p_raw": 0.1831,
-     "p_indep": 0.1401,
-     "lift": 1.306,
-     "fair_odds": 446,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "BUF ML",
-      "Jack Quinn anytime goal"
-     ],
-     "leg_probs": [
-      0.435,
-      0.325
-     ],
-     "p_joint": 0.1821,
-     "p_raw": 0.1821,
-     "p_indep": 0.1415,
-     "lift": 1.287,
-     "fair_odds": 449,
-     "sig": "atg+ml"
     },
     {
      "legs": [
@@ -4563,15 +2211,31 @@
       "Jack Quinn anytime goal"
      ],
      "leg_probs": [
-      0.43,
-      0.325
+      0.428,
+      0.355
      ],
-     "p_joint": 0.1816,
-     "p_raw": 0.1816,
-     "p_indep": 0.1399,
-     "lift": 1.298,
-     "fair_odds": 451,
+     "p_joint": 0.1962,
+     "p_raw": 0.1962,
+     "p_indep": 0.1522,
+     "lift": 1.289,
+     "fair_odds": 410,
      "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "BUF ML",
+      "Jack Quinn anytime goal"
+     ],
+     "leg_probs": [
+      0.426,
+      0.355
+     ],
+     "p_joint": 0.1954,
+     "p_raw": 0.1954,
+     "p_indep": 0.1514,
+     "lift": 1.291,
+     "fair_odds": 412,
+     "sig": "atg+ml"
     },
     {
      "legs": [
@@ -4579,47 +2243,67 @@
       "Tage Thompson anytime goal"
      ],
      "leg_probs": [
-      0.43,
-      0.322
+      0.428,
+      0.341
      ],
-     "p_joint": 0.1811,
-     "p_raw": 0.1811,
-     "p_indep": 0.1385,
-     "lift": 1.307,
-     "fair_odds": 452,
+     "p_joint": 0.1881,
+     "p_raw": 0.1881,
+     "p_indep": 0.146,
+     "lift": 1.288,
+     "fair_odds": 432,
      "sig": "atg+total"
     },
     {
      "legs": [
-      "Over 6.5",
-      "Sidney Crosby anytime goal"
+      "BUF ML",
+      "Tage Thompson anytime goal"
      ],
      "leg_probs": [
-      0.43,
-      0.281
+      0.426,
+      0.341
      ],
-     "p_joint": 0.1574,
-     "p_raw": 0.1574,
-     "p_indep": 0.1208,
-     "lift": 1.303,
-     "fair_odds": 535,
-     "sig": "atg+total"
+     "p_joint": 0.1877,
+     "p_raw": 0.1877,
+     "p_indep": 0.1452,
+     "lift": 1.292,
+     "fair_odds": 433,
+     "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "BUF ML",
+      "Jack Quinn over 1.5 SOG",
+      "Tage Thompson anytime goal"
+     ],
+     "leg_probs": [
+      0.426,
+      0.84,
+      0.341
+     ],
+     "p_joint": 0.1573,
+     "p_raw": 0.1587,
+     "p_indep": 0.1221,
+     "lift": 1.289,
+     "fair_odds": 536,
+     "sig": "atg+ml+sog"
     },
     {
      "legs": [
       "Over 6.5",
-      "Tommy Novak anytime goal"
+      "Jack Quinn over 1.5 SOG",
+      "Tage Thompson anytime goal"
      ],
      "leg_probs": [
-      0.43,
-      0.269
+      0.428,
+      0.84,
+      0.341
      ],
-     "p_joint": 0.1507,
-     "p_raw": 0.1507,
-     "p_indep": 0.116,
-     "lift": 1.299,
-     "fair_odds": 564,
-     "sig": "atg+total"
+     "p_joint": 0.1572,
+     "p_raw": 0.1585,
+     "p_indep": 0.1227,
+     "lift": 1.281,
+     "fair_odds": 536,
+     "sig": "atg+sog+total"
     }
    ]
   },
@@ -4629,11 +2313,11 @@
    "home": "CBJ",
    "away": "MTL",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.4441,
+   "p_home": 0.4382,
    "priced": false,
    "exp_total": 5.81,
-   "p_over55": 0.527,
-   "p_over65": 0.353,
+   "p_over55": 0.528,
+   "p_over65": 0.358,
    "plays": [
     {
      "legs": [
@@ -4642,15 +2326,15 @@
       "Juraj Slafkovsk anytime goal"
      ],
      "leg_probs": [
-      0.552,
-      0.353,
-      0.207
+      0.562,
+      0.358,
+      0.204
      ],
-     "p_joint": 0.0728,
-     "p_raw": 0.0687,
-     "p_indep": 0.0402,
-     "lift": 1.809,
-     "fair_odds": 1274,
+     "p_joint": 0.0724,
+     "p_raw": 0.0684,
+     "p_indep": 0.041,
+     "lift": 1.767,
+     "fair_odds": 1280,
      "sig": "atg+ml+total"
     },
     {
@@ -4660,15 +2344,15 @@
       "Dylan Larkin anytime goal"
      ],
      "leg_probs": [
-      0.552,
-      0.353,
+      0.562,
+      0.358,
       0.21
      ],
-     "p_joint": 0.0731,
-     "p_raw": 0.069,
-     "p_indep": 0.0409,
-     "lift": 1.787,
-     "fair_odds": 1268,
+     "p_joint": 0.0738,
+     "p_raw": 0.0697,
+     "p_indep": 0.0422,
+     "lift": 1.746,
+     "fair_odds": 1255,
      "sig": "atg+ml+total"
     },
     {
@@ -4678,15 +2362,15 @@
       "Cole Caufield anytime goal"
      ],
      "leg_probs": [
-      0.552,
-      0.353,
-      0.265
+      0.562,
+      0.358,
+      0.261
      ],
-     "p_joint": 0.089,
-     "p_raw": 0.084,
-     "p_indep": 0.0516,
-     "lift": 1.726,
-     "fair_odds": 1023,
+     "p_joint": 0.0902,
+     "p_raw": 0.0852,
+     "p_indep": 0.0524,
+     "lift": 1.721,
+     "fair_odds": 1008,
      "sig": "atg+ml+total"
     },
     {
@@ -4696,33 +2380,15 @@
       "Zach Werenski anytime goal"
      ],
      "leg_probs": [
-      0.448,
-      0.527,
-      0.184
+      0.438,
+      0.528,
+      0.182
      ],
-     "p_joint": 0.0745,
-     "p_raw": 0.0704,
-     "p_indep": 0.0433,
-     "lift": 1.722,
-     "fair_odds": 1241,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "CBJ ML",
-      "Over 5.5",
-      "Kent Johnson anytime goal"
-     ],
-     "leg_probs": [
-      0.448,
-      0.527,
-      0.203
-     ],
-     "p_joint": 0.0822,
-     "p_raw": 0.0777,
-     "p_indep": 0.0478,
-     "lift": 1.719,
-     "fair_odds": 1116,
+     "p_joint": 0.0725,
+     "p_raw": 0.0684,
+     "p_indep": 0.0421,
+     "lift": 1.721,
+     "fair_odds": 1279,
      "sig": "atg+ml+total"
     },
     {
@@ -4732,33 +2398,15 @@
       "Adam Fantilli anytime goal"
      ],
      "leg_probs": [
-      0.448,
-      0.527,
-      0.215
+      0.438,
+      0.528,
+      0.214
      ],
-     "p_joint": 0.0857,
-     "p_raw": 0.0809,
-     "p_indep": 0.0507,
-     "lift": 1.691,
-     "fair_odds": 1067,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "MTL ML",
-      "Over 5.5",
-      "Alex Newhook anytime goal"
-     ],
-     "leg_probs": [
-      0.552,
-      0.527,
-      0.165
-     ],
-     "p_joint": 0.0796,
-     "p_raw": 0.0752,
-     "p_indep": 0.0481,
-     "lift": 1.655,
-     "fair_odds": 1156,
+     "p_joint": 0.0848,
+     "p_raw": 0.0801,
+     "p_indep": 0.0495,
+     "lift": 1.713,
+     "fair_odds": 1079,
      "sig": "atg+ml+total"
     },
     {
@@ -4768,15 +2416,51 @@
       "Charlie Coyle anytime goal"
      ],
      "leg_probs": [
-      0.448,
-      0.527,
+      0.438,
+      0.528,
       0.2
      ],
-     "p_joint": 0.078,
-     "p_raw": 0.0737,
-     "p_indep": 0.0472,
-     "lift": 1.652,
-     "fair_odds": 1181,
+     "p_joint": 0.0779,
+     "p_raw": 0.0736,
+     "p_indep": 0.0463,
+     "lift": 1.682,
+     "fair_odds": 1184,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "CBJ ML",
+      "Over 5.5",
+      "Kent Johnson anytime goal"
+     ],
+     "leg_probs": [
+      0.438,
+      0.528,
+      0.204
+     ],
+     "p_joint": 0.0783,
+     "p_raw": 0.0739,
+     "p_indep": 0.0471,
+     "lift": 1.662,
+     "fair_odds": 1177,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "MTL ML",
+      "Over 6.5",
+      "Nick Suzuki anytime goal"
+     ],
+     "leg_probs": [
+      0.562,
+      0.358,
+      0.306
+     ],
+     "p_joint": 0.102,
+     "p_raw": 0.0986,
+     "p_indep": 0.0615,
+     "lift": 1.657,
+     "fair_odds": 881,
      "sig": "atg+ml+total"
     },
     {
@@ -4785,14 +2469,14 @@
       "Nick Suzuki anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.305
+      0.528,
+      0.306
      ],
-     "p_joint": 0.201,
-     "p_raw": 0.201,
-     "p_indep": 0.1607,
-     "lift": 1.251,
-     "fair_odds": 398,
+     "p_joint": 0.2033,
+     "p_raw": 0.2033,
+     "p_indep": 0.1615,
+     "lift": 1.259,
+     "fair_odds": 392,
      "sig": "atg+total"
     },
     {
@@ -4801,14 +2485,14 @@
       "Cole Caufield anytime goal"
      ],
      "leg_probs": [
-      0.552,
-      0.265
+      0.562,
+      0.261
      ],
-     "p_joint": 0.1837,
-     "p_raw": 0.1837,
-     "p_indep": 0.1462,
-     "lift": 1.256,
-     "fair_odds": 444,
+     "p_joint": 0.1832,
+     "p_raw": 0.1832,
+     "p_indep": 0.1463,
+     "lift": 1.252,
+     "fair_odds": 446,
      "sig": "atg+ml"
     },
     {
@@ -4817,14 +2501,14 @@
       "Cole Caufield anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.265
+      0.528,
+      0.261
      ],
-     "p_joint": 0.1753,
-     "p_raw": 0.1753,
-     "p_indep": 0.1394,
-     "lift": 1.257,
-     "fair_odds": 471,
+     "p_joint": 0.1736,
+     "p_raw": 0.1736,
+     "p_indep": 0.1375,
+     "lift": 1.262,
+     "fair_odds": 476,
      "sig": "atg+total"
     },
     {
@@ -4834,32 +2518,16 @@
       "Nick Suzuki anytime goal"
      ],
      "leg_probs": [
-      0.527,
-      0.791,
-      0.305
+      0.528,
+      0.789,
+      0.306
      ],
-     "p_joint": 0.1611,
-     "p_raw": 0.1625,
-     "p_indep": 0.127,
-     "lift": 1.268,
-     "fair_odds": 521,
+     "p_joint": 0.1606,
+     "p_raw": 0.1619,
+     "p_indep": 0.1274,
+     "lift": 1.261,
+     "fair_odds": 523,
      "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "Over 5.5",
-      "Matthew Knies anytime goal"
-     ],
-     "leg_probs": [
-      0.527,
-      0.218
-     ],
-     "p_joint": 0.1464,
-     "p_raw": 0.1465,
-     "p_indep": 0.1146,
-     "lift": 1.278,
-     "fair_odds": 583,
-     "sig": "atg+total"
     },
     {
      "legs": [
@@ -4867,14 +2535,30 @@
       "Nick Suzuki anytime goal"
      ],
      "leg_probs": [
-      0.353,
-      0.305
+      0.358,
+      0.306
      ],
-     "p_joint": 0.1451,
-     "p_raw": 0.1451,
-     "p_indep": 0.1076,
-     "lift": 1.349,
-     "fair_odds": 589,
+     "p_joint": 0.1469,
+     "p_raw": 0.1469,
+     "p_indep": 0.1096,
+     "lift": 1.34,
+     "fair_odds": 581,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Matthew Knies anytime goal"
+     ],
+     "leg_probs": [
+      0.528,
+      0.217
+     ],
+     "p_joint": 0.1468,
+     "p_raw": 0.1469,
+     "p_indep": 0.1147,
+     "lift": 1.28,
+     "fair_odds": 581,
      "sig": "atg+total"
     }
    ]
@@ -4885,11 +2569,11 @@
    "home": "DET",
    "away": "TOR",
    "start_utc": "2026-12-23T00:00:00Z",
-   "p_home": 0.5593,
+   "p_home": 0.553,
    "priced": false,
-   "exp_total": 5.7,
-   "p_over55": 0.508,
-   "p_over65": 0.34,
+   "exp_total": 5.69,
+   "p_over55": 0.507,
+   "p_over65": 0.337,
    "plays": [
     {
      "legs": [
@@ -4898,87 +2582,15 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.34,
-      0.284
+      0.446,
+      0.337,
+      0.29
      ],
-     "p_joint": 0.077,
-     "p_raw": 0.0727,
-     "p_indep": 0.0424,
-     "lift": 1.816,
-     "fair_odds": 1199,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 6.5",
-      "Viktor Arvidsson anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.34,
-      0.226
-     ],
-     "p_joint": 0.0779,
-     "p_raw": 0.0736,
-     "p_indep": 0.043,
-     "lift": 1.813,
-     "fair_odds": 1183,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 6.5",
-      "Lucas Raymond anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.34,
-      0.251
-     ],
-     "p_joint": 0.0839,
-     "p_raw": 0.0792,
-     "p_indep": 0.0478,
-     "lift": 1.756,
-     "fair_odds": 1092,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Over 6.5",
-      "Emmitt Finnie anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.34,
-      0.203
-     ],
-     "p_joint": 0.0679,
-     "p_raw": 0.0641,
-     "p_indep": 0.0387,
-     "lift": 1.752,
-     "fair_odds": 1373,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "TOR ML",
-      "Over 5.5",
-      "William Nylander anytime goal"
-     ],
-     "leg_probs": [
-      0.439,
-      0.508,
-      0.199
-     ],
-     "p_joint": 0.0772,
-     "p_raw": 0.0729,
-     "p_indep": 0.0443,
-     "lift": 1.745,
-     "fair_odds": 1195,
+     "p_joint": 0.0787,
+     "p_raw": 0.0743,
+     "p_indep": 0.0435,
+     "lift": 1.809,
+     "fair_odds": 1170,
      "sig": "atg+ml+total"
     },
     {
@@ -4988,33 +2600,87 @@
       "Easton Cowan anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.508,
-      0.165
+      0.446,
+      0.507,
+      0.164
      ],
-     "p_joint": 0.0638,
-     "p_raw": 0.0602,
-     "p_indep": 0.0369,
-     "lift": 1.73,
-     "fair_odds": 1468,
+     "p_joint": 0.0648,
+     "p_raw": 0.0611,
+     "p_indep": 0.037,
+     "lift": 1.749,
+     "fair_odds": 1444,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "TOR ML",
       "Over 5.5",
-      "John Tavares anytime goal"
+      "William Nylander anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.508,
-      0.209
+      0.446,
+      0.507,
+      0.197
      ],
-     "p_joint": 0.0791,
-     "p_raw": 0.0747,
-     "p_indep": 0.0466,
-     "lift": 1.696,
-     "fair_odds": 1165,
+     "p_joint": 0.0768,
+     "p_raw": 0.0725,
+     "p_indep": 0.0444,
+     "lift": 1.732,
+     "fair_odds": 1202,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "DET ML",
+      "Over 6.5",
+      "Viktor Arvidsson anytime goal"
+     ],
+     "leg_probs": [
+      0.554,
+      0.337,
+      0.216
+     ],
+     "p_joint": 0.0698,
+     "p_raw": 0.0659,
+     "p_indep": 0.0403,
+     "lift": 1.732,
+     "fair_odds": 1332,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "DET ML",
+      "Over 6.5",
+      "Emmitt Finnie anytime goal"
+     ],
+     "leg_probs": [
+      0.554,
+      0.337,
+      0.21
+     ],
+     "p_joint": 0.0681,
+     "p_raw": 0.0643,
+     "p_indep": 0.0393,
+     "lift": 1.732,
+     "fair_odds": 1368,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "DET ML",
+      "Over 6.5",
+      "Lucas Raymond anytime goal"
+     ],
+     "leg_probs": [
+      0.554,
+      0.337,
+      0.241
+     ],
+     "p_joint": 0.0777,
+     "p_raw": 0.0734,
+     "p_indep": 0.0451,
+     "lift": 1.724,
+     "fair_odds": 1187,
      "sig": "atg+ml+total"
     },
     {
@@ -5024,15 +2690,33 @@
       "Alex DeBrincat anytime goal"
      ],
      "leg_probs": [
-      0.561,
-      0.34,
-      0.308
+      0.554,
+      0.337,
+      0.29
      ],
-     "p_joint": 0.0994,
-     "p_raw": 0.0961,
-     "p_indep": 0.0587,
-     "lift": 1.693,
-     "fair_odds": 906,
+     "p_joint": 0.0931,
+     "p_raw": 0.0879,
+     "p_indep": 0.0542,
+     "lift": 1.719,
+     "fair_odds": 974,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "TOR ML",
+      "Over 5.5",
+      "John Tavares anytime goal"
+     ],
+     "leg_probs": [
+      0.446,
+      0.507,
+      0.216
+     ],
+     "p_joint": 0.0831,
+     "p_raw": 0.0785,
+     "p_indep": 0.0488,
+     "lift": 1.701,
+     "fair_odds": 1103,
      "sig": "atg+ml+total"
     },
     {
@@ -5041,14 +2725,14 @@
       "Alex DeBrincat anytime goal"
      ],
      "leg_probs": [
-      0.508,
-      0.308
+      0.507,
+      0.29
      ],
-     "p_joint": 0.1994,
-     "p_raw": 0.1994,
-     "p_indep": 0.1563,
-     "lift": 1.276,
-     "fair_odds": 401,
+     "p_joint": 0.1887,
+     "p_raw": 0.1887,
+     "p_indep": 0.1468,
+     "lift": 1.285,
+     "fair_odds": 430,
      "sig": "atg+total"
     },
     {
@@ -5057,31 +2741,15 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.508,
-      0.284
+      0.507,
+      0.29
      ],
-     "p_joint": 0.1845,
-     "p_raw": 0.1846,
-     "p_indep": 0.1441,
-     "lift": 1.281,
-     "fair_odds": 442,
+     "p_joint": 0.1858,
+     "p_raw": 0.1858,
+     "p_indep": 0.1467,
+     "lift": 1.266,
+     "fair_odds": 438,
      "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "DET ML",
-      "Lucas Raymond anytime goal"
-     ],
-     "leg_probs": [
-      0.561,
-      0.251
-     ],
-     "p_joint": 0.1762,
-     "p_raw": 0.1762,
-     "p_indep": 0.1406,
-     "lift": 1.253,
-     "fair_odds": 468,
-     "sig": "atg+ml"
     },
     {
      "legs": [
@@ -5089,14 +2757,30 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.439,
-      0.284
+      0.446,
+      0.29
      ],
-     "p_joint": 0.1675,
-     "p_raw": 0.1675,
-     "p_indep": 0.1247,
-     "lift": 1.343,
-     "fair_odds": 497,
+     "p_joint": 0.1722,
+     "p_raw": 0.1723,
+     "p_indep": 0.1291,
+     "lift": 1.335,
+     "fair_odds": 481,
+     "sig": "atg+ml"
+    },
+    {
+     "legs": [
+      "DET ML",
+      "Lucas Raymond anytime goal"
+     ],
+     "leg_probs": [
+      0.554,
+      0.241
+     ],
+     "p_joint": 0.1673,
+     "p_raw": 0.1674,
+     "p_indep": 0.1337,
+     "lift": 1.252,
+     "fair_odds": 498,
      "sig": "atg+ml"
     },
     {
@@ -5105,14 +2789,14 @@
       "Lucas Raymond anytime goal"
      ],
      "leg_probs": [
-      0.508,
-      0.251
+      0.507,
+      0.241
      ],
-     "p_joint": 0.1621,
-     "p_raw": 0.1621,
-     "p_indep": 0.1272,
-     "lift": 1.274,
-     "fair_odds": 517,
+     "p_joint": 0.1564,
+     "p_raw": 0.1564,
+     "p_indep": 0.1222,
+     "lift": 1.28,
+     "fair_odds": 540,
      "sig": "atg+total"
     },
     {
@@ -5122,15 +2806,15 @@
       "Auston Matthews anytime goal"
      ],
      "leg_probs": [
-      0.508,
-      0.836,
-      0.284
+      0.507,
+      0.822,
+      0.29
      ],
-     "p_joint": 0.1548,
-     "p_raw": 0.1561,
-     "p_indep": 0.1204,
-     "lift": 1.286,
-     "fair_odds": 546,
+     "p_joint": 0.1528,
+     "p_raw": 0.1541,
+     "p_indep": 0.1207,
+     "lift": 1.267,
+     "fair_odds": 554,
      "sig": "atg+sog+total"
     }
    ]
@@ -5141,28 +2825,28 @@
    "home": "NSH",
    "away": "WPG",
    "start_utc": "2026-12-23T01:00:00Z",
-   "p_home": 0.5818,
+   "p_home": 0.5849,
    "priced": false,
    "exp_total": 6.14,
-   "p_over55": 0.583,
-   "p_over65": 0.412,
+   "p_over55": 0.585,
+   "p_over65": 0.41,
    "plays": [
     {
      "legs": [
-      "NSH ML",
-      "Over 6.5",
-      "Ryan O'Reilly anytime goal"
+      "WPG ML",
+      "Over 5.5",
+      "Gabriel Vilardi anytime goal"
      ],
      "leg_probs": [
-      0.584,
-      0.412,
-      0.194
+      0.415,
+      0.585,
+      0.151
      ],
-     "p_joint": 0.0807,
-     "p_raw": 0.0762,
-     "p_indep": 0.0467,
-     "lift": 1.727,
-     "fair_odds": 1140,
+     "p_joint": 0.0651,
+     "p_raw": 0.0615,
+     "p_indep": 0.0366,
+     "lift": 1.779,
+     "fair_odds": 1435,
      "sig": "atg+ml+total"
     },
     {
@@ -5172,51 +2856,15 @@
       "Morgan Barron anytime goal"
      ],
      "leg_probs": [
-      0.416,
-      0.412,
-      0.232
+      0.415,
+      0.41,
+      0.225
      ],
-     "p_joint": 0.0685,
-     "p_raw": 0.0646,
-     "p_indep": 0.0398,
-     "lift": 1.721,
-     "fair_odds": 1361,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
-      "Over 6.5",
-      "Ross Colton anytime goal"
-     ],
-     "leg_probs": [
-      0.584,
-      0.412,
-      0.195
-     ],
-     "p_joint": 0.0798,
-     "p_raw": 0.0754,
-     "p_indep": 0.0471,
-     "lift": 1.695,
-     "fair_odds": 1153,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Cole Perfetti anytime goal"
-     ],
-     "leg_probs": [
-      0.416,
-      0.583,
-      0.186
-     ],
-     "p_joint": 0.0758,
-     "p_raw": 0.0716,
-     "p_indep": 0.0451,
-     "lift": 1.682,
-     "fair_odds": 1219,
+     "p_joint": 0.0665,
+     "p_raw": 0.0628,
+     "p_indep": 0.0383,
+     "lift": 1.739,
+     "fair_odds": 1403,
      "sig": "atg+ml+total"
     },
     {
@@ -5226,33 +2874,33 @@
       "Jonathan Marchessault anytime goal"
      ],
      "leg_probs": [
-      0.584,
-      0.412,
-      0.191
+      0.585,
+      0.41,
+      0.193
      ],
-     "p_joint": 0.077,
-     "p_raw": 0.0727,
-     "p_indep": 0.046,
-     "lift": 1.674,
-     "fair_odds": 1199,
+     "p_joint": 0.0804,
+     "p_raw": 0.076,
+     "p_indep": 0.0464,
+     "lift": 1.734,
+     "fair_odds": 1143,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "WPG ML",
-      "Over 5.5",
-      "Gabriel Vilardi anytime goal"
+      "NSH ML",
+      "Over 6.5",
+      "Ryan O'Reilly anytime goal"
      ],
      "leg_probs": [
-      0.416,
-      0.583,
-      0.161
+      0.585,
+      0.41,
+      0.196
      ],
-     "p_joint": 0.0648,
-     "p_raw": 0.0612,
-     "p_indep": 0.0389,
-     "lift": 1.664,
-     "fair_odds": 1444,
+     "p_joint": 0.0795,
+     "p_raw": 0.075,
+     "p_indep": 0.047,
+     "lift": 1.689,
+     "fair_odds": 1159,
      "sig": "atg+ml+total"
     },
     {
@@ -5262,15 +2910,51 @@
       "Morgan Barron anytime goal"
      ],
      "leg_probs": [
-      0.416,
-      0.583,
-      0.232
+      0.415,
+      0.585,
+      0.225
      ],
      "p_joint": 0.0921,
      "p_raw": 0.087,
-     "p_indep": 0.0562,
-     "lift": 1.641,
+     "p_indep": 0.0546,
+     "lift": 1.688,
      "fair_odds": 985,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "NSH ML",
+      "Over 6.5",
+      "Ross Colton anytime goal"
+     ],
+     "leg_probs": [
+      0.585,
+      0.41,
+      0.185
+     ],
+     "p_joint": 0.0738,
+     "p_raw": 0.0697,
+     "p_indep": 0.0445,
+     "lift": 1.658,
+     "fair_odds": 1255,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "WPG ML",
+      "Over 5.5",
+      "Cole Perfetti anytime goal"
+     ],
+     "leg_probs": [
+      0.415,
+      0.585,
+      0.175
+     ],
+     "p_joint": 0.0702,
+     "p_raw": 0.0663,
+     "p_indep": 0.0424,
+     "lift": 1.655,
+     "fair_odds": 1325,
      "sig": "atg+ml+total"
     },
     {
@@ -5280,16 +2964,32 @@
       "Mark Scheifele anytime goal"
      ],
      "leg_probs": [
-      0.416,
-      0.583,
-      0.208
+      0.415,
+      0.585,
+      0.206
      ],
-     "p_joint": 0.082,
-     "p_raw": 0.0774,
-     "p_indep": 0.0503,
-     "lift": 1.63,
-     "fair_odds": 1119,
+     "p_joint": 0.0819,
+     "p_raw": 0.0773,
+     "p_indep": 0.05,
+     "lift": 1.639,
+     "fair_odds": 1121,
      "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Kyle Connor anytime goal"
+     ],
+     "leg_probs": [
+      0.41,
+      0.393
+     ],
+     "p_joint": 0.2106,
+     "p_raw": 0.2106,
+     "p_indep": 0.1611,
+     "lift": 1.307,
+     "fair_odds": 375,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -5297,81 +2997,49 @@
       "Kyle Connor anytime goal"
      ],
      "leg_probs": [
-      0.416,
-      0.398
+      0.415,
+      0.393
      ],
-     "p_joint": 0.217,
-     "p_raw": 0.217,
-     "p_indep": 0.1655,
-     "lift": 1.312,
-     "fair_odds": 361,
+     "p_joint": 0.2093,
+     "p_raw": 0.2093,
+     "p_indep": 0.163,
+     "lift": 1.284,
+     "fair_odds": 378,
      "sig": "atg+ml"
     },
     {
      "legs": [
       "Over 6.5",
-      "Kyle Connor anytime goal"
-     ],
-     "leg_probs": [
-      0.412,
-      0.398
-     ],
-     "p_joint": 0.2135,
-     "p_raw": 0.2135,
-     "p_indep": 0.1641,
-     "lift": 1.301,
-     "fair_odds": 368,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
       "Filip Forsberg anytime goal"
      ],
      "leg_probs": [
-      0.412,
-      0.334
+      0.41,
+      0.325
      ],
-     "p_joint": 0.178,
-     "p_raw": 0.178,
-     "p_indep": 0.1379,
-     "lift": 1.29,
-     "fair_odds": 462,
+     "p_joint": 0.1728,
+     "p_raw": 0.1728,
+     "p_indep": 0.1332,
+     "lift": 1.298,
+     "fair_odds": 479,
      "sig": "atg+total"
     },
     {
      "legs": [
-      "Over 6.5",
-      "Steven Stamkos anytime goal"
-     ],
-     "leg_probs": [
-      0.412,
-      0.318
-     ],
-     "p_joint": 0.1725,
-     "p_raw": 0.1726,
-     "p_indep": 0.131,
-     "lift": 1.317,
-     "fair_odds": 480,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "NSH ML",
       "Over 5.5",
-      "Filip Forsberg anytime goal"
+      "Kyle Connor anytime goal",
+      "WPG goalie over 24.5 saves"
      ],
      "leg_probs": [
-      0.584,
-      0.583,
-      0.334
+      0.585,
+      0.393,
+      0.592
      ],
-     "p_joint": 0.1648,
-     "p_raw": 0.1648,
-     "p_indep": 0.1138,
-     "lift": 1.448,
-     "fair_odds": 507,
-     "sig": "atg+ml+total"
+     "p_joint": 0.1701,
+     "p_raw": 0.1701,
+     "p_indep": 0.136,
+     "lift": 1.251,
+     "fair_odds": 488,
+     "sig": "atg+saves+total"
     },
     {
      "legs": [
@@ -5380,16 +3048,32 @@
       "Kyle Connor anytime goal"
      ],
      "leg_probs": [
-      0.412,
-      0.761,
-      0.398
+      0.41,
+      0.759,
+      0.393
      ],
-     "p_joint": 0.1635,
-     "p_raw": 0.1649,
-     "p_indep": 0.1249,
-     "lift": 1.309,
-     "fair_odds": 512,
+     "p_joint": 0.1606,
+     "p_raw": 0.162,
+     "p_indep": 0.1223,
+     "lift": 1.314,
+     "fair_odds": 522,
      "sig": "atg+sog+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Steven Stamkos anytime goal"
+     ],
+     "leg_probs": [
+      0.41,
+      0.297
+     ],
+     "p_joint": 0.1591,
+     "p_raw": 0.1591,
+     "p_indep": 0.1217,
+     "lift": 1.308,
+     "fair_odds": 528,
+     "sig": "atg+total"
     }
    ]
   },
@@ -5399,11 +3083,11 @@
    "home": "DAL",
    "away": "CGY",
    "start_utc": "2026-12-23T01:00:00Z",
-   "p_home": 0.5982,
+   "p_home": 0.6014,
    "priced": false,
-   "exp_total": 6.07,
-   "p_over55": 0.568,
-   "p_over65": 0.398,
+   "exp_total": 6.02,
+   "p_over55": 0.558,
+   "p_over65": 0.391,
    "plays": [
     {
      "legs": [
@@ -5413,14 +3097,14 @@
      ],
      "leg_probs": [
       0.401,
-      0.398,
-      0.272
+      0.391,
+      0.266
      ],
-     "p_joint": 0.0751,
-     "p_raw": 0.0709,
-     "p_indep": 0.0434,
-     "lift": 1.731,
-     "fair_odds": 1231,
+     "p_joint": 0.0728,
+     "p_raw": 0.0688,
+     "p_indep": 0.0416,
+     "lift": 1.75,
+     "fair_odds": 1273,
      "sig": "atg+ml+total"
     },
     {
@@ -5431,32 +3115,14 @@
      ],
      "leg_probs": [
       0.401,
-      0.568,
-      0.201
+      0.558,
+      0.198
      ],
-     "p_joint": 0.0783,
-     "p_raw": 0.074,
-     "p_indep": 0.0458,
-     "lift": 1.709,
-     "fair_odds": 1177,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 6.5",
-      "Roope Hintz anytime goal"
-     ],
-     "leg_probs": [
-      0.599,
-      0.398,
-      0.205
-     ],
-     "p_joint": 0.083,
-     "p_raw": 0.0784,
-     "p_indep": 0.049,
-     "lift": 1.696,
-     "fair_odds": 1105,
+     "p_joint": 0.0767,
+     "p_raw": 0.0724,
+     "p_indep": 0.0443,
+     "lift": 1.729,
+     "fair_odds": 1204,
      "sig": "atg+ml+total"
     },
     {
@@ -5467,14 +3133,32 @@
      ],
      "leg_probs": [
       0.401,
-      0.568,
-      0.17
+      0.558,
+      0.166
      ],
-     "p_joint": 0.0657,
-     "p_raw": 0.0621,
-     "p_indep": 0.0388,
-     "lift": 1.694,
-     "fair_odds": 1421,
+     "p_joint": 0.0637,
+     "p_raw": 0.0602,
+     "p_indep": 0.0371,
+     "lift": 1.718,
+     "fair_odds": 1469,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "DAL ML",
+      "Over 6.5",
+      "Roope Hintz anytime goal"
+     ],
+     "leg_probs": [
+      0.599,
+      0.391,
+      0.215
+     ],
+     "p_joint": 0.0858,
+     "p_raw": 0.081,
+     "p_indep": 0.0503,
+     "lift": 1.705,
+     "fair_odds": 1066,
      "sig": "atg+ml+total"
     },
     {
@@ -5485,50 +3169,14 @@
      ],
      "leg_probs": [
       0.599,
-      0.398,
-      0.191
+      0.391,
+      0.205
      ],
-     "p_joint": 0.0767,
-     "p_raw": 0.0724,
-     "p_indep": 0.0454,
-     "lift": 1.688,
-     "fair_odds": 1204,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 6.5",
-      "Arttu Hyry anytime goal"
-     ],
-     "leg_probs": [
-      0.599,
-      0.398,
-      0.174
-     ],
-     "p_joint": 0.0695,
-     "p_raw": 0.0656,
-     "p_indep": 0.0415,
-     "lift": 1.674,
-     "fair_odds": 1339,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 5.5",
-      "Arttu Hyry anytime goal"
-     ],
-     "leg_probs": [
-      0.599,
-      0.568,
-      0.174
-     ],
-     "p_joint": 0.0937,
-     "p_raw": 0.0885,
-     "p_indep": 0.0592,
-     "lift": 1.584,
-     "fair_odds": 967,
+     "p_joint": 0.0806,
+     "p_raw": 0.0761,
+     "p_indep": 0.048,
+     "lift": 1.678,
+     "fair_odds": 1141,
      "sig": "atg+ml+total"
     },
     {
@@ -5539,118 +3187,152 @@
      ],
      "leg_probs": [
       0.401,
-      0.568,
-      0.272
+      0.558,
+      0.266
      ],
-     "p_joint": 0.0979,
-     "p_raw": 0.0946,
-     "p_indep": 0.0619,
-     "lift": 1.581,
-     "fair_odds": 922,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Jason Robertson anytime goal"
-     ],
-     "leg_probs": [
-      0.398,
-      0.401
-     ],
-     "p_joint": 0.2046,
-     "p_raw": 0.2047,
-     "p_indep": 0.1595,
-     "lift": 1.283,
-     "fair_odds": 389,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Wyatt Johnston anytime goal"
-     ],
-     "leg_probs": [
-      0.398,
-      0.401
-     ],
-     "p_joint": 0.2045,
-     "p_raw": 0.2045,
-     "p_indep": 0.1596,
-     "lift": 1.281,
-     "fair_odds": 389,
-     "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "DAL ML",
-      "Over 5.5",
-      "Wyatt Johnston anytime goal"
-     ],
-     "leg_probs": [
-      0.599,
-      0.568,
-      0.401
-     ],
-     "p_joint": 0.1919,
-     "p_raw": 0.192,
-     "p_indep": 0.1363,
-     "lift": 1.409,
-     "fair_odds": 421,
+     "p_joint": 0.0994,
+     "p_raw": 0.0962,
+     "p_indep": 0.0594,
+     "lift": 1.673,
+     "fair_odds": 906,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "DAL ML",
-      "Over 5.5",
+      "Over 6.5",
       "Jason Robertson anytime goal"
      ],
      "leg_probs": [
       0.599,
-      0.568,
-      0.401
+      0.391,
+      0.387
      ],
-     "p_joint": 0.1883,
-     "p_raw": 0.1883,
-     "p_indep": 0.1362,
-     "lift": 1.382,
-     "fair_odds": 431,
+     "p_joint": 0.1445,
+     "p_raw": 0.1398,
+     "p_indep": 0.0905,
+     "lift": 1.596,
+     "fair_odds": 592,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
-      "Over 6.5",
-      "Wyatt Johnston over 1.5 SOG",
-      "Jason Robertson anytime goal"
+      "CGY ML",
+      "Joel Farabee anytime goal",
+      "CGY goalie over 26.5 saves"
      ],
      "leg_probs": [
-      0.398,
-      0.843,
-      0.401
-     ],
-     "p_joint": 0.1727,
-     "p_raw": 0.1742,
-     "p_indep": 0.1345,
-     "lift": 1.285,
-     "fair_odds": 479,
-     "sig": "atg+sog+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Wyatt Johnston anytime goal",
-      "Jason Robertson over 2.5 SOG"
-     ],
-     "leg_probs": [
-      0.398,
       0.401,
-      0.74
+      0.266,
+      0.467
      ],
-     "p_joint": 0.1522,
-     "p_raw": 0.1535,
-     "p_indep": 0.1181,
-     "lift": 1.289,
-     "fair_odds": 557,
+     "p_joint": 0.078,
+     "p_raw": 0.0736,
+     "p_indep": 0.0497,
+     "lift": 1.568,
+     "fair_odds": 1183,
+     "sig": "atg+ml+saves"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Jason Robertson anytime goal"
+     ],
+     "leg_probs": [
+      0.391,
+      0.387
+     ],
+     "p_joint": 0.1994,
+     "p_raw": 0.1994,
+     "p_indep": 0.1511,
+     "lift": 1.319,
+     "fair_odds": 402,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Wyatt Johnston anytime goal"
+     ],
+     "leg_probs": [
+      0.391,
+      0.384
+     ],
+     "p_joint": 0.1934,
+     "p_raw": 0.1934,
+     "p_indep": 0.1502,
+     "lift": 1.288,
+     "fair_odds": 417,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Joel Farabee anytime goal"
+     ],
+     "leg_probs": [
+      0.558,
+      0.266
+     ],
+     "p_joint": 0.1897,
+     "p_raw": 0.1897,
+     "p_indep": 0.1483,
+     "lift": 1.279,
+     "fair_odds": 427,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "DAL ML",
+      "Over 5.5",
+      "Jason Robertson anytime goal"
+     ],
+     "leg_probs": [
+      0.599,
+      0.558,
+      0.387
+     ],
+     "p_joint": 0.1849,
+     "p_raw": 0.1849,
+     "p_indep": 0.1293,
+     "lift": 1.43,
+     "fair_odds": 441,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "DAL ML",
+      "Over 5.5",
+      "Wyatt Johnston anytime goal"
+     ],
+     "leg_probs": [
+      0.599,
+      0.558,
+      0.384
+     ],
+     "p_joint": 0.1808,
+     "p_raw": 0.1808,
+     "p_indep": 0.1285,
+     "lift": 1.406,
+     "fair_odds": 453,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Jason Robertson anytime goal",
+      "Mikael Backlund over 1.5 SOG"
+     ],
+     "leg_probs": [
+      0.558,
+      0.387,
+      0.649
+     ],
+     "p_joint": 0.1766,
+     "p_raw": 0.1781,
+     "p_indep": 0.1402,
+     "lift": 1.26,
+     "fair_odds": 466,
      "sig": "atg+sog+total"
     }
    ]
@@ -5661,46 +3343,28 @@
    "home": "MIN",
    "away": "LAK",
    "start_utc": "2026-12-23T01:00:00Z",
-   "p_home": 0.6066,
+   "p_home": 0.6207,
    "priced": false,
-   "exp_total": 6.25,
-   "p_over55": 0.598,
-   "p_over65": 0.431,
+   "exp_total": 6.16,
+   "p_over55": 0.58,
+   "p_over65": 0.415,
    "plays": [
     {
      "legs": [
       "LAK ML",
       "Over 6.5",
-      "Artemi Panarin anytime goal"
+      "Alex Laferriere anytime goal"
      ],
      "leg_probs": [
-      0.394,
-      0.431,
-      0.228
+      0.381,
+      0.415,
+      0.262
      ],
-     "p_joint": 0.0673,
-     "p_raw": 0.0635,
-     "p_indep": 0.0387,
-     "lift": 1.736,
-     "fair_odds": 1387,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Adrian Kempe anytime goal"
-     ],
-     "leg_probs": [
-      0.394,
-      0.431,
-      0.25
-     ],
-     "p_joint": 0.0724,
+     "p_joint": 0.0725,
      "p_raw": 0.0684,
-     "p_indep": 0.0424,
-     "lift": 1.707,
-     "fair_odds": 1281,
+     "p_indep": 0.0414,
+     "lift": 1.749,
+     "fair_odds": 1280,
      "sig": "atg+ml+total"
     },
     {
@@ -5710,51 +3374,15 @@
       "Artemi Panarin anytime goal"
      ],
      "leg_probs": [
-      0.394,
-      0.598,
-      0.228
+      0.381,
+      0.58,
+      0.215
      ],
-     "p_joint": 0.0892,
-     "p_raw": 0.0842,
-     "p_indep": 0.0537,
-     "lift": 1.661,
-     "fair_odds": 1022,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Over 6.5",
-      "Alex Laferriere anytime goal"
-     ],
-     "leg_probs": [
-      0.394,
-      0.431,
-      0.281
-     ],
-     "p_joint": 0.0789,
-     "p_raw": 0.0745,
-     "p_indep": 0.0477,
-     "lift": 1.655,
-     "fair_odds": 1168,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "MIN ML",
-      "Over 6.5",
-      "Ryan Hartman anytime goal"
-     ],
-     "leg_probs": [
-      0.607,
-      0.431,
-      0.201
-     ],
-     "p_joint": 0.0867,
-     "p_raw": 0.0818,
-     "p_indep": 0.0526,
-     "lift": 1.648,
-     "fair_odds": 1054,
+     "p_joint": 0.0807,
+     "p_raw": 0.0762,
+     "p_indep": 0.0475,
+     "lift": 1.701,
+     "fair_odds": 1139,
      "sig": "atg+ml+total"
     },
     {
@@ -5764,33 +3392,15 @@
       "Quinton Byfield anytime goal"
      ],
      "leg_probs": [
-      0.394,
-      0.598,
-      0.192
+      0.381,
+      0.58,
+      0.185
      ],
-     "p_joint": 0.0733,
-     "p_raw": 0.0692,
-     "p_indep": 0.0453,
-     "lift": 1.618,
-     "fair_odds": 1265,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "MIN ML",
-      "Over 6.5",
-      "Blake Coleman anytime goal"
-     ],
-     "leg_probs": [
-      0.607,
-      0.431,
-      0.22
-     ],
-     "p_joint": 0.0921,
-     "p_raw": 0.0869,
-     "p_indep": 0.0575,
-     "lift": 1.602,
-     "fair_odds": 986,
+     "p_joint": 0.0689,
+     "p_raw": 0.0651,
+     "p_indep": 0.0408,
+     "lift": 1.688,
+     "fair_odds": 1351,
      "sig": "atg+ml+total"
     },
     {
@@ -5800,16 +3410,104 @@
       "Adrian Kempe anytime goal"
      ],
      "leg_probs": [
-      0.394,
-      0.598,
-      0.25
+      0.381,
+      0.58,
+      0.236
      ],
-     "p_joint": 0.0935,
-     "p_raw": 0.0904,
-     "p_indep": 0.0588,
-     "lift": 1.59,
-     "fair_odds": 970,
+     "p_joint": 0.085,
+     "p_raw": 0.0802,
+     "p_indep": 0.0521,
+     "lift": 1.631,
+     "fair_odds": 1077,
      "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "MIN ML",
+      "Over 6.5",
+      "Blake Coleman anytime goal"
+     ],
+     "leg_probs": [
+      0.619,
+      0.415,
+      0.222
+     ],
+     "p_joint": 0.0931,
+     "p_raw": 0.09,
+     "p_indep": 0.0572,
+     "lift": 1.628,
+     "fair_odds": 974,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "MIN ML",
+      "Over 6.5",
+      "Ryan Hartman anytime goal"
+     ],
+     "leg_probs": [
+      0.619,
+      0.415,
+      0.201
+     ],
+     "p_joint": 0.0838,
+     "p_raw": 0.0791,
+     "p_indep": 0.0516,
+     "lift": 1.624,
+     "fair_odds": 1094,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "LAK ML",
+      "Adrian Kempe anytime goal",
+      "MIN goalie under 23.5 saves"
+     ],
+     "leg_probs": [
+      0.381,
+      0.236,
+      0.501
+     ],
+     "p_joint": 0.073,
+     "p_raw": 0.0689,
+     "p_indep": 0.045,
+     "lift": 1.623,
+     "fair_odds": 1270,
+     "sig": "atg+ml+saves"
+    },
+    {
+     "legs": [
+      "LAK ML",
+      "Over 5.5",
+      "Alex Laferriere anytime goal"
+     ],
+     "leg_probs": [
+      0.381,
+      0.58,
+      0.262
+     ],
+     "p_joint": 0.0937,
+     "p_raw": 0.0907,
+     "p_indep": 0.0579,
+     "lift": 1.619,
+     "fair_odds": 967,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Alex Laferriere anytime goal"
+     ],
+     "leg_probs": [
+      0.58,
+      0.262
+     ],
+     "p_joint": 0.1902,
+     "p_raw": 0.1902,
+     "p_indep": 0.1521,
+     "lift": 1.25,
+     "fair_odds": 426,
+     "sig": "atg+total"
     },
     {
      "legs": [
@@ -5817,29 +3515,45 @@
       "Kirill Kaprizov anytime goal"
      ],
      "leg_probs": [
-      0.431,
+      0.415,
       0.3
      ],
-     "p_joint": 0.1707,
-     "p_raw": 0.1707,
-     "p_indep": 0.1294,
-     "lift": 1.319,
-     "fair_odds": 486,
+     "p_joint": 0.1656,
+     "p_raw": 0.1656,
+     "p_indep": 0.1244,
+     "lift": 1.331,
+     "fair_odds": 504,
      "sig": "atg+total"
     },
     {
      "legs": [
-      "Over 6.5",
-      "Alex Laferriere anytime goal"
+      "Over 5.5",
+      "Blake Coleman anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.281
+      0.58,
+      0.222
      ],
-     "p_joint": 0.1576,
-     "p_raw": 0.1576,
-     "p_indep": 0.1211,
-     "lift": 1.301,
+     "p_joint": 0.1621,
+     "p_raw": 0.1621,
+     "p_indep": 0.129,
+     "lift": 1.257,
+     "fair_odds": 517,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 5.5",
+      "Artemi Panarin anytime goal"
+     ],
+     "leg_probs": [
+      0.58,
+      0.215
+     ],
+     "p_joint": 0.1575,
+     "p_raw": 0.1575,
+     "p_indep": 0.1246,
+     "lift": 1.263,
      "fair_odds": 535,
      "sig": "atg+total"
     },
@@ -5850,15 +3564,15 @@
       "Kirill Kaprizov anytime goal"
      ],
      "leg_probs": [
-      0.607,
-      0.598,
+      0.619,
+      0.58,
       0.3
      ],
-     "p_joint": 0.1545,
-     "p_raw": 0.1545,
-     "p_indep": 0.1087,
-     "lift": 1.421,
-     "fair_odds": 547,
+     "p_joint": 0.1574,
+     "p_raw": 0.1574,
+     "p_indep": 0.1076,
+     "lift": 1.463,
+     "fair_odds": 535,
      "sig": "atg+ml+total"
     },
     {
@@ -5867,49 +3581,15 @@
       "Matt Boldy anytime goal"
      ],
      "leg_probs": [
-      0.431,
-      0.266
+      0.415,
+      0.271
      ],
-     "p_joint": 0.1475,
-     "p_raw": 0.1475,
-     "p_indep": 0.1146,
-     "lift": 1.287,
-     "fair_odds": 578,
+     "p_joint": 0.15,
+     "p_raw": 0.15,
+     "p_indep": 0.1125,
+     "lift": 1.333,
+     "fair_odds": 567,
      "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "LAK ML",
-      "Alex Laferriere anytime goal"
-     ],
-     "leg_probs": [
-      0.394,
-      0.281
-     ],
-     "p_joint": 0.1471,
-     "p_raw": 0.1471,
-     "p_indep": 0.1105,
-     "lift": 1.332,
-     "fair_odds": 580,
-     "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "MIN ML",
-      "Kirill Kaprizov anytime goal",
-      "MIN goalie over 21.5 saves"
-     ],
-     "leg_probs": [
-      0.607,
-      0.3,
-      0.62
-     ],
-     "p_joint": 0.1429,
-     "p_raw": 0.1382,
-     "p_indep": 0.1127,
-     "lift": 1.268,
-     "fair_odds": 600,
-     "sig": "atg+ml+saves"
     }
    ]
   },
@@ -5919,12 +3599,48 @@
    "home": "ANA",
    "away": "VGK",
    "start_utc": "2026-12-23T02:30:00Z",
-   "p_home": 0.3845,
+   "p_home": 0.3826,
    "priced": false,
-   "exp_total": 6.48,
-   "p_over55": 0.635,
-   "p_over65": 0.469,
+   "exp_total": 6.49,
+   "p_over55": 0.633,
+   "p_over65": 0.471,
    "plays": [
+    {
+     "legs": [
+      "ANA ML",
+      "Over 6.5",
+      "Beckett Sennecke anytime goal"
+     ],
+     "leg_probs": [
+      0.384,
+      0.471,
+      0.251
+     ],
+     "p_joint": 0.0776,
+     "p_raw": 0.0732,
+     "p_indep": 0.0455,
+     "lift": 1.706,
+     "fair_odds": 1189,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "ANA ML",
+      "Over 5.5",
+      "Beckett Sennecke anytime goal"
+     ],
+     "leg_probs": [
+      0.384,
+      0.633,
+      0.251
+     ],
+     "p_joint": 0.099,
+     "p_raw": 0.0957,
+     "p_indep": 0.0611,
+     "lift": 1.62,
+     "fair_odds": 910,
+     "sig": "atg+ml+total"
+    },
     {
      "legs": [
       "ANA ML",
@@ -5932,16 +3648,52 @@
       "Leo Carlsson anytime goal"
      ],
      "leg_probs": [
-      0.387,
-      0.635,
-      0.178
+      0.384,
+      0.633,
+      0.179
      ],
-     "p_joint": 0.0741,
-     "p_raw": 0.07,
-     "p_indep": 0.0438,
-     "lift": 1.692,
-     "fair_odds": 1249,
+     "p_joint": 0.0704,
+     "p_raw": 0.0665,
+     "p_indep": 0.0436,
+     "lift": 1.615,
+     "fair_odds": 1320,
      "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "ANA ML",
+      "Beckett Sennecke anytime goal",
+      "ANA goalie over 22.5 saves"
+     ],
+     "leg_probs": [
+      0.384,
+      0.251,
+      0.501
+     ],
+     "p_joint": 0.0779,
+     "p_raw": 0.0735,
+     "p_indep": 0.0483,
+     "lift": 1.611,
+     "fair_odds": 1184,
+     "sig": "atg+ml+saves"
+    },
+    {
+     "legs": [
+      "ANA ML",
+      "Beckett Sennecke anytime goal",
+      "VGK goalie under 23.5 saves"
+     ],
+     "leg_probs": [
+      0.384,
+      0.251,
+      0.489
+     ],
+     "p_joint": 0.0759,
+     "p_raw": 0.0717,
+     "p_indep": 0.0471,
+     "lift": 1.611,
+     "fair_odds": 1217,
+     "sig": "atg+ml+saves"
     },
     {
      "legs": [
@@ -5950,123 +3702,51 @@
       "Mikael Granlund anytime goal"
      ],
      "leg_probs": [
-      0.387,
-      0.635,
-      0.201
+      0.384,
+      0.633,
+      0.207
      ],
-     "p_joint": 0.0799,
-     "p_raw": 0.0754,
-     "p_indep": 0.0493,
-     "lift": 1.62,
-     "fair_odds": 1152,
+     "p_joint": 0.0795,
+     "p_raw": 0.0751,
+     "p_indep": 0.0504,
+     "lift": 1.58,
+     "fair_odds": 1157,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "ANA ML",
-      "Over 6.5",
-      "Beckett Sennecke anytime goal"
+      "Leo Carlsson anytime goal",
+      "ANA goalie over 20.5 saves"
      ],
      "leg_probs": [
-      0.387,
-      0.469,
-      0.248
+      0.384,
+      0.179,
+      0.636
      ],
-     "p_joint": 0.0724,
-     "p_raw": 0.0684,
-     "p_indep": 0.0449,
-     "lift": 1.611,
-     "fair_odds": 1281,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "ANA ML",
-      "Mikael Granlund anytime goal",
-      "VGK goalie under 23.5 saves"
-     ],
-     "leg_probs": [
-      0.387,
-      0.201,
-      0.524
-     ],
-     "p_joint": 0.0641,
-     "p_raw": 0.0606,
-     "p_indep": 0.0407,
-     "lift": 1.576,
-     "fair_odds": 1459,
+     "p_joint": 0.068,
+     "p_raw": 0.0642,
+     "p_indep": 0.0438,
+     "lift": 1.554,
+     "fair_odds": 1370,
      "sig": "atg+ml+saves"
     },
     {
      "legs": [
       "VGK ML",
       "Over 6.5",
-      "Tomas Hertl anytime goal"
+      "Trevor Connelly anytime goal"
      ],
      "leg_probs": [
-      0.613,
-      0.469,
-      0.243
+      0.616,
+      0.471,
+      0.283
      ],
-     "p_joint": 0.1098,
-     "p_raw": 0.1062,
-     "p_indep": 0.07,
-     "lift": 1.568,
-     "fair_odds": 811,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "VGK ML",
-      "Over 6.5",
-      "William Karlsson anytime goal"
-     ],
-     "leg_probs": [
-      0.613,
-      0.469,
-      0.235
-     ],
-     "p_joint": 0.1052,
-     "p_raw": 0.1018,
-     "p_indep": 0.0678,
-     "lift": 1.553,
-     "fair_odds": 850,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "VGK ML",
-      "Over 6.5",
-      "Mitch Marner anytime goal"
-     ],
-     "leg_probs": [
-      0.613,
-      0.469,
-      0.258
-     ],
-     "p_joint": 0.1153,
-     "p_raw": 0.1115,
-     "p_indep": 0.0742,
-     "lift": 1.553,
-     "fair_odds": 768,
-     "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "ANA ML",
-      "Over 5.5",
-      "Beckett Sennecke anytime goal"
-     ],
-     "leg_probs": [
-      0.387,
-      0.635,
-      0.248
-     ],
-     "p_joint": 0.094,
-     "p_raw": 0.0888,
-     "p_indep": 0.0608,
-     "lift": 1.547,
-     "fair_odds": 963,
+     "p_joint": 0.1265,
+     "p_raw": 0.1224,
+     "p_indep": 0.0822,
+     "lift": 1.54,
+     "fair_odds": 690,
      "sig": "atg+ml+total"
     },
     {
@@ -6075,14 +3755,14 @@
       "Cutter Gauthier anytime goal"
      ],
      "leg_probs": [
-      0.387,
-      0.441
+      0.384,
+      0.429
      ],
-     "p_joint": 0.219,
-     "p_raw": 0.2191,
-     "p_indep": 0.1704,
-     "lift": 1.285,
-     "fair_odds": 357,
+     "p_joint": 0.2128,
+     "p_raw": 0.2128,
+     "p_indep": 0.1646,
+     "lift": 1.292,
+     "fair_odds": 370,
      "sig": "atg+ml"
     },
     {
@@ -6092,15 +3772,15 @@
       "Jack Eichel over 1.5 SOG"
      ],
      "leg_probs": [
-      0.469,
-      0.441,
-      0.756
+      0.471,
+      0.429,
+      0.75
      ],
-     "p_joint": 0.1972,
-     "p_raw": 0.1989,
-     "p_indep": 0.1564,
-     "lift": 1.261,
-     "fair_odds": 407,
+     "p_joint": 0.1936,
+     "p_raw": 0.1952,
+     "p_indep": 0.1518,
+     "lift": 1.275,
+     "fair_odds": 417,
      "sig": "atg+sog+total"
     },
     {
@@ -6109,14 +3789,14 @@
       "Jack Eichel anytime goal"
      ],
      "leg_probs": [
-      0.469,
+      0.471,
       0.302
      ],
-     "p_joint": 0.1799,
-     "p_raw": 0.1799,
-     "p_indep": 0.1419,
-     "lift": 1.267,
-     "fair_odds": 456,
+     "p_joint": 0.1809,
+     "p_raw": 0.181,
+     "p_indep": 0.1423,
+     "lift": 1.272,
+     "fair_odds": 453,
      "sig": "atg+total"
     },
     {
@@ -6125,33 +3805,15 @@
       "Trevor Connelly anytime goal"
      ],
      "leg_probs": [
-      0.469,
+      0.471,
       0.283
      ],
-     "p_joint": 0.1683,
-     "p_raw": 0.1683,
-     "p_indep": 0.1327,
-     "lift": 1.268,
+     "p_joint": 0.1682,
+     "p_raw": 0.1682,
+     "p_indep": 0.1333,
+     "lift": 1.262,
      "fair_odds": 494,
      "sig": "atg+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Cutter Gauthier anytime goal",
-      "Trevor Connelly over 1.5 SOG"
-     ],
-     "leg_probs": [
-      0.469,
-      0.441,
-      0.633
-     ],
-     "p_joint": 0.1662,
-     "p_raw": 0.1676,
-     "p_indep": 0.1311,
-     "lift": 1.268,
-     "fair_odds": 502,
-     "sig": "atg+sog+total"
     },
     {
      "legs": [
@@ -6160,16 +3822,34 @@
       "Mitch Marner over 1.5 SOG"
      ],
      "leg_probs": [
-      0.469,
-      0.441,
-      0.634
+      0.471,
+      0.429,
+      0.632
      ],
-     "p_joint": 0.1652,
-     "p_raw": 0.1666,
-     "p_indep": 0.1312,
-     "lift": 1.26,
-     "fair_odds": 505,
+     "p_joint": 0.1638,
+     "p_raw": 0.1652,
+     "p_indep": 0.1278,
+     "lift": 1.281,
+     "fair_odds": 511,
      "sig": "atg+sog+total"
+    },
+    {
+     "legs": [
+      "VGK ML",
+      "Over 5.5",
+      "Jack Eichel anytime goal"
+     ],
+     "leg_probs": [
+      0.616,
+      0.633,
+      0.302
+     ],
+     "p_joint": 0.1618,
+     "p_raw": 0.1618,
+     "p_indep": 0.1178,
+     "lift": 1.373,
+     "fair_odds": 518,
+     "sig": "atg+ml+total"
     }
    ]
   },
@@ -6179,30 +3859,12 @@
    "home": "SEA",
    "away": "SJS",
    "start_utc": "2026-12-23T02:40:00Z",
-   "p_home": 0.4723,
+   "p_home": 0.4591,
    "priced": false,
-   "exp_total": 6.51,
-   "p_over55": 0.639,
-   "p_over65": 0.473,
+   "exp_total": 6.61,
+   "p_over55": 0.651,
+   "p_over65": 0.484,
    "plays": [
-    {
-     "legs": [
-      "SJS ML",
-      "Over 6.5",
-      "Michael Misa anytime goal"
-     ],
-     "leg_probs": [
-      0.528,
-      0.473,
-      0.202
-     ],
-     "p_joint": 0.0848,
-     "p_raw": 0.08,
-     "p_indep": 0.0505,
-     "lift": 1.677,
-     "fair_odds": 1080,
-     "sig": "atg+ml+total"
-    },
     {
      "legs": [
       "SEA ML",
@@ -6210,15 +3872,15 @@
       "Bobby McMann anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.473,
-      0.188
+      0.459,
+      0.484,
+      0.177
      ],
-     "p_joint": 0.0701,
-     "p_raw": 0.0662,
-     "p_indep": 0.042,
-     "lift": 1.671,
-     "fair_odds": 1326,
+     "p_joint": 0.0658,
+     "p_raw": 0.0621,
+     "p_indep": 0.0394,
+     "lift": 1.67,
+     "fair_odds": 1420,
      "sig": "atg+ml+total"
     },
     {
@@ -6228,15 +3890,15 @@
       "Jordan Eberle anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.473,
-      0.241
+      0.459,
+      0.484,
+      0.242
      ],
-     "p_joint": 0.0873,
-     "p_raw": 0.0824,
-     "p_indep": 0.0538,
-     "lift": 1.623,
-     "fair_odds": 1046,
+     "p_joint": 0.0886,
+     "p_raw": 0.0837,
+     "p_indep": 0.0537,
+     "lift": 1.649,
+     "fair_odds": 1028,
      "sig": "atg+ml+total"
     },
     {
@@ -6246,15 +3908,33 @@
       "Kaapo Kakko anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.473,
-      0.215
+      0.459,
+      0.484,
+      0.202
      ],
-     "p_joint": 0.0777,
-     "p_raw": 0.0734,
-     "p_indep": 0.048,
-     "lift": 1.619,
-     "fair_odds": 1186,
+     "p_joint": 0.0735,
+     "p_raw": 0.0694,
+     "p_indep": 0.0449,
+     "lift": 1.638,
+     "fair_odds": 1261,
+     "sig": "atg+ml+total"
+    },
+    {
+     "legs": [
+      "SJS ML",
+      "Over 6.5",
+      "Michael Misa anytime goal"
+     ],
+     "leg_probs": [
+      0.541,
+      0.484,
+      0.211
+     ],
+     "p_joint": 0.0898,
+     "p_raw": 0.0848,
+     "p_indep": 0.0553,
+     "lift": 1.625,
+     "fair_odds": 1013,
      "sig": "atg+ml+total"
     },
     {
@@ -6264,33 +3944,33 @@
       "Mason Marchment anytime goal"
      ],
      "leg_probs": [
-      0.528,
-      0.473,
-      0.198
+      0.541,
+      0.484,
+      0.2
      ],
-     "p_joint": 0.08,
-     "p_raw": 0.0755,
-     "p_indep": 0.0495,
-     "lift": 1.616,
-     "fair_odds": 1151,
+     "p_joint": 0.0845,
+     "p_raw": 0.0798,
+     "p_indep": 0.0522,
+     "lift": 1.617,
+     "fair_odds": 1083,
      "sig": "atg+ml+total"
     },
     {
      "legs": [
       "SEA ML",
-      "Over 5.5",
+      "Over 6.5",
       "Matthew Wood anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.639,
-      0.17
+      0.459,
+      0.484,
+      0.182
      ],
-     "p_joint": 0.0808,
-     "p_raw": 0.0763,
-     "p_indep": 0.0514,
-     "lift": 1.574,
-     "fair_odds": 1137,
+     "p_joint": 0.0649,
+     "p_raw": 0.0613,
+     "p_indep": 0.0404,
+     "lift": 1.606,
+     "fair_odds": 1440,
      "sig": "atg+ml+total"
     },
     {
@@ -6300,15 +3980,15 @@
       "Bobby McMann anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.639,
-      0.188
+      0.459,
+      0.651,
+      0.177
      ],
-     "p_joint": 0.0889,
-     "p_raw": 0.084,
-     "p_indep": 0.0567,
-     "lift": 1.568,
-     "fair_odds": 1025,
+     "p_joint": 0.085,
+     "p_raw": 0.0803,
+     "p_indep": 0.053,
+     "lift": 1.604,
+     "fair_odds": 1076,
      "sig": "atg+ml+total"
     },
     {
@@ -6318,15 +3998,15 @@
       "Ivar Stenberg anytime goal"
      ],
      "leg_probs": [
-      0.528,
-      0.473,
-      0.272
+      0.541,
+      0.484,
+      0.276
      ],
-     "p_joint": 0.1066,
-     "p_raw": 0.1031,
-     "p_indep": 0.068,
-     "lift": 1.567,
-     "fair_odds": 838,
+     "p_joint": 0.1132,
+     "p_raw": 0.1095,
+     "p_indep": 0.0723,
+     "lift": 1.566,
+     "fair_odds": 783,
      "sig": "atg+ml+total"
     },
     {
@@ -6335,14 +4015,30 @@
       "Macklin Celebrini anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.324
+      0.484,
+      0.325
      ],
-     "p_joint": 0.1928,
-     "p_raw": 0.1929,
-     "p_indep": 0.1533,
-     "lift": 1.258,
-     "fair_odds": 419,
+     "p_joint": 0.1985,
+     "p_raw": 0.1986,
+     "p_indep": 0.1574,
+     "lift": 1.261,
+     "fair_odds": 404,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Matty Beniers anytime goal"
+     ],
+     "leg_probs": [
+      0.484,
+      0.314
+     ],
+     "p_joint": 0.1908,
+     "p_raw": 0.1909,
+     "p_indep": 0.1522,
+     "lift": 1.254,
+     "fair_odds": 424,
      "sig": "atg+total"
     },
     {
@@ -6351,31 +4047,15 @@
       "Matty Beniers anytime goal"
      ],
      "leg_probs": [
-      0.472,
-      0.311
+      0.459,
+      0.314
      ],
-     "p_joint": 0.1871,
-     "p_raw": 0.1871,
-     "p_indep": 0.1468,
-     "lift": 1.274,
-     "fair_odds": 434,
+     "p_joint": 0.1831,
+     "p_raw": 0.1831,
+     "p_indep": 0.1444,
+     "lift": 1.268,
+     "fair_odds": 446,
      "sig": "atg+ml"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Matty Beniers anytime goal"
-     ],
-     "leg_probs": [
-      0.473,
-      0.311
-     ],
-     "p_joint": 0.1864,
-     "p_raw": 0.1864,
-     "p_indep": 0.1471,
-     "lift": 1.267,
-     "fair_odds": 437,
-     "sig": "atg+total"
     },
     {
      "legs": [
@@ -6383,14 +4063,30 @@
       "Ivar Stenberg anytime goal"
      ],
      "leg_probs": [
-      0.473,
-      0.272
+      0.484,
+      0.276
      ],
-     "p_joint": 0.1648,
-     "p_raw": 0.1648,
-     "p_indep": 0.1288,
-     "lift": 1.279,
-     "fair_odds": 507,
+     "p_joint": 0.1677,
+     "p_raw": 0.1677,
+     "p_indep": 0.1337,
+     "lift": 1.254,
+     "fair_odds": 496,
+     "sig": "atg+total"
+    },
+    {
+     "legs": [
+      "Over 6.5",
+      "Will Smith anytime goal"
+     ],
+     "leg_probs": [
+      0.484,
+      0.261
+     ],
+     "p_joint": 0.16,
+     "p_raw": 0.16,
+     "p_indep": 0.1264,
+     "lift": 1.265,
+     "fair_odds": 525,
      "sig": "atg+total"
     },
     {
@@ -6400,32 +4096,16 @@
       "Macklin Celebrini anytime goal"
      ],
      "leg_probs": [
-      0.528,
-      0.639,
-      0.324
+      0.541,
+      0.651,
+      0.325
      ],
-     "p_joint": 0.1548,
-     "p_raw": 0.1548,
-     "p_indep": 0.1094,
-     "lift": 1.415,
-     "fair_odds": 546,
+     "p_joint": 0.1582,
+     "p_raw": 0.1582,
+     "p_indep": 0.1145,
+     "lift": 1.382,
+     "fair_odds": 532,
      "sig": "atg+ml+total"
-    },
-    {
-     "legs": [
-      "Over 6.5",
-      "Will Smith anytime goal"
-     ],
-     "leg_probs": [
-      0.473,
-      0.251
-     ],
-     "p_joint": 0.1513,
-     "p_raw": 0.1513,
-     "p_indep": 0.1188,
-     "lift": 1.273,
-     "fair_odds": 561,
-     "sig": "atg+total"
     }
    ]
   }
