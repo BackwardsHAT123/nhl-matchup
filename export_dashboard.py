@@ -45,8 +45,8 @@ def update_log(games, today):
     log = pd.read_csv(LOG) if LOG.exists() else pd.DataFrame(columns=LOG_COLS)
     now = datetime.now(timezone.utc).isoformat(timespec="minutes")
     new = pd.DataFrame([{**{k: g[k] for k in LOG_COLS[:9]}, "logged_at": now} for g in games])
-    new["p_home"] = new.p_home.round(4)
-    if len(new):
+    if len(new):  # empty on no-game days (e.g. the Christmas break): keep the log as is
+        new["p_home"] = new.p_home.round(4)
         # rows for days before today are frozen; today/future rows refresh as starters firm up
         frozen = log[log.date < today.isoformat()]
         keep = log[(log.date >= today.isoformat()) & ~log.gameId.isin(new.gameId)]
