@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:59+00:00",
+ "generated_at": "2026-12-28T01:44+00:00",
  "today": "2026-12-27",
  "games": [
   {
@@ -8,18 +8,18 @@
    "start_utc": "2026-12-27T20:00:00Z",
    "home": "CHI",
    "away": "PHI",
-   "p_home": 0.4559318506206074,
-   "h_xg": 0.439194148192868,
-   "a_xg": 0.4745097231871346,
+   "p_home": 0.48529857579755553,
+   "h_xg": 0.453433148192868,
+   "a_xg": 0.477011261648673,
    "h_goalie": "Spencer Knight",
    "a_goalie": "Joseph Woll",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.22703164601915693,
-   "a_gsax": -0.2495056621428283,
-   "h_p_start": 0.57,
-   "a_p_start": 0.871,
-   "h_alt": "Drew Commesso 43%",
+   "h_gsax": -0.2276719973693395,
+   "a_gsax": -0.2500698203521087,
+   "h_p_start": 0.59,
+   "a_p_start": 0.868,
+   "h_alt": "Drew Commesso 41%",
    "a_alt": "Dan Vladar 13%",
    "h_rest": 4,
    "a_rest": 4,
@@ -28,44 +28,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Connor Bedard",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-03-23",
-     "p_out": 0.5875,
-     "xgf_pts": -1.21
-    },
-    {
-     "name": "Bowen Byram",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-02",
-     "p_out": 0.9,
-     "xgf_pts": -0.22
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Owen Tippett",
-     "pos": "RW",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-07",
-     "p_out": 0.9423076923076923,
-     "xgf_pts": -0.23
-    },
-    {
-     "name": "Nikita Grebenkin",
-     "pos": "RW",
-     "status": "Injured Reserve",
-     "return_date": "2027-02-13",
-     "p_out": 0.09999999999999998,
-     "xgf_pts": -0.02
-    }
-   ],
-   "h_inj_xg": -1.42,
-   "a_inj_xg": -0.25,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-20",
@@ -133,19 +99,19 @@
    "start_utc": "2026-12-27T22:00:00Z",
    "home": "STL",
    "away": "NYR",
-   "p_home": 0.5470413360162629,
-   "h_xg": 0.4932905732680731,
-   "a_xg": 0.4931777414003103,
+   "p_home": 0.5328006680192725,
+   "h_xg": 0.49545980403730383,
+   "a_xg": 0.5009865835055735,
    "h_goalie": "Joel Hofer",
    "a_goalie": "Dylan Garand",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.4751817104737972,
-   "a_gsax": 0.2112933327885767,
-   "h_p_start": 0.809,
-   "a_p_start": 0.546,
+   "h_gsax": 0.4745193684616173,
+   "a_gsax": 0.210761656824696,
+   "h_p_start": 0.811,
+   "a_p_start": 0.561,
    "h_alt": "Jordan Binnington 19%",
-   "a_alt": "Joonas Korpisalo 45%",
+   "a_alt": "Joonas Korpisalo 44%",
    "h_rest": 4,
    "a_rest": 4,
    "weights": [
@@ -153,60 +119,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Dillon Dube",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-02",
-     "p_out": 0.7692307692307692,
-     "xgf_pts": -0.18
-    },
-    {
-     "name": "Torey Krug",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-07-01",
-     "p_out": 0.13461538461538458,
-     "xgf_pts": -0.03
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Oliver Bjorkstrand",
-     "pos": "R",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-30",
-     "p_out": 0.5736842105263158,
-     "xgf_pts": -0.32
-    },
-    {
-     "name": "Eeli Tolvanen",
-     "pos": "RW",
-     "status": "Injured Reserve",
-     "return_date": "2027-04-06",
-     "p_out": 0.7986842105263158,
-     "xgf_pts": -0.19
-    },
-    {
-     "name": "Alberts Smits",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-30",
-     "p_out": 0.5736842105263158,
-     "xgf_pts": -0.14
-    },
-    {
-     "name": "Joe Veleno",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-03",
-     "p_out": 0.5618421052631579,
-     "xgf_pts": -0.13
-    }
-   ],
-   "h_inj_xg": -0.22,
-   "a_inj_xg": -0.78,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-22",
@@ -274,19 +190,19 @@
    "start_utc": "2026-12-27T23:00:00Z",
    "home": "CBJ",
    "away": "EDM",
-   "p_home": 0.5163453619629139,
-   "h_xg": 0.4810638379741392,
-   "a_xg": 0.47588839704573593,
+   "p_home": 0.508278469784731,
+   "h_xg": 0.4834338379741392,
+   "a_xg": 0.48139916627650514,
    "h_goalie": "Cam Talbot",
    "a_goalie": "Devon Levi",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.01567658915754172,
-   "a_gsax": 0.06765112533774735,
-   "h_p_start": 0.922,
-   "a_p_start": 0.711,
-   "h_alt": "Jet Greaves 8%",
-   "a_alt": "Tristan Jarry 29%",
+   "h_gsax": -0.01614618373773793,
+   "a_gsax": 0.06713840644380874,
+   "h_p_start": 0.925,
+   "a_p_start": 0.716,
+   "h_alt": "Jet Greaves 7%",
+   "a_alt": "Tristan Jarry 28%",
    "h_rest": 0,
    "a_rest": 4,
    "weights": [
@@ -294,44 +210,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Dmitri Voronkov",
-     "pos": "LW",
-     "status": "Out",
-     "return_date": "2027-01-02",
-     "p_out": 0.9875,
-     "xgf_pts": -0.24
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Trent Frederic",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-02",
-     "p_out": 0.8846153846153846,
-     "xgf_pts": -0.21
-    },
-    {
-     "name": "Zach Hyman",
-     "pos": "LW",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-02",
-     "p_out": 0.7461538461538462,
-     "xgf_pts": -0.18
-    },
-    {
-     "name": "Filip Hallander",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2026-12-28",
-     "p_out": 0.6653846153846154,
-     "xgf_pts": -0.16
-    }
-   ],
-   "h_inj_xg": -0.24,
-   "a_inj_xg": -0.55,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -399,18 +281,18 @@
    "start_utc": "2026-12-28T00:00:00Z",
    "home": "MTL",
    "away": "DAL",
-   "p_home": 0.5462663186597737,
-   "h_xg": 0.48774187365590055,
-   "a_xg": 0.4733883234246506,
+   "p_home": 0.5065395092372469,
+   "h_xg": 0.5116618736559005,
+   "a_xg": 0.5130417234246506,
    "h_goalie": "Jacob Fowler",
    "a_goalie": "Jake Oettinger",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.3490685426368998,
-   "a_gsax": 0.3556152276662991,
-   "h_p_start": 0.922,
-   "a_p_start": 0.758,
-   "h_alt": "Jakub Dobes 8%",
+   "h_gsax": 0.3484627343988136,
+   "a_gsax": 0.3550227176746642,
+   "h_p_start": 0.93,
+   "a_p_start": 0.756,
+   "h_alt": "Jakub Dobes 7%",
    "a_alt": "Casey DeSmith 24%",
    "h_rest": 0,
    "a_rest": 4,
@@ -419,76 +301,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Dylan Larkin",
-     "pos": "C",
-     "status": "Out",
-     "return_date": "2027-01-30",
-     "p_out": 1.0,
-     "xgf_pts": -1.19
-    },
-    {
-     "name": "Juraj Slafkovsky",
-     "pos": "L",
-     "status": "Out",
-     "return_date": "2027-01-23",
-     "p_out": 1.0,
-     "xgf_pts": -0.96
-    },
-    {
-     "name": "Ivan Demidov",
-     "pos": "RW",
-     "status": "Out",
-     "return_date": "2027-01-02",
-     "p_out": 1.0,
-     "xgf_pts": -0.24
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Jason Robertson",
-     "pos": "L",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-15",
-     "p_out": 1.0,
-     "xgf_pts": -1.63
-    },
-    {
-     "name": "Mikko Rantanen",
-     "pos": "R",
-     "status": "Injured Reserve",
-     "return_date": "2027-02-08",
-     "p_out": 0.9875,
-     "xgf_pts": -1.6
-    },
-    {
-     "name": "Tyler Seguin",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-06",
-     "p_out": 0.9875,
-     "xgf_pts": -0.38
-    },
-    {
-     "name": "Radek Faksa",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-02-08",
-     "p_out": 0.75,
-     "xgf_pts": -0.18
-    },
-    {
-     "name": "Matt Duchene",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-12",
-     "p_out": 0.75,
-     "xgf_pts": -0.18
-    }
-   ],
-   "h_inj_xg": -2.39,
-   "a_inj_xg": -3.97,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -556,19 +372,19 @@
    "start_utc": "2026-12-28T00:00:00Z",
    "home": "NJD",
    "away": "BOS",
-   "p_home": 0.6241892057621419,
-   "h_xg": 0.5251076355123218,
-   "a_xg": 0.49217617452190815,
+   "p_home": 0.6065896176339811,
+   "h_xg": 0.5311707934070586,
+   "a_xg": 0.5055644988462324,
    "h_goalie": "Jake Allen",
    "a_goalie": "Jeremy Swayman",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.1143520827962259,
-   "a_gsax": -0.2149398210306916,
-   "h_p_start": 0.917,
-   "a_p_start": 0.956,
-   "h_alt": "Connor Hellebuyck 8%",
-   "a_alt": "Michael DiPietro 4%",
+   "h_gsax": -0.11468338028419252,
+   "a_gsax": -0.21558378319394977,
+   "h_p_start": 0.911,
+   "a_p_start": 0.955,
+   "h_alt": "Connor Hellebuyck 9%",
+   "a_alt": "Michael DiPietro 5%",
    "h_rest": 0,
    "a_rest": 0,
    "weights": [
@@ -576,68 +392,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Cody Glass",
-     "pos": "C",
-     "status": "Out",
-     "return_date": "2026-12-29",
-     "p_out": 0.9881578947368421,
-     "xgf_pts": -0.24
-    },
-    {
-     "name": "Brett Pesce",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-30",
-     "p_out": 0.8105263157894737,
-     "xgf_pts": -0.19
-    },
-    {
-     "name": "Johnathan Kovacevic",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-04",
-     "p_out": 0.7276315789473684,
-     "xgf_pts": -0.17
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Elias Lindholm",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-04-01",
-     "p_out": 0.6837837837837837,
-     "xgf_pts": -0.69
-    },
-    {
-     "name": "Will Borgen",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2026-12-30",
-     "p_out": 0.9878378378378379,
-     "xgf_pts": -0.24
-    },
-    {
-     "name": "Hampus Lindholm",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-01",
-     "p_out": 0.8783783783783784,
-     "xgf_pts": -0.21
-    },
-    {
-     "name": "Nikita Zadorov",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-02-13",
-     "p_out": 0.8175675675675675,
-     "xgf_pts": -0.2
-    }
-   ],
-   "h_inj_xg": -0.61,
-   "a_inj_xg": -1.34,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -705,19 +463,19 @@
    "start_utc": "2026-12-28T00:00:00Z",
    "home": "NYI",
    "away": "OTT",
-   "p_home": 0.36691549704602944,
-   "h_xg": 0.46619975908517414,
-   "a_xg": 0.5251239811685176,
+   "p_home": 0.4071478748086733,
+   "h_xg": 0.4867747212473363,
+   "a_xg": 0.5290997706422018,
    "h_goalie": "Ilya Sorokin",
    "a_goalie": "Linus Ullmark",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.5161505315549161,
-   "a_gsax": 0.44519581942016945,
-   "h_p_start": 0.935,
-   "a_p_start": 0.815,
+   "h_gsax": 0.5154930193695781,
+   "a_gsax": 0.44473872589724905,
+   "h_p_start": 0.934,
+   "a_p_start": 0.809,
    "h_alt": "Semyon Varlamov 7%",
-   "a_alt": "Samuel Ersson 18%",
+   "a_alt": "Samuel Ersson 19%",
    "h_rest": 0,
    "a_rest": 4,
    "weights": [
@@ -725,76 +483,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Bo Horvat",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-20",
-     "p_out": 0.927027027027027,
-     "xgf_pts": -1.12
-    },
-    {
-     "name": "Anthony Duclair",
-     "pos": "L",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-09",
-     "p_out": 0.6716216216216215,
-     "xgf_pts": -0.3
-    },
-    {
-     "name": "Mitchell Chaffee",
-     "pos": "RW",
-     "status": "Out",
-     "return_date": "2027-01-02",
-     "p_out": 0.927027027027027,
-     "xgf_pts": -0.22
-    },
-    {
-     "name": "Ryan Pulock",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-13",
-     "p_out": 0.9027027027027027,
-     "xgf_pts": -0.22
-    },
-    {
-     "name": "Kyle Palmieri",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-09-15",
-     "p_out": 0.6351351351351351,
-     "xgf_pts": -0.15
-    },
-    {
-     "name": "Alexander Romanov",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2027-04-08",
-     "p_out": 0.16081081081081083,
-     "xgf_pts": -0.04
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "William Eklund",
-     "pos": "LW",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-12",
-     "p_out": 0.8934210526315789,
-     "xgf_pts": -0.21
-    },
-    {
-     "name": "Warren Foegele",
-     "pos": "LW",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-18",
-     "p_out": 0.7631578947368421,
-     "xgf_pts": -0.18
-    }
-   ],
-   "h_inj_xg": -2.06,
-   "a_inj_xg": -0.4,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -862,17 +554,17 @@
    "start_utc": "2026-12-28T01:00:00Z",
    "home": "ANA",
    "away": "COL",
-   "p_home": 0.33420512277215214,
-   "h_xg": 0.46705564791240783,
-   "a_xg": 0.537876079205089,
+   "p_home": 0.3407664642628413,
+   "h_xg": 0.47229380175856167,
+   "a_xg": 0.5402460792050889,
    "h_goalie": "Ville Husso",
    "a_goalie": "Scott Wedgewood",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.2494112162130858,
-   "a_gsax": 0.17288072094132817,
-   "h_p_start": 0.607,
-   "a_p_start": 0.731,
+   "h_gsax": -0.24971984508341555,
+   "a_gsax": 0.1726128563123446,
+   "h_p_start": 0.611,
+   "a_p_start": 0.735,
    "h_alt": "Lukas Dostal 39%",
    "a_alt": "Mackenzie Blackwood 27%",
    "h_rest": 4,
@@ -882,44 +574,10 @@
     0.15,
     0.1
    ],
-   "h_inj": [
-    {
-     "name": "Troy Terry",
-     "pos": "RW",
-     "status": "Out",
-     "return_date": "2027-01-03",
-     "p_out": 0.9538461538461538,
-     "xgf_pts": -0.23
-    },
-    {
-     "name": "Tim Washe",
-     "pos": "C",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-16",
-     "p_out": 0.7923076923076924,
-     "xgf_pts": -0.19
-    },
-    {
-     "name": "Jeff Malott",
-     "pos": "L",
-     "status": "Injured Reserve",
-     "return_date": "2027-01-05",
-     "p_out": 0.8846153846153846,
-     "xgf_pts": -0.1
-    }
-   ],
-   "a_inj": [
-    {
-     "name": "Josh Manson",
-     "pos": "D",
-     "status": "Injured Reserve",
-     "return_date": "2026-12-31",
-     "p_out": 0.9875,
-     "xgf_pts": -0.24
-    }
-   ],
-   "h_inj_xg": -0.52,
-   "a_inj_xg": -0.24,
+   "h_inj": [],
+   "a_inj": [],
+   "h_inj_xg": -0.0,
+   "a_inj_xg": -0.0,
    "h_last4": [
     {
      "date": "2026-12-22",
@@ -987,17 +645,17 @@
    "start_utc": "2026-12-28T19:00:00Z",
    "home": "MIN",
    "away": "VGK",
-   "p_home": 0.5793873487150772,
-   "h_xg": 0.5330444212091006,
-   "a_xg": 0.5149181852925232,
+   "p_home": 0.5734655686858932,
+   "h_xg": 0.5306880365937159,
+   "a_xg": 0.5149509010819968,
    "h_goalie": "Jesper Wallstedt",
    "a_goalie": "Carter Hart",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.04267634835198899,
-   "a_gsax": 0.0006240451475074618,
+   "h_gsax": 0.04213462749751957,
+   "a_gsax": 0.00018191884153766807,
    "h_p_start": 0.672,
-   "a_p_start": 0.735,
+   "a_p_start": 0.736,
    "h_alt": "Filip Gustavsson 33%",
    "a_alt": "Adin Hill 26%",
    "h_rest": 1,
@@ -1009,11 +667,19 @@
    ],
    "h_inj": [
     {
+     "name": "Zach Bogosian",
+     "pos": "D",
+     "status": "Out",
+     "return_date": "2027-01-01",
+     "p_out": 0.98875,
+     "xgf_pts": -0.24
+    },
+    {
      "name": "Yakov Trenin",
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-02-20",
-     "p_out": 0.8269230769230769,
+     "p_out": 0.8200000000000001,
      "xgf_pts": -0.2
     }
    ],
@@ -1023,12 +689,12 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-07",
-     "p_out": 0.8578947368421053,
-     "xgf_pts": -0.36
+     "p_out": 0.85,
+     "xgf_pts": -0.35
     }
    ],
-   "h_inj_xg": -0.2,
-   "a_inj_xg": -0.36,
+   "h_inj_xg": -0.43,
+   "a_inj_xg": -0.35,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -1096,18 +762,18 @@
    "start_utc": "2026-12-29T00:00:00Z",
    "home": "BUF",
    "away": "DET",
-   "p_home": 0.5417100023349387,
-   "h_xg": 0.48838822261738146,
+   "p_home": 0.5328957036834856,
+   "h_xg": 0.48493529061169155,
    "a_xg": 0.4945270853429457,
    "h_goalie": "Ukko-Pekka Luukkonen",
    "a_goalie": "John Gibson",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.11591923568623379,
-   "a_gsax": -0.2693579470889042,
-   "h_p_start": 0.535,
-   "a_p_start": 0.655,
-   "h_alt": "Colten Ellis 46%",
+   "h_gsax": 0.11537526158166343,
+   "a_gsax": -0.2697679692379015,
+   "h_p_start": 0.533,
+   "a_p_start": 0.649,
+   "h_alt": "Colten Ellis 47%",
    "a_alt": "Daniil Tarasov 35%",
    "h_rest": 1,
    "a_rest": 1,
@@ -1122,28 +788,36 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-04",
-     "p_out": 0.8905405405405405,
-     "xgf_pts": -0.7
+     "p_out": 0.881578947368421,
+     "xgf_pts": -0.68
     },
     {
      "name": "Noah Ostlund",
      "pos": "C",
      "status": "Injured Reserve",
-     "return_date": "2026-12-30",
-     "p_out": 0.8905405405405405,
-     "xgf_pts": -0.61
+     "return_date": "2027-01-02",
+     "p_out": 0.881578947368421,
+     "xgf_pts": -0.6
+    },
+    {
+     "name": "Josh Norris",
+     "pos": "C",
+     "status": "Out",
+     "return_date": "2027-01-09",
+     "p_out": 0.9881578947368421,
+     "xgf_pts": -0.38
     },
     {
      "name": "Jason Zucker",
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-09",
-     "p_out": 0.9148648648648648,
+     "p_out": 0.9052631578947369,
      "xgf_pts": -0.22
     }
    ],
    "a_inj": [],
-   "h_inj_xg": -1.53,
+   "h_inj_xg": -1.87,
    "a_inj_xg": -0.0,
    "h_last4": [
     {
@@ -1212,19 +886,19 @@
    "start_utc": "2026-12-29T00:00:00Z",
    "home": "FLA",
    "away": "NSH",
-   "p_home": 0.5601516911206946,
-   "h_xg": 0.499059311869971,
+   "p_home": 0.560126551849645,
+   "h_xg": 0.4990585437334134,
    "a_xg": 0.48819203040837006,
    "h_goalie": "Jacob Markstrom",
    "a_goalie": "Juuse Saros",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.19983944756335456,
-   "a_gsax": 0.2123603373186148,
+   "h_gsax": 0.19924188923273112,
+   "a_gsax": 0.21175941421348124,
    "h_p_start": 0.732,
-   "a_p_start": 0.642,
+   "a_p_start": 0.628,
    "h_alt": "Akira Schmid 27%",
-   "a_alt": "Justus Annunen 36%",
+   "a_alt": "Justus Annunen 37%",
    "h_rest": 1,
    "a_rest": 1,
    "weights": [
@@ -1238,7 +912,7 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-24",
-     "p_out": 0.5378378378378378,
+     "p_out": 0.5381578947368422,
      "xgf_pts": -0.13
     }
    ],
@@ -1312,19 +986,19 @@
    "start_utc": "2026-12-29T00:00:00Z",
    "home": "WSH",
    "away": "EDM",
-   "p_home": 0.6757908392121166,
-   "h_xg": 0.5378506811031689,
-   "a_xg": 0.477485320122659,
+   "p_home": 0.676116819799184,
+   "h_xg": 0.5380300975737572,
+   "a_xg": 0.4775407047380436,
    "h_goalie": "Logan Thompson",
    "a_goalie": "Devon Levi",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.1092173801022167,
-   "a_gsax": 0.06765112533774735,
-   "h_p_start": 0.959,
-   "a_p_start": 0.526,
+   "h_gsax": -0.10978199814900022,
+   "a_gsax": 0.06713840644380874,
+   "h_p_start": 0.958,
+   "a_p_start": 0.523,
    "h_alt": "Charlie Lindgren 4%",
-   "a_alt": "Tristan Jarry 47%",
+   "a_alt": "Tristan Jarry 48%",
    "h_rest": 1,
    "a_rest": 4,
    "weights": [
@@ -1338,8 +1012,8 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-12",
-     "p_out": 0.8941176470588236,
-     "xgf_pts": -0.6
+     "p_out": 0.8842857142857143,
+     "xgf_pts": -0.58
     }
    ],
    "a_inj": [
@@ -1348,7 +1022,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.8846153846153846,
+     "p_out": 0.8730769230769231,
      "xgf_pts": -0.21
     },
     {
@@ -1356,11 +1030,11 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.7461538461538462,
+     "p_out": 0.7346153846153847,
      "xgf_pts": -0.18
     }
    ],
-   "h_inj_xg": -0.6,
+   "h_inj_xg": -0.58,
    "a_inj_xg": -0.39,
    "h_last4": [
     {
@@ -1394,6 +1068,13 @@
    ],
    "a_last4": [
     {
+     "date": "2026-12-27",
+     "opp": "CBJ",
+     "home": false,
+     "gf": 4,
+     "ga": 3
+    },
+    {
      "date": "2026-12-20",
      "opp": "ANA",
      "home": true,
@@ -1413,13 +1094,6 @@
      "home": true,
      "gf": 5,
      "ga": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "MTL",
-     "home": false,
-     "gf": 1,
-     "ga": 4
     }
    ]
   },
@@ -1429,16 +1103,16 @@
    "start_utc": "2026-12-29T00:00:00Z",
    "home": "CAR",
    "away": "TBL",
-   "p_home": 0.6799234747323594,
+   "p_home": 0.6800012388926014,
    "h_xg": 0.5769872178221191,
-   "a_xg": 0.518755016711209,
+   "a_xg": 0.5186938832830441,
    "h_goalie": "Brandon Bussi",
    "a_goalie": "Andrei Vasilevskiy",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.08176368614084159,
-   "a_gsax": 0.24682102979975948,
-   "h_p_start": 0.56,
+   "h_gsax": 0.0813866562060688,
+   "a_gsax": 0.24621834806587048,
+   "h_p_start": 0.565,
    "a_p_start": 0.617,
    "h_alt": "Pyotr Kochetkov 44%",
    "a_alt": "Dennis Hildeby 38%",
@@ -1456,15 +1130,15 @@
      "pos": "R",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.6351351351351351,
-     "xgf_pts": -0.39
+     "p_out": 0.6328947368421052,
+     "xgf_pts": -0.4
     },
     {
      "name": "Emil Lilleberg",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-26",
-     "p_out": 0.7567567567567568,
+     "p_out": 0.7513157894736842,
      "xgf_pts": -0.18
     },
     {
@@ -1472,7 +1146,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-03-30",
-     "p_out": 0.5986486486486486,
+     "p_out": 0.5973684210526315,
      "xgf_pts": -0.14
     }
    ],
@@ -1545,19 +1219,19 @@
    "start_utc": "2026-12-29T00:00:00Z",
    "home": "WPG",
    "away": "SJS",
-   "p_home": 0.549322200892738,
-   "h_xg": 0.47507232036188146,
-   "a_xg": 0.47679251725751376,
+   "p_home": 0.5492328361183301,
+   "h_xg": 0.4751621080541891,
+   "a_xg": 0.47681951725751376,
    "h_goalie": "Stuart Skinner",
    "a_goalie": "Yaroslav Askarov",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.12029089936466113,
-   "a_gsax": -0.12114347508567241,
-   "h_p_start": 0.664,
-   "a_p_start": 0.563,
-   "h_alt": "Nico Daws 34%",
-   "a_alt": "Alex Nedeljkovic 44%",
+   "h_gsax": 0.11964921457359205,
+   "a_gsax": -0.12176425502001725,
+   "h_p_start": 0.672,
+   "a_p_start": 0.595,
+   "h_alt": "Nico Daws 33%",
+   "a_alt": "Alex Nedeljkovic 41%",
    "h_rest": 1,
    "a_rest": 1,
    "weights": [
@@ -1571,15 +1245,15 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2026-12-31",
-     "p_out": 0.9769230769230769,
-     "xgf_pts": -0.85
+     "p_out": 0.96625,
+     "xgf_pts": -0.84
     },
     {
      "name": "Dylan DeMelo",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-11",
-     "p_out": 0.8038461538461539,
+     "p_out": 0.7975,
      "xgf_pts": -0.19
     },
     {
@@ -1587,7 +1261,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-03-11",
-     "p_out": 0.25,
+     "p_out": 0.25750000000000006,
      "xgf_pts": -0.06
     }
    ],
@@ -1597,12 +1271,12 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-01",
-     "p_out": 0.5275,
-     "xgf_pts": -0.13
+     "p_out": 0.51625,
+     "xgf_pts": -0.12
     }
    ],
-   "h_inj_xg": -1.1,
-   "a_inj_xg": -0.13,
+   "h_inj_xg": -1.09,
+   "a_inj_xg": -0.12,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -1670,19 +1344,19 @@
    "start_utc": "2026-12-29T02:30:00Z",
    "home": "VAN",
    "away": "LAK",
-   "p_home": 0.2762799301761994,
-   "h_xg": 0.39561620014156196,
-   "a_xg": 0.4983470712510809,
+   "p_home": 0.2735956667616473,
+   "h_xg": 0.39219379706463886,
+   "a_xg": 0.4959770712510809,
    "h_goalie": "Leevi Merilinen",
    "a_goalie": "Anton Forsberg",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.09070868555831575,
-   "a_gsax": 0.1564584962756595,
-   "h_p_start": 0.722,
-   "a_p_start": 0.822,
+   "h_gsax": -0.09143240456958086,
+   "a_gsax": 0.15611860415992662,
+   "h_p_start": 0.719,
+   "a_p_start": 0.84,
    "h_alt": "Kevin Lankinen 28%",
-   "a_alt": "Darcy Kuemper 18%",
+   "a_alt": "Darcy Kuemper 16%",
    "h_rest": 1,
    "a_rest": 1,
    "weights": [
@@ -1694,33 +1368,41 @@
     {
      "name": "Elias Pettersson",
      "pos": "C",
-     "status": "Out",
+     "status": "Injured Reserve",
      "return_date": "2027-01-16",
-     "p_out": 0.9423076923076923,
-     "xgf_pts": -1.39
+     "p_out": 0.98875,
+     "xgf_pts": -1.48
     },
     {
      "name": "Jake DeBrusk",
      "pos": "L",
      "status": "Injured Reserve",
      "return_date": "2027-01-09",
-     "p_out": 0.9076923076923077,
-     "xgf_pts": -0.78
+     "p_out": 0.89875,
+     "xgf_pts": -0.79
     },
     {
      "name": "Zeev Buium",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.7692307692307692,
+     "p_out": 0.7637499999999999,
      "xgf_pts": -0.47
+    },
+    {
+     "name": "Cole Reinhardt",
+     "pos": "LW",
+     "status": "Injured Reserve",
+     "return_date": "2027-01-16",
+     "p_out": 1.0,
+     "xgf_pts": -0.24
     },
     {
      "name": "Filip Chytil",
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-30",
-     "p_out": 0.7230769230769231,
+     "p_out": 0.71875,
      "xgf_pts": -0.17
     },
     {
@@ -1728,13 +1410,22 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-18",
-     "p_out": 0.49230769230769234,
+     "p_out": 0.49375,
      "xgf_pts": -0.12
     }
    ],
-   "a_inj": [],
-   "h_inj_xg": -2.93,
-   "a_inj_xg": -0.0,
+   "a_inj": [
+    {
+     "name": "Mikey Anderson",
+     "pos": "D",
+     "status": "Injured Reserve",
+     "return_date": "2027-01-04",
+     "p_out": 0.9875,
+     "xgf_pts": -0.24
+    }
+   ],
+   "h_inj_xg": -3.27,
+   "a_inj_xg": -0.24,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -1802,19 +1493,19 @@
    "start_utc": "2026-12-30T00:00:00Z",
    "home": "MTL",
    "away": "CBJ",
-   "p_home": 0.5823231565397969,
-   "h_xg": 0.48774187365590055,
-   "a_xg": 0.4810638379741392,
+   "p_home": 0.583270185003752,
+   "h_xg": 0.4882234736559005,
+   "a_xg": 0.4810922163525176,
    "h_goalie": "Jacob Fowler",
    "a_goalie": "Jet Greaves",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.3490685426368998,
-   "a_gsax": -0.2724785412208116,
-   "h_p_start": 0.54,
-   "a_p_start": 0.614,
+   "h_gsax": 0.3484627343988136,
+   "a_gsax": -0.2729492992261796,
+   "h_p_start": 0.545,
+   "a_p_start": 0.6,
    "h_alt": "Jakub Dobes 46%",
-   "a_alt": "Cam Talbot 39%",
+   "a_alt": "Cam Talbot 40%",
    "h_rest": 2,
    "a_rest": 2,
    "weights": [
@@ -1826,25 +1517,25 @@
     {
      "name": "Dylan Larkin",
      "pos": "C",
-     "status": "Out",
-     "return_date": "2027-01-30",
-     "p_out": 1.0,
+     "status": "Injured Reserve",
+     "return_date": "2027-02-13",
+     "p_out": 0.9884615384615385,
      "xgf_pts": -1.19
     },
     {
      "name": "Juraj Slafkovsky",
      "pos": "L",
      "status": "Out",
-     "return_date": "2027-01-23",
-     "p_out": 1.0,
-     "xgf_pts": -0.96
+     "return_date": "2027-02-13",
+     "p_out": 0.9884615384615385,
+     "xgf_pts": -0.92
     },
     {
      "name": "Ivan Demidov",
      "pos": "RW",
      "status": "Out",
      "return_date": "2027-01-02",
-     "p_out": 1.0,
+     "p_out": 0.9884615384615385,
      "xgf_pts": -0.24
     }
    ],
@@ -1854,12 +1545,12 @@
      "pos": "LW",
      "status": "Out",
      "return_date": "2027-01-02",
-     "p_out": 0.9875,
-     "xgf_pts": -0.24
+     "p_out": 0.9756756756756757,
+     "xgf_pts": -0.23
     }
    ],
-   "h_inj_xg": -2.39,
-   "a_inj_xg": -0.24,
+   "h_inj_xg": -2.34,
+   "a_inj_xg": -0.23,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -1892,6 +1583,13 @@
    ],
    "a_last4": [
     {
+     "date": "2026-12-27",
+     "opp": "EDM",
+     "home": true,
+     "gf": 3,
+     "ga": 4
+    },
+    {
      "date": "2026-12-26",
      "opp": "WSH",
      "home": false,
@@ -1911,13 +1609,6 @@
      "home": false,
      "gf": 4,
      "ga": 3
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "LAK",
-     "home": true,
-     "gf": 6,
-     "ga": 5
     }
    ]
   },
@@ -1927,19 +1618,19 @@
    "start_utc": "2026-12-30T00:00:00Z",
    "home": "OTT",
    "away": "DAL",
-   "p_home": 0.6663972866710032,
-   "h_xg": 0.5251239811685176,
-   "a_xg": 0.4733883234246506,
+   "p_home": 0.6648333840589715,
+   "h_xg": 0.5251808232737808,
+   "a_xg": 0.4739021234246506,
    "h_goalie": "Linus Ullmark",
    "a_goalie": "Jake Oettinger",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.44519581942016945,
-   "a_gsax": 0.3556152276662991,
-   "h_p_start": 0.76,
-   "a_p_start": 0.725,
-   "h_alt": "Samuel Ersson 24%",
-   "a_alt": "Casey DeSmith 28%",
+   "h_gsax": 0.44473872589724905,
+   "a_gsax": 0.3550227176746642,
+   "h_p_start": 0.748,
+   "a_p_start": 0.726,
+   "h_alt": "Samuel Ersson 25%",
+   "a_alt": "Casey DeSmith 27%",
    "h_rest": 4,
    "a_rest": 4,
    "weights": [
@@ -1953,7 +1644,7 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-12",
-     "p_out": 0.8934210526315789,
+     "p_out": 0.881578947368421,
      "xgf_pts": -0.21
     },
     {
@@ -1961,7 +1652,7 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-18",
-     "p_out": 0.7631578947368421,
+     "p_out": 0.7513157894736842,
      "xgf_pts": -0.18
     }
    ],
@@ -1971,23 +1662,23 @@
      "pos": "L",
      "status": "Injured Reserve",
      "return_date": "2027-01-15",
-     "p_out": 1.0,
-     "xgf_pts": -1.63
+     "p_out": 0.9875,
+     "xgf_pts": -1.61
     },
     {
      "name": "Mikko Rantanen",
      "pos": "R",
      "status": "Injured Reserve",
      "return_date": "2027-02-08",
-     "p_out": 0.9875,
-     "xgf_pts": -1.6
+     "p_out": 0.975,
+     "xgf_pts": -1.58
     },
     {
      "name": "Tyler Seguin",
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-06",
-     "p_out": 0.9875,
+     "p_out": 0.975,
      "xgf_pts": -0.38
     },
     {
@@ -1995,7 +1686,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-02-08",
-     "p_out": 0.75,
+     "p_out": 0.7375,
      "xgf_pts": -0.18
     },
     {
@@ -2003,12 +1694,12 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-12",
-     "p_out": 0.75,
+     "p_out": 0.7375,
      "xgf_pts": -0.18
     }
    ],
-   "h_inj_xg": -0.4,
-   "a_inj_xg": -3.97,
+   "h_inj_xg": -0.39,
+   "a_inj_xg": -3.91,
    "h_last4": [
     {
      "date": "2026-12-20",
@@ -2076,18 +1767,18 @@
    "start_utc": "2026-12-30T00:00:00Z",
    "home": "TBL",
    "away": "NSH",
-   "p_home": 0.6073417086716205,
-   "h_xg": 0.518755016711209,
+   "p_home": 0.6071551624534499,
+   "h_xg": 0.5186938832830441,
    "a_xg": 0.48819203040837006,
    "h_goalie": "Andrei Vasilevskiy",
    "a_goalie": "Juuse Saros",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.24682102979975948,
-   "a_gsax": 0.2123603373186148,
-   "h_p_start": 0.505,
-   "a_p_start": 0.514,
-   "h_alt": "Dennis Hildeby 49%",
+   "h_gsax": 0.24621834806587048,
+   "a_gsax": 0.21175941421348124,
+   "h_p_start": 0.503,
+   "a_p_start": 0.507,
+   "h_alt": "Dennis Hildeby 50%",
    "a_alt": "Justus Annunen 49%",
    "h_rest": 2,
    "a_rest": 2,
@@ -2102,15 +1793,15 @@
      "pos": "R",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.6351351351351351,
-     "xgf_pts": -0.39
+     "p_out": 0.6328947368421052,
+     "xgf_pts": -0.4
     },
     {
      "name": "Emil Lilleberg",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-26",
-     "p_out": 0.7567567567567568,
+     "p_out": 0.7513157894736842,
      "xgf_pts": -0.18
     },
     {
@@ -2118,7 +1809,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-03-30",
-     "p_out": 0.5986486486486486,
+     "p_out": 0.5973684210526315,
      "xgf_pts": -0.14
     }
    ],
@@ -2192,19 +1883,19 @@
    "start_utc": "2026-12-30T00:00:00Z",
    "home": "NYR",
    "away": "DET",
-   "p_home": 0.5573070263591159,
-   "h_xg": 0.4931777414003103,
+   "p_home": 0.5578015430623439,
+   "h_xg": 0.4933283729792577,
    "a_xg": 0.4945270853429457,
    "h_goalie": "Dylan Garand",
    "a_goalie": "John Gibson",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.2112933327885767,
-   "a_gsax": -0.2693579470889042,
-   "h_p_start": 0.546,
-   "a_p_start": 0.564,
+   "h_gsax": 0.210761656824696,
+   "a_gsax": -0.2697679692379015,
+   "h_p_start": 0.555,
+   "a_p_start": 0.567,
    "h_alt": "Joonas Korpisalo 45%",
-   "a_alt": "Daniil Tarasov 44%",
+   "a_alt": "Daniil Tarasov 43%",
    "h_rest": 4,
    "a_rest": 2,
    "weights": [
@@ -2218,15 +1909,15 @@
      "pos": "R",
      "status": "Injured Reserve",
      "return_date": "2027-01-30",
-     "p_out": 0.5736842105263158,
-     "xgf_pts": -0.32
+     "p_out": 0.5618421052631579,
+     "xgf_pts": -0.31
     },
     {
      "name": "Eeli Tolvanen",
      "pos": "RW",
      "status": "Injured Reserve",
      "return_date": "2027-04-06",
-     "p_out": 0.7986842105263158,
+     "p_out": 0.7868421052631579,
      "xgf_pts": -0.19
     },
     {
@@ -2234,22 +1925,29 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-30",
-     "p_out": 0.5736842105263158,
-     "xgf_pts": -0.14
+     "p_out": 0.5618421052631579,
+     "xgf_pts": -0.13
     },
     {
      "name": "Joe Veleno",
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-03",
-     "p_out": 0.5618421052631579,
+     "p_out": 0.55,
      "xgf_pts": -0.13
     }
    ],
    "a_inj": [],
-   "h_inj_xg": -0.78,
+   "h_inj_xg": -0.77,
    "a_inj_xg": -0.0,
    "h_last4": [
+    {
+     "date": "2026-12-27",
+     "opp": "STL",
+     "home": false,
+     "gf": 4,
+     "ga": 2
+    },
     {
      "date": "2026-12-22",
      "opp": "NJD",
@@ -2270,13 +1968,6 @@
      "home": true,
      "gf": 1,
      "ga": 5
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "PHI",
-     "home": false,
-     "gf": 2,
-     "ga": 4
     }
    ],
    "a_last4": [
@@ -2316,17 +2007,17 @@
    "start_utc": "2026-12-30T00:00:00Z",
    "home": "PIT",
    "away": "CAR",
-   "p_home": 0.34655329300973653,
-   "h_xg": 0.5085608267770634,
+   "p_home": 0.34660755513459773,
+   "h_xg": 0.5085807983275612,
    "a_xg": 0.5769872178221191,
    "h_goalie": "Sergei Murashov",
    "a_goalie": "Brandon Bussi",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.07796478811180914,
-   "a_gsax": 0.08176368614084159,
-   "h_p_start": 0.544,
-   "a_p_start": 0.561,
+   "h_gsax": -0.0784794740334016,
+   "a_gsax": 0.0813866562060688,
+   "h_p_start": 0.542,
+   "a_p_start": 0.564,
    "h_alt": "Arturs Silovs 46%",
    "a_alt": "Pyotr Kochetkov 44%",
    "h_rest": 2,
@@ -2342,7 +2033,7 @@
      "pos": "D",
      "status": "Out",
      "return_date": "2027-09-15",
-     "p_out": 0.8662162162162163,
+     "p_out": 0.8578947368421053,
      "xgf_pts": -0.21
     }
    ],
@@ -2416,18 +2107,18 @@
    "start_utc": "2026-12-30T01:00:00Z",
    "home": "CHI",
    "away": "VGK",
-   "p_home": 0.34987235370284214,
-   "h_xg": 0.439194148192868,
-   "a_xg": 0.5149181852925232,
+   "p_home": 0.3502729491085415,
+   "h_xg": 0.439481148192868,
+   "a_xg": 0.5149509010819968,
    "h_goalie": "Spencer Knight",
    "a_goalie": "Carter Hart",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.22703164601915693,
-   "a_gsax": 0.0006240451475074618,
-   "h_p_start": 0.559,
-   "a_p_start": 0.642,
-   "h_alt": "Drew Commesso 44%",
+   "h_gsax": -0.2276719973693395,
+   "a_gsax": 0.00018191884153766807,
+   "h_p_start": 0.572,
+   "a_p_start": 0.641,
+   "h_alt": "Drew Commesso 43%",
    "a_alt": "Adin Hill 36%",
    "h_rest": 4,
    "a_rest": 2,
@@ -2442,16 +2133,16 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-03-23",
-     "p_out": 0.5875,
-     "xgf_pts": -1.21
+     "p_out": 0.575,
+     "xgf_pts": -1.18
     },
     {
      "name": "Bowen Byram",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.9,
-     "xgf_pts": -0.22
+     "p_out": 0.8875,
+     "xgf_pts": -0.21
     }
    ],
    "a_inj": [
@@ -2460,13 +2151,20 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-07",
-     "p_out": 0.8578947368421053,
-     "xgf_pts": -0.36
+     "p_out": 0.85,
+     "xgf_pts": -0.35
     }
    ],
-   "h_inj_xg": -1.42,
-   "a_inj_xg": -0.36,
+   "h_inj_xg": -1.4,
+   "a_inj_xg": -0.35,
    "h_last4": [
+    {
+     "date": "2026-12-27",
+     "opp": "PHI",
+     "home": true,
+     "gf": 3,
+     "ga": 1
+    },
     {
      "date": "2026-12-20",
      "opp": "OTT",
@@ -2487,13 +2185,6 @@
      "home": true,
      "gf": 1,
      "ga": 7
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "WPG",
-     "home": false,
-     "gf": 2,
-     "ga": 5
     }
    ],
    "a_last4": [
@@ -2533,19 +2224,19 @@
    "start_utc": "2026-12-30T01:00:00Z",
    "home": "CGY",
    "away": "SJS",
-   "p_home": 0.5209062373541556,
-   "h_xg": 0.4634428675442921,
-   "a_xg": 0.47679251725751376,
+   "p_home": 0.5205469119018447,
+   "h_xg": 0.4634348513499601,
+   "a_xg": 0.47681951725751376,
    "h_goalie": "Dustin Wolf",
    "a_goalie": "Alex Nedeljkovic",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.07440239826277692,
-   "a_gsax": -0.2895969141398107,
-   "h_p_start": 0.829,
-   "a_p_start": 0.553,
+   "h_gsax": 0.07382859463919769,
+   "a_gsax": -0.2900050993271419,
+   "h_p_start": 0.826,
+   "a_p_start": 0.525,
    "h_alt": "Devin Cooley 17%",
-   "a_alt": "Yaroslav Askarov 45%",
+   "a_alt": "Yaroslav Askarov 48%",
    "h_rest": 2,
    "a_rest": 2,
    "weights": [
@@ -2559,7 +2250,7 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-09-15",
-     "p_out": 0.4197368421052632,
+     "p_out": 0.42307692307692313,
      "xgf_pts": -0.1
     }
    ],
@@ -2569,12 +2260,12 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-01",
-     "p_out": 0.5275,
-     "xgf_pts": -0.13
+     "p_out": 0.51625,
+     "xgf_pts": -0.12
     }
    ],
    "h_inj_xg": -0.1,
-   "a_inj_xg": -0.13,
+   "a_inj_xg": -0.12,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -2642,19 +2333,19 @@
    "start_utc": "2026-12-30T02:00:00Z",
    "home": "COL",
    "away": "STL",
-   "p_home": 0.6412958492065646,
-   "h_xg": 0.537876079205089,
-   "a_xg": 0.4932905732680731,
+   "p_home": 0.6355319204855726,
+   "h_xg": 0.5355360792050889,
+   "a_xg": 0.4933459578834577,
    "h_goalie": "Scott Wedgewood",
    "a_goalie": "Joel Hofer",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": 0.17288072094132817,
-   "a_gsax": 0.4751817104737972,
-   "h_p_start": 0.74,
-   "a_p_start": 0.753,
-   "h_alt": "Mackenzie Blackwood 26%",
-   "a_alt": "Jordan Binnington 25%",
+   "h_gsax": 0.1726128563123446,
+   "a_gsax": 0.4745193684616173,
+   "h_p_start": 0.734,
+   "a_p_start": 0.756,
+   "h_alt": "Mackenzie Blackwood 27%",
+   "a_alt": "Jordan Binnington 24%",
    "h_rest": 4,
    "a_rest": 4,
    "weights": [
@@ -2664,12 +2355,20 @@
    ],
    "h_inj": [
     {
+     "name": "Logan O'Connor",
+     "pos": "RW",
+     "status": "Out",
+     "return_date": "2026-12-31",
+     "p_out": 0.9875,
+     "xgf_pts": -0.24
+    },
+    {
      "name": "Josh Manson",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2026-12-31",
-     "p_out": 0.9875,
-     "xgf_pts": -0.24
+     "p_out": 0.975,
+     "xgf_pts": -0.23
     }
    ],
    "a_inj": [
@@ -2678,7 +2377,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.7692307692307692,
+     "p_out": 0.7576923076923077,
      "xgf_pts": -0.18
     },
     {
@@ -2686,12 +2385,12 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-07-01",
-     "p_out": 0.13461538461538458,
+     "p_out": 0.12307692307692297,
      "xgf_pts": -0.03
     }
    ],
-   "h_inj_xg": -0.24,
-   "a_inj_xg": -0.22,
+   "h_inj_xg": -0.47,
+   "a_inj_xg": -0.21,
    "h_last4": [
     {
      "date": "2026-12-20",
@@ -2724,6 +2423,13 @@
    ],
    "a_last4": [
     {
+     "date": "2026-12-27",
+     "opp": "NYR",
+     "home": true,
+     "gf": 2,
+     "ga": 4
+    },
+    {
      "date": "2026-12-22",
      "opp": "TBL",
      "home": false,
@@ -2743,13 +2449,6 @@
      "home": false,
      "gf": 5,
      "ga": 2
-    },
-    {
-     "date": "2026-12-17",
-     "opp": "BOS",
-     "home": false,
-     "gf": 5,
-     "ga": 3
     }
    ]
   },
@@ -2759,19 +2458,19 @@
    "start_utc": "2026-12-30T02:00:00Z",
    "home": "UTA",
    "away": "NJD",
-   "p_home": 0.5485126314014191,
-   "h_xg": 0.5367013220184377,
-   "a_xg": 0.5274792144596903,
+   "p_home": 0.5495544154532563,
+   "h_xg": 0.5367061681722839,
+   "a_xg": 0.5270631010993664,
    "h_goalie": "Karel Vejmelka",
    "a_goalie": "Connor Hellebuyck",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.16227405657148394,
-   "a_gsax": 0.08147541278040182,
-   "h_p_start": 0.752,
-   "a_p_start": 0.592,
+   "h_gsax": -0.1628484267047055,
+   "a_gsax": 0.0809794078780415,
+   "h_p_start": 0.754,
+   "a_p_start": 0.595,
    "h_alt": "Sebastian Cossa 25%",
-   "a_alt": "Jake Allen 41%",
+   "a_alt": "Jake Allen 40%",
    "h_rest": 2,
    "a_rest": 2,
    "weights": [
@@ -2785,7 +2484,7 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-03-21",
-     "p_out": 0.6307692307692307,
+     "p_out": 0.62875,
      "xgf_pts": -0.15
     }
    ],
@@ -2795,20 +2494,20 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-30",
-     "p_out": 0.8105263157894737,
-     "xgf_pts": -0.19
+     "p_out": 0.9884615384615385,
+     "xgf_pts": -0.24
     },
     {
      "name": "Johnathan Kovacevic",
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-04",
-     "p_out": 0.7276315789473684,
+     "p_out": 0.7230769230769231,
      "xgf_pts": -0.17
     }
    ],
    "h_inj_xg": -0.15,
-   "a_inj_xg": -0.37,
+   "a_inj_xg": -0.41,
    "h_last4": [
     {
      "date": "2026-12-26",
@@ -2876,18 +2575,18 @@
    "start_utc": "2026-12-30T02:40:00Z",
    "home": "SEA",
    "away": "PHI",
-   "p_home": 0.44709723105166566,
-   "h_xg": 0.4412561460952532,
-   "a_xg": 0.4745097231871346,
+   "p_home": 0.4412271166883036,
+   "h_xg": 0.43908754609525324,
+   "a_xg": 0.4745651078025192,
    "h_goalie": "Philipp Grubauer",
    "a_goalie": "Joseph Woll",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.25399515204300593,
-   "a_gsax": -0.2495056621428283,
-   "h_p_start": 0.559,
-   "a_p_start": 0.834,
-   "h_alt": "Joey Daccord 44%",
+   "h_gsax": -0.2543921334101451,
+   "a_gsax": -0.2500698203521087,
+   "h_p_start": 0.537,
+   "a_p_start": 0.826,
+   "h_alt": "Joey Daccord 46%",
    "a_alt": "Dan Vladar 17%",
    "h_rest": 4,
    "a_rest": 4,
@@ -2902,16 +2601,24 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-05-01",
-     "p_out": 0.6875,
-     "xgf_pts": -0.6
+     "p_out": 0.675,
+     "xgf_pts": -0.59
     },
     {
      "name": "Mackie Samoskevich",
      "pos": "R",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.7875,
-     "xgf_pts": -0.59
+     "p_out": 0.775,
+     "xgf_pts": -0.58
+    },
+    {
+     "name": "Ryker Evans",
+     "pos": "D",
+     "status": "Injured Reserve",
+     "return_date": "2027-01-16",
+     "p_out": 0.9875,
+     "xgf_pts": -0.24
     }
    ],
    "a_inj": [
@@ -2920,20 +2627,20 @@
      "pos": "RW",
      "status": "Injured Reserve",
      "return_date": "2027-01-07",
-     "p_out": 0.9423076923076923,
-     "xgf_pts": -0.23
+     "p_out": 0.9307692307692308,
+     "xgf_pts": -0.22
     },
     {
      "name": "Nikita Grebenkin",
      "pos": "RW",
      "status": "Injured Reserve",
      "return_date": "2027-02-13",
-     "p_out": 0.09999999999999998,
+     "p_out": 0.08846153846153837,
      "xgf_pts": -0.02
     }
    ],
-   "h_inj_xg": -1.18,
-   "a_inj_xg": -0.25,
+   "h_inj_xg": -1.4,
+   "a_inj_xg": -0.24,
    "h_last4": [
     {
      "date": "2026-12-22",
@@ -2966,6 +2673,13 @@
    ],
    "a_last4": [
     {
+     "date": "2026-12-27",
+     "opp": "CHI",
+     "home": false,
+     "gf": 1,
+     "ga": 3
+    },
+    {
      "date": "2026-12-21",
      "opp": "CBJ",
      "home": true,
@@ -2985,13 +2699,6 @@
      "home": true,
      "gf": 5,
      "ga": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "NYR",
-     "home": true,
-     "gf": 4,
-     "ga": 2
     }
    ]
   },
@@ -3001,19 +2708,19 @@
    "start_utc": "2026-12-30T03:00:00Z",
    "home": "ANA",
    "away": "TOR",
-   "p_home": 0.48806352728745217,
-   "h_xg": 0.46705564791240783,
-   "a_xg": 0.4803071007015008,
+   "p_home": 0.4887694454654668,
+   "h_xg": 0.46712469406625395,
+   "a_xg": 0.48027525454765463,
    "h_goalie": "Ville Husso",
-   "a_goalie": "Anthony Stolarz",
+   "a_goalie": "Sergei Bobrovsky",
    "h_assumed": true,
    "a_assumed": true,
-   "h_gsax": -0.2494112162130858,
-   "a_gsax": 0.1748731351799491,
-   "h_p_start": 0.566,
-   "a_p_start": 0.519,
+   "h_gsax": -0.24971984508341555,
+   "a_gsax": -0.19996255253025974,
+   "h_p_start": 0.565,
+   "a_p_start": 0.501,
    "h_alt": "Lukas Dostal 43%",
-   "a_alt": "Sergei Bobrovsky 48%",
+   "a_alt": "Anthony Stolarz 50%",
    "h_rest": 4,
    "a_rest": 2,
    "weights": [
@@ -3027,7 +2734,7 @@
      "pos": "RW",
      "status": "Out",
      "return_date": "2027-01-03",
-     "p_out": 0.9538461538461538,
+     "p_out": 0.9423076923076923,
      "xgf_pts": -0.23
     },
     {
@@ -3035,7 +2742,7 @@
      "pos": "C",
      "status": "Injured Reserve",
      "return_date": "2027-01-16",
-     "p_out": 0.7923076923076924,
+     "p_out": 0.7807692307692308,
      "xgf_pts": -0.19
     },
     {
@@ -3043,7 +2750,7 @@
      "pos": "L",
      "status": "Injured Reserve",
      "return_date": "2027-01-05",
-     "p_out": 0.8846153846153846,
+     "p_out": 0.8730769230769231,
      "xgf_pts": -0.1
     }
    ],
@@ -3053,7 +2760,7 @@
      "pos": "LW",
      "status": "Injured Reserve",
      "return_date": "2027-01-30",
-     "p_out": 0.3192307692307692,
+     "p_out": 0.32499999999999996,
      "xgf_pts": -0.08
     },
     {
@@ -3061,7 +2768,7 @@
      "pos": "D",
      "status": "Injured Reserve",
      "return_date": "2027-01-02",
-     "p_out": 0.25,
+     "p_out": 0.25750000000000006,
      "xgf_pts": -0.06
     }
    ],
