@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:44+00:00",
+ "generated_at": "2026-12-28T20:50+00:00",
  "source": "ESPN",
  "gp": {
   "ANA": 39,
@@ -7,12 +7,12 @@
   "BUF": 38,
   "CGY": 39,
   "CAR": 37,
-  "CHI": 36,
+  "CHI": 37,
   "COL": 36,
-  "CBJ": 37,
+  "CBJ": 38,
   "DAL": 36,
   "DET": 38,
-  "EDM": 39,
+  "EDM": 40,
   "FLA": 38,
   "LAK": 36,
   "MIN": 40,
@@ -20,13 +20,13 @@
   "NSH": 38,
   "NJD": 39,
   "NYI": 38,
-  "NYR": 38,
+  "NYR": 39,
   "OTT": 38,
-  "PHI": 39,
+  "PHI": 40,
   "PIT": 38,
   "SJS": 41,
   "SEA": 36,
-  "STL": 39,
+  "STL": 40,
   "TBL": 38,
   "TOR": 40,
   "UTA": 40,
@@ -41,12 +41,12 @@
     "name": "Troy Terry",
     "id": null,
     "pos": "RW",
-    "status": "Out",
+    "status": "Injured Reserve",
     "type": "Lower Body",
     "return_date": "2027-01-03",
-    "updated": "2026-12-23T16:43Z",
+    "updated": "2026-12-28T20:30Z",
     "share": null,
-    "note": "out"
+    "note": "ir"
    },
    {
     "name": "Jeff Malott",
@@ -119,6 +119,17 @@
   ],
   "BUF": [
    {
+    "name": "Mattias Samuelsson",
+    "id": 8480807,
+    "pos": "D",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2027-01-02",
+    "updated": "2026-12-28T16:59Z",
+    "share": 0.0783,
+    "note": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' official site."
+   },
+   {
     "name": "Josh Norris",
     "id": 8480064,
     "pos": "C",
@@ -130,37 +141,15 @@
     "note": "out"
    },
    {
-    "name": "Jiri Kulich",
-    "id": 8483468,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Lower Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
-    "share": 0.0579,
-    "note": "day-to-day"
-   },
-   {
     "name": "Jason Zucker",
     "id": null,
     "pos": "LW",
     "status": "Injured Reserve",
     "type": "Upper Body",
-    "return_date": "2027-01-09",
+    "return_date": "2026-12-28",
     "updated": "2026-12-20T19:35Z",
     "share": null,
     "note": "ir"
-   },
-   {
-    "name": "Mattias Samuelsson",
-    "id": 8480807,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Lower Body",
-    "return_date": "2027-01-04",
-    "updated": "2026-12-18T16:21Z",
-    "share": 0.0783,
-    "note": "Head coach Lindy Ruff said Friday that Samuelsson (lower body) is about a week to 10 days away from skating, Joe Yerdon of Bleacher Report reports."
    },
    {
     "name": "Noah Ostlund",
@@ -179,7 +168,7 @@
     "pos": "D",
     "status": "Injured Reserve",
     "type": "Lower Body",
-    "return_date": "2026-12-28",
+    "return_date": "2027-01-16",
     "updated": "2026-10-13T20:51Z",
     "share": null,
     "note": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
@@ -198,17 +187,6 @@
     "note": "day-to-day"
    },
    {
-    "name": "Brennan Othmann",
-    "id": null,
-    "pos": "LW",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2026-12-29",
-    "updated": "2026-12-07T19:33Z",
-    "share": null,
-    "note": "ir"
-   },
-   {
     "name": "Kevin Bahl",
     "id": null,
     "pos": "D",
@@ -221,6 +199,28 @@
    }
   ],
   "CHI": [
+   {
+    "name": "Patrick Kane",
+    "id": 8474141,
+    "pos": "R",
+    "status": "Day-To-Day",
+    "type": "Foot",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T18:03Z",
+    "share": 0.1113,
+    "note": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports."
+   },
+   {
+    "name": "Teuvo Teravainen",
+    "id": 8476882,
+    "pos": "C",
+    "status": "Day-To-Day",
+    "type": "Lower Body",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T17:54Z",
+    "share": 0.075,
+    "note": "day-to-day"
+   },
    {
     "name": "Bowen Byram",
     "id": null,
@@ -240,7 +240,7 @@
     "type": "Shoulder",
     "return_date": "2027-03-23",
     "updated": "2026-11-24T02:56Z",
-    "share": 0.1585,
+    "share": 0.158,
     "note": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced."
    }
   ],
@@ -273,12 +273,12 @@
     "name": "Adam Fantilli",
     "id": 8484166,
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Illness",
     "return_date": "2026-12-29",
-    "updated": "2026-12-27T20:50Z",
-    "share": 0.0749,
-    "note": "out"
+    "updated": "2026-12-28T14:40Z",
+    "share": 0.0757,
+    "note": "day-to-day"
    },
    {
     "name": "Dmitri Voronkov",
@@ -354,12 +354,12 @@
     "name": "Viktor Arvidsson",
     "id": 8478042,
     "pos": "L",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T17:48Z",
     "share": 0.0924,
-    "note": "day-to-day"
+    "note": "out"
    },
    {
     "name": "Mason Appleton",
@@ -367,7 +367,7 @@
     "pos": "C",
     "status": "Injured Reserve",
     "type": "Undisclosed",
-    "return_date": "2026-12-28",
+    "return_date": "2027-01-07",
     "updated": "2026-12-05T03:26Z",
     "share": null,
     "note": "Appleton (undisclosed) was placed on injured reserve Friday."
@@ -378,12 +378,12 @@
     "name": "Shakir Mukhamadullin",
     "id": null,
     "pos": "D",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Undisclosed",
     "return_date": "2026-12-28",
-    "updated": "2026-12-27T22:28Z",
+    "updated": "2026-12-28T14:40Z",
     "share": null,
-    "note": "out"
+    "note": "day-to-day"
    },
    {
     "name": "Trent Frederic",
@@ -413,7 +413,7 @@
     "pos": "C",
     "status": "Injured Reserve",
     "type": "Knee",
-    "return_date": "2026-12-28",
+    "return_date": "2027-01-17",
     "updated": "2026-11-28T22:36Z",
     "share": null,
     "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
@@ -439,34 +439,34 @@
     "pos": "D",
     "status": "Injured Reserve",
     "type": "Lower Body",
-    "return_date": "2027-01-04",
-    "updated": "2026-12-27T22:39Z",
+    "return_date": "2027-01-09",
+    "updated": "2026-12-28T18:54Z",
     "share": null,
-    "note": "ir"
-   }
-  ],
-  "MIN": [
+    "note": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday."
+   },
    {
-    "name": "Marcus Foligno",
-    "id": null,
-    "pos": "LW",
+    "name": "Erik Haula",
+    "id": 8475287,
+    "pos": "L",
     "status": "Day-To-Day",
     "type": "Undisclosed",
     "return_date": "2026-12-28",
-    "updated": "2026-12-27T19:07Z",
-    "share": null,
-    "note": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic."
-   },
+    "updated": "2026-12-28T18:52Z",
+    "share": 0.0606,
+    "note": "day-to-day"
+   }
+  ],
+  "MIN": [
    {
     "name": "Zach Bogosian",
     "id": null,
     "pos": "D",
     "status": "Out",
     "type": "Lower Body",
-    "return_date": "2027-01-01",
-    "updated": "2026-12-27T18:56Z",
+    "return_date": "2027-01-05",
+    "updated": "2026-12-28T17:56Z",
     "share": null,
-    "note": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports."
+    "note": "Bogosian (lower body) won't play this week, Dylan Loucks of The Hockey News reports Monday."
    },
    {
     "name": "Yakov Trenin",
@@ -526,20 +526,18 @@
     "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
    }
   ],
-  "NSH": [
+  "NJD": [
    {
-    "name": "Mavrik Bourque",
-    "id": 8482145,
+    "name": "Cody Glass",
+    "id": null,
     "pos": "C",
     "status": "Day-To-Day",
     "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T03:57Z",
-    "share": 0.0688,
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T14:40Z",
+    "share": null,
     "note": "day-to-day"
-   }
-  ],
-  "NJD": [
+   },
    {
     "name": "Brett Pesce",
     "id": null,
@@ -550,17 +548,6 @@
     "updated": "2026-12-27T22:04Z",
     "share": null,
     "note": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday."
-   },
-   {
-    "name": "Cody Glass",
-    "id": null,
-    "pos": "C",
-    "status": "Out",
-    "type": "Upper Body",
-    "return_date": "2026-12-29",
-    "updated": "2026-12-26T17:50Z",
-    "share": null,
-    "note": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site."
    },
    {
     "name": "Johnathan Kovacevic",
@@ -662,7 +649,7 @@
     "type": "Upper Body",
     "return_date": "2027-01-30",
     "updated": "2026-11-21T16:33Z",
-    "share": 0.0645,
+    "share": 0.064,
     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
    },
    {
@@ -749,28 +736,6 @@
   ],
   "PIT": [
    {
-    "name": "Connor Dewar",
-    "id": null,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Lower Body",
-    "return_date": "2026-12-29",
-    "updated": "2026-12-27T16:48Z",
-    "share": null,
-    "note": "day-to-day"
-   },
-   {
-    "name": "Evgeni Malkin",
-    "id": 8471215,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Upper Body",
-    "return_date": "2026-12-29",
-    "updated": "2026-12-27T14:19Z",
-    "share": 0.1118,
-    "note": "day-to-day"
-   },
-   {
     "name": "Samuel Girard",
     "id": 8479398,
     "pos": "D",
@@ -850,37 +815,26 @@
   ],
   "SJS": [
    {
+    "name": "Zack Ostapchuk",
+    "id": null,
+    "pos": "C",
+    "status": "Injured Reserve",
+    "type": "Lower Body",
+    "return_date": "2027-01-09",
+    "updated": "2026-12-28T19:34Z",
+    "share": null,
+    "note": "ir"
+   },
+   {
     "name": "Michael Misa",
     "id": 8485402,
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T19:24Z",
     "share": 0.0622,
-    "note": "day-to-day"
-   },
-   {
-    "name": "Igor Chernyshov",
-    "id": null,
-    "pos": "LW",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-14T19:55Z",
-    "share": null,
-    "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports."
-   },
-   {
-    "name": "Quentin Musty",
-    "id": null,
-    "pos": "LW",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2027-01-01",
-    "updated": "2026-11-15T23:51Z",
-    "share": null,
-    "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
+    "note": "out"
    }
   ],
   "SEA": [
@@ -944,12 +898,34 @@
   ],
   "TBL": [
    {
+    "name": "Sam O'Reilly",
+    "id": null,
+    "pos": "RW",
+    "status": "Out",
+    "type": "Upper Body",
+    "return_date": "2027-01-14",
+    "updated": "2026-12-28T16:14Z",
+    "share": null,
+    "note": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday."
+   },
+   {
+    "name": "Brandon Hagel",
+    "id": 8479542,
+    "pos": "L",
+    "status": "Out",
+    "type": "Lower Body",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T16:10Z",
+    "share": 0.1247,
+    "note": "Hagel (lower body) is set to miss Monday's game against Carolina."
+   },
+   {
     "name": "Yanni Gourde",
     "id": null,
     "pos": "C",
     "status": "Out",
     "type": "Lower Body",
-    "return_date": "2026-12-28",
+    "return_date": "2027-01-09",
     "updated": "2026-12-19T22:18Z",
     "share": null,
     "note": "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday."
@@ -1153,23 +1129,23 @@
     "name": "Rasmus Andersson",
     "id": 8478397,
     "pos": "D",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Lower Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T18:46Z",
     "share": 0.057,
-    "note": "day-to-day"
+    "note": "out"
    },
    {
     "name": "Victor Olofsson",
     "id": 8478109,
     "pos": "L",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Undisclosed",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
+    "return_date": "2026-12-29",
+    "updated": "2026-12-28T18:46Z",
     "share": 0.0934,
-    "note": "day-to-day"
+    "note": "out"
    },
    {
     "name": "Brett Howden",
@@ -1185,15 +1161,26 @@
   ],
   "WSH": [
    {
+    "name": "Matt Roy",
+    "id": null,
+    "pos": "D",
+    "status": "Day-To-Day",
+    "type": "Undisclosed",
+    "return_date": "2026-12-28",
+    "updated": "2026-12-28T16:19Z",
+    "share": null,
+    "note": "Roy (undisclosed) will be a game-time decision against Edmonton on Monday, according to Sammi Silber of The District Standard."
+   },
+   {
     "name": "Jordan Kyrou",
     "id": 8479385,
     "pos": "R",
-    "status": "Day-To-Day",
+    "status": "Out",
     "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-12-27T14:19Z",
+    "return_date": "2026-12-30",
+    "updated": "2026-12-28T16:14Z",
     "share": 0.0709,
-    "note": "day-to-day"
+    "note": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard."
    },
    {
     "name": "Boone Jenner",
@@ -1205,20 +1192,20 @@
     "updated": "2026-12-19T22:27Z",
     "share": 0.0713,
     "note": "ir"
-   },
-   {
-    "name": "Jakob Chychrun",
-    "id": 8479345,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Upper Body",
-    "return_date": "2026-12-28",
-    "updated": "2026-11-30T15:11Z",
-    "share": 0.0857,
-    "note": "Chychrun (upper body) was placed on injured reserve Monday."
    }
   ],
   "WPG": [
+   {
+    "name": "Vladislav Namestnikov",
+    "id": null,
+    "pos": "C",
+    "status": "Day-To-Day",
+    "type": "Illness",
+    "return_date": "2026-12-28",
+    "updated": "2026-12-28T16:38Z",
+    "share": null,
+    "note": "day-to-day"
+   },
    {
     "name": "Gabriel Vilardi",
     "id": 8480014,
@@ -1229,17 +1216,6 @@
     "updated": "2026-12-25T23:13Z",
     "share": 0.0842,
     "note": "ir"
-   },
-   {
-    "name": "Dylan DeMelo",
-    "id": null,
-    "pos": "D",
-    "status": "Injured Reserve",
-    "type": "Lower Body",
-    "return_date": "2027-01-11",
-    "updated": "2026-12-10T16:38Z",
-    "share": null,
-    "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports."
    },
    {
     "name": "Nick Bjugstad",
