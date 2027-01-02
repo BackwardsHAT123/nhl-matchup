@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T18:14+00:00",
+ "generated_at": "2027-01-02T02:14+00:00",
  "source": "ESPN",
  "gp": {
   "ANA": 41,
   "BOS": 40,
   "BUF": 40,
-  "CGY": 40,
+  "CGY": 41,
   "CAR": 40,
   "CHI": 38,
   "COL": 39,
   "CBJ": 40,
-  "DAL": 38,
+  "DAL": 39,
   "DET": 41,
   "EDM": 42,
   "FLA": 40,
@@ -20,7 +20,7 @@
   "NSH": 40,
   "NJD": 41,
   "NYI": 40,
-  "NYR": 40,
+  "NYR": 41,
   "OTT": 41,
   "PHI": 41,
   "PIT": 40,
@@ -33,10 +33,21 @@
   "VAN": 42,
   "VGK": 42,
   "WSH": 38,
-  "WPG": 41
+  "WPG": 42
  },
  "teams": {
   "ANA": [
+   {
+    "name": "Alex Killorn",
+    "id": 8473986,
+    "pos": "L",
+    "status": "Day-To-Day",
+    "type": "Lower Body",
+    "return_date": "2027-01-03",
+    "updated": "2027-01-01T23:09Z",
+    "share": 0.0536,
+    "note": "day-to-day"
+   },
    {
     "name": "Troy Terry",
     "id": null,
@@ -179,12 +190,12 @@
     "name": "Adam Klapka",
     "id": 8483609,
     "pos": "R",
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "type": "Upper Body",
-    "return_date": "2027-01-02",
-    "updated": "2027-01-01T01:47Z",
-    "share": 0.0506,
-    "note": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports."
+    "return_date": "2027-01-07",
+    "updated": "2027-01-01T23:17Z",
+    "share": 0.0477,
+    "note": "ir"
    },
    {
     "name": "Kevin Bahl",
@@ -200,14 +211,14 @@
   ],
   "CHI": [
    {
-    "name": "Patrick Kane",
-    "id": 8474141,
-    "pos": "R",
+    "name": "Anton Frondell",
+    "id": 8485391,
+    "pos": "C",
     "status": "Day-To-Day",
-    "type": "Foot",
-    "return_date": "2027-01-01",
-    "updated": "2026-12-30T21:41Z",
-    "share": 0.1103,
+    "type": "Lower Body",
+    "return_date": "2027-01-02",
+    "updated": "2027-01-01T23:07Z",
+    "share": 0.0745,
     "note": "day-to-day"
    },
    {
@@ -255,7 +266,7 @@
     "type": "Lower Body",
     "return_date": "2027-01-02",
     "updated": "2027-01-01T18:09Z",
-    "share": 0.0505,
+    "share": 0.0504,
     "note": "day-to-day"
    },
    {
@@ -266,7 +277,7 @@
     "type": "Finger",
     "return_date": "2027-02-23",
     "updated": "2027-01-01T01:45Z",
-    "share": 0.1324,
+    "share": 0.1319,
     "note": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday."
    },
    {
@@ -277,7 +288,7 @@
     "type": "Lower Body",
     "return_date": "2027-01-15",
     "updated": "2027-01-01T01:43Z",
-    "share": 0.1331,
+    "share": 0.1325,
     "note": "Robertson (lower body) is slated to return within the next four weeks, Stars radio analyst Bruce LeVine reports Thursday."
    },
    {
@@ -480,20 +491,18 @@
     "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
    }
   ],
-  "NSH": [
-   {
-    "name": "Ross Colton",
-    "id": 8479525,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Upper Body",
-    "return_date": "2027-01-01",
-    "updated": "2026-12-30T21:41Z",
-    "share": 0.0472,
-    "note": "day-to-day"
-   }
-  ],
   "NJD": [
+   {
+    "name": "Anthony Mantha",
+    "id": null,
+    "pos": "RW",
+    "status": "Out",
+    "type": "Lower Body",
+    "return_date": "2027-01-09",
+    "updated": "2027-01-02T00:01Z",
+    "share": null,
+    "note": "out"
+   },
    {
     "name": "Anton Silaev",
     "id": null,
@@ -504,17 +513,6 @@
     "updated": "2026-12-30T22:14Z",
     "share": null,
     "note": "Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday."
-   },
-   {
-    "name": "Luke Hughes",
-    "id": 8482684,
-    "pos": "D",
-    "status": "Day-To-Day",
-    "type": "Lower Body",
-    "return_date": "2027-01-01",
-    "updated": "2026-12-30T21:41Z",
-    "share": 0.0853,
-    "note": "day-to-day"
    },
    {
     "name": "Brett Pesce",
@@ -529,6 +527,17 @@
    }
   ],
   "NYI": [
+   {
+    "name": "Scott Mayfield",
+    "id": null,
+    "pos": "D",
+    "status": "Day-To-Day",
+    "type": "Undisclosed",
+    "return_date": "2027-01-02",
+    "updated": "2027-01-01T20:37Z",
+    "share": null,
+    "note": "Mayfield (undisclosed) is day-to-day, Andrew Gross of Newsday reports Friday."
+   },
    {
     "name": "Ryan Pulock",
     "id": null,
@@ -638,7 +647,7 @@
     "type": "Upper Body",
     "return_date": "2027-01-30",
     "updated": "2026-11-21T16:33Z",
-    "share": 0.063,
+    "share": 0.0623,
     "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
    },
    {
@@ -690,6 +699,17 @@
   ],
   "PHI": [
    {
+    "name": "Travis Konecny",
+    "id": 8478439,
+    "pos": "R",
+    "status": "Day-To-Day",
+    "type": "Lower Body",
+    "return_date": "2027-01-03",
+    "updated": "2027-01-01T23:11Z",
+    "share": 0.0865,
+    "note": "day-to-day"
+   },
+   {
     "name": "Owen Tippett",
     "id": null,
     "pos": "RW",
@@ -713,6 +733,17 @@
    }
   ],
   "PIT": [
+   {
+    "name": "Evgeni Malkin",
+    "id": 8471215,
+    "pos": "C",
+    "status": "Out",
+    "type": "Not Injury Related",
+    "return_date": "2027-01-03",
+    "updated": "2027-01-01T20:57Z",
+    "share": 0.1111,
+    "note": "Malkin won't be in the lineup Friday versus Minnesota because he missed a team meeting."
+   },
    {
     "name": "Rickard Rakell",
     "id": 8476483,
@@ -770,17 +801,6 @@
    }
   ],
   "SJS": [
-   {
-    "name": "Michael Misa",
-    "id": 8485402,
-    "pos": "C",
-    "status": "Day-To-Day",
-    "type": "Upper Body",
-    "return_date": "2027-01-01",
-    "updated": "2026-12-30T21:41Z",
-    "share": 0.0623,
-    "note": "day-to-day"
-   },
    {
     "name": "Zack Ostapchuk",
     "id": null,
@@ -848,10 +868,10 @@
     "pos": "L",
     "status": "Out",
     "type": "Lower Body",
-    "return_date": "2027-01-02",
-    "updated": "2026-12-31T18:13Z",
+    "return_date": "2027-01-05",
+    "updated": "2027-01-01T18:54Z",
     "share": 0.1265,
-    "note": "out"
+    "note": "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com."
    },
    {
     "name": "Nikita Kucherov",
@@ -922,15 +942,37 @@
   ],
   "TOR": [
    {
+    "name": "Jake McCabe",
+    "id": null,
+    "pos": "D",
+    "status": "Day-To-Day",
+    "type": "Undisclosed",
+    "return_date": "2027-01-02",
+    "updated": "2027-01-01T23:05Z",
+    "share": null,
+    "note": "day-to-day"
+   },
+   {
+    "name": "Zack MacEwen",
+    "id": null,
+    "pos": "C",
+    "status": "Out",
+    "type": "Personal",
+    "return_date": "2027-01-04",
+    "updated": "2027-01-01T23:01Z",
+    "share": null,
+    "note": "out"
+   },
+   {
     "name": "Nick Paul",
     "id": 8477426,
     "pos": "L",
-    "status": "Day-To-Day",
+    "status": "Injured Reserve",
     "type": "Lower Body",
-    "return_date": "2027-01-02",
-    "updated": "2026-12-31T04:10Z",
+    "return_date": "2027-01-14",
+    "updated": "2027-01-01T20:26Z",
     "share": 0.0521,
-    "note": "Paul (lower body) won't return to Wednesday's game versus the Kings."
+    "note": "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday."
    },
    {
     "name": "Miles Wood",
@@ -1159,7 +1201,7 @@
     "type": "Undisclosed",
     "return_date": "2027-01-04",
     "updated": "2026-12-25T23:13Z",
-    "share": 0.0857,
+    "share": 0.0862,
     "note": "ir"
    },
    {
